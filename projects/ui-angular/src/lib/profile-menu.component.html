@@ -1,0 +1,21 @@
+<div class="root" (click)="$event.stopPropagation()">
+  <button class="trigger" type="button" aria-haspopup="dialog" [attr.aria-expanded]="open" [attr.aria-label]="'Abrir menú de perfil de ' + user.name" (click)="toggle($event)">
+    <span class="avatar">{{ user.initials }}</span><span class="trigger-name">{{ user.name }}</span><ng-icon name="heroChevronDown" aria-hidden="true" />
+  </button>
+  @if (open) {
+    <div class="menu" role="dialog" aria-modal="false" aria-label="Perfil, tenant y control de sesión">
+      <header class="identity"><span class="avatar large">{{ user.initials }}</span><div><strong>{{ user.name }}</strong><small>{{ user.email }}</small></div></header>
+      @if (currentTenant) {
+        <div class="tenant-wrap">
+          <button class="tenant" type="button" [disabled]="busy || tenants.length < 2" [attr.aria-expanded]="tenantsOpen" (click)="toggleTenants($event)"><ng-icon name="heroBuildingOffice2" /><span><strong>{{ currentTenant?.name }}</strong><small>Actual</small></span><ng-icon name="heroChevronRight" /></button>
+          @if (tenantsOpen) {<div class="tenant-list" role="listbox" aria-label="Seleccionar tenant">@for (tenant of tenants; track tenant.id) {<button type="button" role="option" [attr.aria-selected]="tenant.id === currentTenantId" (click)="selectTenant(tenant.id)"><span><strong>{{ tenant.name }}</strong><small>{{ tenant.role || '' }}</small></span>@if (tenant.id === currentTenantId) {<em>Actual</em>}</button>}</div>}
+        </div>
+      }
+      <div class="actions"><button type="button" (click)="profileRequested.emit()"><ng-icon name="heroUser" /><span>Mi perfil</span><ng-icon name="heroChevronRight" /></button><button type="button" (click)="settingsRequested.emit()"><ng-icon name="heroCog6Tooth" /><span>Configuración</span><ng-icon name="heroChevronRight" /></button><button type="button" (click)="helpRequested.emit()"><ng-icon name="heroQuestionMarkCircle" /><span>Ayuda</span><ng-icon name="heroChevronRight" /></button></div>
+      <section class="session"><h2>Sesión activa</h2><div class="session-row"><div class="apps">@for (app of visibleApplications; track app.appId) {@if (app.logoUrl) {<img [src]="app.logoUrl" [alt]="app.name" [title]="app.name" />} @else {<span [title]="app.name">{{ app.name.charAt(0) }}</span>}}@if (overflowApplications.length) {<button type="button" class="more" (click)="$event.stopPropagation(); overflowOpen = !overflowOpen">+{{ overflowApplications.length }}</button>}</div><small>{{ activeApplications.length }} apps</small></div>@if (overflowOpen) {<div class="overflow" role="tooltip"><strong>Otras aplicaciones</strong>@for (app of overflowApplications; track app.appId) {<span>{{ app.name }}</span>}</div>}<p>Conectado en {{ activeApplications.length }} {{ activeApplications.length === 1 ? 'aplicación' : 'aplicaciones' }}</p>
+        <button class="logout global" type="button" [disabled]="busy" (click)="requestLogout('global')"><ng-icon name="heroArrowRightStartOnRectangle" /><span><strong>{{ pending ? 'Cerrando sesión…' : 'Cerrar sesión' }}</strong><small>{{ activeApplications.length === 1 ? 'Cierra tu sesión en la aplicación' : 'Cierra tu sesión en todas las aplicaciones' }}</small></span></button>
+        @if (activeApplications.length > 1) {<button class="logout local" type="button" [disabled]="busy" (click)="requestLogout('application')"><ng-icon name="heroXMark" /><span><strong>Salir sólo de {{ currentApplicationName }}</strong><small>Mantener sesión en las demás aplicaciones</small></span></button>}
+      </section>
+    </div>
+  }
+</div>
