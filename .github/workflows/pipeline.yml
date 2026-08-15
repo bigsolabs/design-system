@@ -38,7 +38,12 @@ jobs:
         with: { node-version: 22.22.3, cache: npm, registry-url: 'https://registry.npmjs.org' }
       - run: npm ci
       - run: npm run build
+      - name: Verify npm authentication
+        run: npm whoami --registry=https://registry.npmjs.org/
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
       - run: npx --no-install semantic-release
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}

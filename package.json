@@ -3,6 +3,10 @@
   "version": "0.0.0",
   "description": "Componentes Angular canónicos del ecosistema BIGSO",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cmontesvergara/bigso-ui-angular.git"
+  },
   "type": "module",
   "module": "dist/fesm2022/bigso-ui-angular.mjs",
   "typings": "dist/index.d.ts",
