@@ -28,7 +28,17 @@ describe('BigsoProfileMenuComponent', () => {
     const component = new BigsoProfileMenuComponent();
     const emit = vi.spyOn(component.logoutRequested, 'emit');
     component.requestLogout('application');
+    component.pending = true;
+    component.pending = false;
     component.requestLogout('global');
     expect(emit.mock.calls).toEqual([['application'], ['global']]);
+  });
+
+  it('blocks a second logout activation before the host pending input updates', () => {
+    const component = new BigsoProfileMenuComponent();
+    const emit = vi.spyOn(component.logoutRequested, 'emit');
+    component.requestLogout('global');
+    component.requestLogout('global');
+    expect(emit).toHaveBeenCalledOnce();
   });
 });
