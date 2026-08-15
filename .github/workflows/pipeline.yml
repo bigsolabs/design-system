@@ -19,7 +19,12 @@ jobs:
         run: |
           FROM="${{ github.event.pull_request.base.sha || github.event.before }}"
           TO="${{ github.event.pull_request.head.sha || github.sha }}"
-          npx --no-install commitlint --from "$FROM" --to "$TO"
+          ZERO_SHA="0000000000000000000000000000000000000000"
+          if [ -z "$FROM" ] || [ "$FROM" = "$ZERO_SHA" ]; then
+            git log -1 --format=%B "$TO" | npx --no-install commitlint
+          else
+            npx --no-install commitlint --from "$FROM" --to "$TO"
+          fi
       - run: npm test
       - run: npm run build
   release:
