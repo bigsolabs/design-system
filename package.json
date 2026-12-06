@@ -1,0 +1,15 @@
+{
+  "name": "bigso-design-system",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync:baseline": "node tools/sync-baseline.mjs",
+    "sync:baseline:check": "node tools/sync-baseline.mjs --check",
+    "tokens": "node tools/build-tokens.mjs",
+    "tokens:check": "node tools/build-tokens.mjs --check"
+  },
+  "devDependencies": {
+    "js-yaml": "^4.3.1"
+  }
+}
