@@ -12,7 +12,7 @@
 | Actualizar rutas `file:`, lockfiles, CI de raíz, README y procedimientos para el monorepo | **Cerrado localmente.** Dependencia de tokens usa `file:../tokens`; lockfile regenerado sin red; CI está en `.github/workflows/ci.yml`. |
 | Crear commits organizados preservando ambas historias y el README remoto | **Cerrado localmente.** Commit inicial remoto integrado sin force-push; commits de tokens, documentación, subárbol UI y retiro de demo registrados. |
 | Publicar `main` y `archive/p0-demo` en `https://github.com/bigsolabs/design-system.git` sin sobrescribir historia remota | **Cerrado.** Ambas ramas fueron subidas y verificadas por hash. |
-| Catálogo de componentes, Blocks y Layouts en la raíz de GitHub Pages | **Implementado localmente; build y habilitación del sitio pendientes.** `apps/catalog/` no incluye la app P0. Ver ADR-0042. |
+| Catálogo de componentes, Blocks y Layouts en la raíz de GitHub Pages | **Implementado y compilado localmente y en Actions. Pendiente habilitar Pages con permisos de administración y confirmar la URL.** `apps/catalog/` no incluye la app P0. Ver ADR-0042. |
 
 **Criterio de consolidación:** ambas ramas existen en el remoto objetivo, `main` contiene fuentes, tokens, biblioteca y docs pero no `apps/p0-demo`, `archive/p0-demo` conserva el demo; el README remoto y ambos historiales siguen accesibles; el baseline, generación/build de tokens y build de UI pasan desde el checkout único. No requiere publicar npm, cambiar SemVer ni migrar el piloto.
 

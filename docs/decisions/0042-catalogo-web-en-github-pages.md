@@ -1,6 +1,6 @@
 # ADR-0042 — Catálogo web estático en GitHub Pages
 
-- **Estado:** Aceptado e implementado localmente; build y despliegue pendientes de verificación.
+- **Estado:** Aceptado e implementado; build local y artefacto de Actions verificados. Despliegue público pendiente de habilitar Pages.
 - **Fecha:** 2026-12-13.
 - **Responsable de la decisión:** Carlos Montes.
 - **Relacionados:** ADR-0033, ADR-0034, ADR-0037, ADR-0038, ADR-0039 y ADR-0041.
@@ -38,4 +38,4 @@ GitHub Pages sirve archivos estáticos; no ejecuta `ng serve` ni un servidor Ang
 
 ## Verificación y cierre
 
-El cierre requiere build local y de Actions exitoso, habilitar GitHub Pages con origen Actions, confirmar despliegue de `main` y abrir la URL publicada. El build local inicial detectó una incompatibilidad de declaración en los demos de Message Scroller; se dejó su ficha/documentación disponible y se omitieron solo esos imports ejecutables.
+El build local y el job `build` de Actions finalizaron correctamente; ambos generaron el artefacto estático con `index.html` y `404.html`. El job `deploy` recibió `404` porque Pages aún no está habilitado. La API confirmó `has_pages: false`; la cuenta disponible puede hacer push, pero no tiene permisos de administración para habilitarlo. La ficha de Message Scroller conserva descripción, API y enlace oficial, mientras sus demos ejecutables se omiten por el error de compilación registrado durante el primer build local.
