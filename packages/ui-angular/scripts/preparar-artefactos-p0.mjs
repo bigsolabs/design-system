@@ -5,7 +5,7 @@ import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
-const tokens = resolve(process.env.BIGSO_DESIGN_SYSTEM_DIR ?? resolve(root, '../../brand/bigso-design-system'));
+const tokens = resolve(process.env.BIGSO_DESIGN_SYSTEM_DIR ?? resolve(root, '../..'));
 const artifacts = resolve(root, 'artifacts');
 const temporary = mkdtempSync(resolve(tmpdir(), 'bigso-p0-'));
 mkdirSync(artifacts, { recursive: true });
@@ -15,7 +15,7 @@ try {
     for (const name of ['bigso-tokens-local.tgz', 'bigso-tokens-p0.tgz']) copyFileSync(resolve(temporary, 'bigso-tokens-0.0.0-local.tgz'), resolve(artifacts, name));
   } else if (process.argv[2] === 'ui') {
     execFileSync('npm', ['pack', '--ignore-scripts', '--pack-destination', temporary], { cwd: root, stdio: 'inherit' });
-    copyFileSync(resolve(temporary, 'bigso-ui-0.0.0-local.tgz'), resolve(artifacts, 'bigso-ui-p0-luma-accesible.tgz'));
+    for (const name of ['bigso-ui-0.0.0-local.tgz', 'bigso-ui-p0-luma-accesible.tgz']) copyFileSync(resolve(temporary, 'bigso-ui-0.0.0-local.tgz'), resolve(artifacts, name));
   } else {
     throw new Error('Usa: node scripts/preparar-artefactos-p0.mjs tokens|ui');
   }

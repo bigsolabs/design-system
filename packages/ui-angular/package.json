@@ -5,7 +5,8 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/cmontesvergara/bigso-ui-angular.git"
+    "url": "git+https://github.com/bigsolabs/design-system.git",
+    "directory": "packages/ui-angular"
   },
   "type": "module",
   "module": "dist/fesm2022/bigso-ui.mjs",
@@ -90,7 +91,7 @@
     "embla-carousel-reactive-utils": "8.6.0",
     "@angular/forms": "22.3.0",
     "@angular/platform-browser": "22.3.0",
-    "@bigso/tokens": "file:artifacts/bigso-tokens-local.tgz",
+    "@bigso/tokens": "file:../tokens",
     "ngx-scrollbar": "19.1.5"
   },
   "publishConfig": {
