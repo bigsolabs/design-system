@@ -1,0 +1,929 @@
+{
+  "date-picker": {
+    "brain": {
+      "BrnDateInput": {
+        "file": "libs/brain/date-picker/src/lib/brn-date-input.ts",
+        "inputs": [
+          {
+            "name": "inputId",
+            "type": "string",
+            "description": "",
+            "defaultValue": "`hlm-date-picker-input-${BrnDateInput._nextId++}`",
+            "required": false
+          },
+          {
+            "name": "inputValue",
+            "type": "string",
+            "description": "Initial text shown in the input. Mirrored by the picker once a date is committed.",
+            "defaultValue": "''",
+            "required": false
+          },
+          {
+            "name": "showClear",
+            "type": "boolean",
+            "description": "Show a clear button that resets the input and picker value. Hidden when empty.",
+            "defaultValue": "true",
+            "required": false
+          },
+          {
+            "name": "openOnClick",
+            "type": "boolean",
+            "description": "Open the popover on input click.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "forceInvalid",
+            "type": "boolean",
+            "description": "Forces the invalid state visually, regardless of form control state.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "aria-label",
+            "type": "string | null",
+            "description": "Accessible name of the text input. Forwarded to the inner `<input>`, not the host.",
+            "defaultValue": "null",
+            "required": false
+          },
+          {
+            "name": "aria-labelledby",
+            "type": "string | null",
+            "description": "Id(s) of the element(s) labelling the text input. Forwarded to the inner `<input>`, not the host.",
+            "defaultValue": "null",
+            "required": false
+          },
+          {
+            "name": "aria-describedby",
+            "type": "string | null",
+            "description": "Id(s) of the element(s) describing the text input. Forwarded to the inner `<input>`, not the host.",
+            "defaultValue": "null",
+            "required": false
+          },
+          {
+            "name": "aria-invalid",
+            "type": "boolean | undefined",
+            "description": "Manual override for aria-invalid, e.g. for server-side validation errors.\nWhen not set, it follows the error state matcher (and `forceInvalid`).",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "clearAriaLabel",
+            "type": "string",
+            "description": "Accessible label for the clear button.",
+            "defaultValue": "'Clear date'",
+            "required": false
+          },
+          {
+            "name": "calendarAriaLabel",
+            "type": "string",
+            "description": "Accessible label for the calendar trigger button.",
+            "defaultValue": "'Open calendar'",
+            "required": false
+          },
+          {
+            "name": "placeholder",
+            "type": "string",
+            "description": "",
+            "defaultValue": "''",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": null,
+        "exportAs": null
+      }
+    },
+    "helm": {
+      "HlmDateMultiInput": {
+        "file": "libs/helm/date-picker/src/lib/hlm-date-multi-input.ts",
+        "inputs": [
+          {
+            "name": "parseDate",
+            "type": "(value: string) => T[] | null",
+            "description": "Parses input text into dates. Return `null` for invalid input - the\npicker's dates are cleared while the text is preserved so the user can\nfix it.\n\nDefaults to `parseDate` from `HlmDatePickerMultiConfig`.",
+            "defaultValue": "this._config.parseDate",
+            "required": false
+          },
+          {
+            "name": "formatInputDates",
+            "type": "(dates: T[]) => string",
+            "description": "Formats the current dates into the input/edit format shown while the\ninput is focused. On blur the picker's display format is restored.\n\nDefaults to `formatInputDates` from `HlmDatePickerMultiConfig`.",
+            "defaultValue": "this._config.formatInputDates",
+            "required": false
+          },
+          {
+            "name": "inputId",
+            "type": "string",
+            "description": "",
+            "defaultValue": "`hlm-date-picker-input-${BrnDateInput._nextId++}`",
+            "required": false
+          },
+          {
+            "name": "inputValue",
+            "type": "string",
+            "description": "Initial text shown in the input. Mirrored by the picker once a date is committed.",
+            "defaultValue": "''",
+            "required": false
+          },
+          {
+            "name": "showClear",
+            "type": "boolean",
+            "description": "Show a clear button that resets the input and picker value. Hidden when empty.",
+            "defaultValue": "true",
+            "required": false
+          },
+          {
+            "name": "openOnClick",
+            "type": "boolean",
+            "description": "Open the popover on input click.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "forceInvalid",
+            "type": "boolean",
+            "description": "Forces the invalid state visually, regardless of form control state.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "aria-label",
+            "type": "string | null",
+            "description": "Accessible name of the text input. Forwarded to the inner `<input>`, not the host.",
+            "defaultValue": "null",
+            "required": false
+          },
+          {
+            "name": "aria-labelledby",
+            "type": "string | null",
+            "description": "Id(s) of the element(s) labelling the text input. Forwarded to the inner `<input>`, not the host.",
+            "defaultValue": "null",
+            "required": false
+          },
+          {
+            "name": "aria-describedby",
+            "type": "string | null",
+            "description": "Id(s) of the element(s) describing the text input. Forwarded to the inner `<input>`, not the host.",
+            "defaultValue": "null",
+            "required": false
+          },
+          {
+            "name": "aria-invalid",
+            "type": "boolean | undefined",
+            "description": "Manual override for aria-invalid, e.g. for server-side validation errors.\nWhen not set, it follows the error state matcher (and `forceInvalid`).",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "clearAriaLabel",
+            "type": "string",
+            "description": "Accessible label for the clear button.",
+            "defaultValue": "'Clear date'",
+            "required": false
+          },
+          {
+            "name": "calendarAriaLabel",
+            "type": "string",
+            "description": "Accessible label for the calendar trigger button.",
+            "defaultValue": "'Open calendar'",
+            "required": false
+          },
+          {
+            "name": "placeholder",
+            "type": "string",
+            "description": "",
+            "defaultValue": "''",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "hlm-date-multi-input",
+        "exportAs": "hlmDateMultiInput"
+      },
+      "HlmDatePickerAnchor": {
+        "file": "libs/helm/date-picker/src/lib/hlm-date-picker-anchor.ts",
+        "inputs": [
+          {
+            "name": "hlmDatePickerAnchorFor",
+            "type": "BrnPopover | undefined",
+            "description": "",
+            "defaultValue": "undefined",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmDatePickerAnchor]",
+        "exportAs": "hlmDatePickerAnchor"
+      },
+      "HlmDatePickerInput": {
+        "file": "libs/helm/date-picker/src/lib/hlm-date-picker-input.ts",
+        "inputs": [
+          {
+            "name": "parseDate",
+            "type": "(value: string) => T | null",
+            "description": "Parses input text into a date value. Return `null` for invalid\ninput - the picker's date is cleared while the text is preserved so\nthe user can fix it.\n\nDefaults to `parseDate` from `HlmDatePickerConfig`.",
+            "defaultValue": "this._config.parseDate",
+            "required": false
+          },
+          {
+            "name": "formatInputDate",
+            "type": "(date: T) => string",
+            "description": "Formats the current date into the input/edit format shown while the\ninput is focused. On blur the picker's display format is restored.\n\nDefaults to `formatInputDate` from `HlmDatePickerConfig`.",
+            "defaultValue": "this._config.formatInputDate",
+            "required": false
+          },
+          {
+            "name": "inputId",
+            "type": "string",
+            "description": "",
+            "defaultValue": "`hlm-date-picker-input-${BrnDateInput._nextId++}`",
+            "required": false
+          },
+          {
+            "name": "inputValue",
+            "type": "string",
+            "description": "Initial text shown in the input. Mirrored by the picker once a date is committed.",
+            "defaultValue": "''",
+            "required": false
+          },
+          {
+            "name": "showClear",
+            "type": "boolean",
+            "description": "Show a clear button that resets the input and picker value. Hidden when empty.",
+            "defaultValue": "true",
+            "required": false
+          },
+          {
+            "name": "openOnClick",
+            "type": "boolean",
+            "description": "Open the popover on input click.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "forceInvalid",
+            "type": "boolean",
+            "description": "Forces the invalid state visually, regardless of form control state.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "aria-label",
+            "type": "string | null",
+            "description": "Accessible name of the text input. Forwarded to the inner `<input>`, not the host.",
+            "defaultValue": "null",
+            "required": false
+          },
+          {
+            "name": "aria-labelledby",
+            "type": "string | null",
+            "description": "Id(s) of the element(s) labelling the text input. Forwarded to the inner `<input>`, not the host.",
+            "defaultValue": "null",
+            "required": false
+          },
+          {
+            "name": "aria-describedby",
+            "type": "string | null",
+            "description": "Id(s) of the element(s) describing the text input. Forwarded to the inner `<input>`, not the host.",
+            "defaultValue": "null",
+            "required": false
+          },
+          {
+            "name": "aria-invalid",
+            "type": "boolean | undefined",
+            "description": "Manual override for aria-invalid, e.g. for server-side validation errors.\nWhen not set, it follows the error state matcher (and `forceInvalid`).",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "clearAriaLabel",
+            "type": "string",
+            "description": "Accessible label for the clear button.",
+            "defaultValue": "'Clear date'",
+            "required": false
+          },
+          {
+            "name": "calendarAriaLabel",
+            "type": "string",
+            "description": "Accessible label for the calendar trigger button.",
+            "defaultValue": "'Open calendar'",
+            "required": false
+          },
+          {
+            "name": "placeholder",
+            "type": "string",
+            "description": "",
+            "defaultValue": "''",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "hlm-date-picker-input",
+        "exportAs": "hlmDatePickerInput"
+      },
+      "HlmDatePickerMulti": {
+        "file": "libs/helm/date-picker/src/lib/hlm-date-picker-multi.ts",
+        "inputs": [
+          {
+            "name": "align",
+            "type": "BrnPopoverAlign",
+            "description": "",
+            "defaultValue": "'center'",
+            "required": false
+          },
+          {
+            "name": "captionLayout",
+            "type": "'dropdown' | 'label' | 'dropdown-months' | 'dropdown-years'",
+            "description": "Show dropdowns to navigate between months or years.",
+            "defaultValue": "'label'",
+            "required": false
+          },
+          {
+            "name": "minDate",
+            "type": "T",
+            "description": "The minimum date that can be selected.",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "maxDate",
+            "type": "T",
+            "description": "The maximum date that can be selected.",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "minSelection",
+            "type": "number",
+            "description": "The minimum selectable dates.",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "maxSelection",
+            "type": "number",
+            "description": "The maximum selectable dates.",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "description": "Determine if the date picker is disabled.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "date",
+            "type": "T[]",
+            "description": "The selected value.",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "autoCloseOnMaxSelection",
+            "type": "boolean",
+            "description": "If true, the date picker will close when the max selection of dates is reached.",
+            "defaultValue": "this._config.autoCloseOnMaxSelection",
+            "required": false
+          },
+          {
+            "name": "formatDates",
+            "type": "(date: T[]) => string",
+            "description": "Defines how the date should be displayed in the UI.",
+            "defaultValue": "this._config.formatDates",
+            "required": false
+          },
+          {
+            "name": "transformDates",
+            "type": "(date: T[]) => T[]",
+            "description": "Defines how the date should be transformed before saving to model/form.",
+            "defaultValue": "this._config.transformDates",
+            "required": false
+          }
+        ],
+        "outputs": [
+          {
+            "name": "dateChange",
+            "type": "T[]",
+            "description": ""
+          }
+        ],
+        "models": [],
+        "selector": "hlm-date-picker-multi",
+        "exportAs": "hlmDatePickerMulti"
+      },
+      "HlmDatePickerTrigger": {
+        "file": "libs/helm/date-picker/src/lib/hlm-date-picker-trigger.ts",
+        "inputs": [
+          {
+            "name": "class",
+            "type": "ClassValue",
+            "description": "",
+            "defaultValue": "''",
+            "required": false
+          },
+          {
+            "name": "buttonId",
+            "type": "string",
+            "description": "The id of the button that opens the date picker.",
+            "defaultValue": "`hlm-date-picker-${++HlmDatePickerTrigger._nextId}`",
+            "required": false
+          },
+          {
+            "name": "forceInvalid",
+            "type": "boolean",
+            "description": "Forces the invalid state visually, regardless of form control state.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "variant",
+            "type": "ButtonVariants['variant']",
+            "description": "",
+            "defaultValue": "'outline'",
+            "required": false
+          },
+          {
+            "name": "showTrigger",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "true",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "hlm-date-picker-trigger",
+        "exportAs": "hlmDatePickerTrigger"
+      },
+      "HlmDatePicker": {
+        "file": "libs/helm/date-picker/src/lib/hlm-date-picker.ts",
+        "inputs": [
+          {
+            "name": "align",
+            "type": "BrnPopoverAlign",
+            "description": "",
+            "defaultValue": "'center'",
+            "required": false
+          },
+          {
+            "name": "captionLayout",
+            "type": "'dropdown' | 'label' | 'dropdown-months' | 'dropdown-years'",
+            "description": "Show dropdowns to navigate between months or years.",
+            "defaultValue": "'label'",
+            "required": false
+          },
+          {
+            "name": "minDate",
+            "type": "T",
+            "description": "The minimum date that can be selected.",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "maxDate",
+            "type": "T",
+            "description": "The maximum date that can be selected.",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "description": "Determine if the date picker is disabled.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "date",
+            "type": "T",
+            "description": "The selected value.",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "defaultFocusedDate",
+            "type": "T",
+            "description": "The date the calendar focuses on first open when no date is selected.",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "autoCloseOnSelect",
+            "type": "boolean",
+            "description": "If true, the date picker will close when a date is selected.",
+            "defaultValue": "this._config.autoCloseOnSelect",
+            "required": false
+          },
+          {
+            "name": "formatDate",
+            "type": "(date: T) => string",
+            "description": "Defines how the date should be displayed in the UI.",
+            "defaultValue": "this._config.formatDate",
+            "required": false
+          },
+          {
+            "name": "transformDate",
+            "type": "(date: T) => T",
+            "description": "Defines how the date should be transformed before saving to model/form.",
+            "defaultValue": "this._config.transformDate",
+            "required": false
+          }
+        ],
+        "outputs": [
+          {
+            "name": "dateChange",
+            "type": "T | null",
+            "description": ""
+          }
+        ],
+        "models": [],
+        "selector": "hlm-date-picker",
+        "exportAs": "hlmDatePicker"
+      },
+      "HlmDateRangeInput": {
+        "file": "libs/helm/date-picker/src/lib/hlm-date-range-input.ts",
+        "inputs": [
+          {
+            "name": "parseDate",
+            "type": "(value: string) => [T, T] | null",
+            "description": "Parses input text into a date range. Return `null` for invalid\ninput - the picker's range is cleared while the text is preserved so\nthe user can fix it.\n\nDefaults to `parseDate` from `HlmDateRangePickerConfig`.",
+            "defaultValue": "this._config.parseDate",
+            "required": false
+          },
+          {
+            "name": "formatInputDates",
+            "type": "(dates: [T | null, T | null]) => string",
+            "description": "Formats the current range into the input/edit format shown while the\ninput is focused. On blur the picker's display format is restored.\n\nDefaults to `formatInputDates` from `HlmDateRangePickerConfig`.",
+            "defaultValue": "this._config.formatInputDates",
+            "required": false
+          },
+          {
+            "name": "inputId",
+            "type": "string",
+            "description": "",
+            "defaultValue": "`hlm-date-picker-input-${BrnDateInput._nextId++}`",
+            "required": false
+          },
+          {
+            "name": "inputValue",
+            "type": "string",
+            "description": "Initial text shown in the input. Mirrored by the picker once a date is committed.",
+            "defaultValue": "''",
+            "required": false
+          },
+          {
+            "name": "showClear",
+            "type": "boolean",
+            "description": "Show a clear button that resets the input and picker value. Hidden when empty.",
+            "defaultValue": "true",
+            "required": false
+          },
+          {
+            "name": "openOnClick",
+            "type": "boolean",
+            "description": "Open the popover on input click.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "forceInvalid",
+            "type": "boolean",
+            "description": "Forces the invalid state visually, regardless of form control state.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "aria-label",
+            "type": "string | null",
+            "description": "Accessible name of the text input. Forwarded to the inner `<input>`, not the host.",
+            "defaultValue": "null",
+            "required": false
+          },
+          {
+            "name": "aria-labelledby",
+            "type": "string | null",
+            "description": "Id(s) of the element(s) labelling the text input. Forwarded to the inner `<input>`, not the host.",
+            "defaultValue": "null",
+            "required": false
+          },
+          {
+            "name": "aria-describedby",
+            "type": "string | null",
+            "description": "Id(s) of the element(s) describing the text input. Forwarded to the inner `<input>`, not the host.",
+            "defaultValue": "null",
+            "required": false
+          },
+          {
+            "name": "aria-invalid",
+            "type": "boolean | undefined",
+            "description": "Manual override for aria-invalid, e.g. for server-side validation errors.\nWhen not set, it follows the error state matcher (and `forceInvalid`).",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "clearAriaLabel",
+            "type": "string",
+            "description": "Accessible label for the clear button.",
+            "defaultValue": "'Clear date'",
+            "required": false
+          },
+          {
+            "name": "calendarAriaLabel",
+            "type": "string",
+            "description": "Accessible label for the calendar trigger button.",
+            "defaultValue": "'Open calendar'",
+            "required": false
+          },
+          {
+            "name": "placeholder",
+            "type": "string",
+            "description": "",
+            "defaultValue": "''",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "hlm-date-range-input",
+        "exportAs": "hlmDateRangeInput"
+      },
+      "HlmDateRangePicker": {
+        "file": "libs/helm/date-picker/src/lib/hlm-date-range-picker.ts",
+        "inputs": [
+          {
+            "name": "align",
+            "type": "BrnPopoverAlign",
+            "description": "",
+            "defaultValue": "'center'",
+            "required": false
+          },
+          {
+            "name": "captionLayout",
+            "type": "'dropdown' | 'label' | 'dropdown-months' | 'dropdown-years'",
+            "description": "Show dropdowns to navigate between months or years.",
+            "defaultValue": "'label'",
+            "required": false
+          },
+          {
+            "name": "numberOfMonths",
+            "type": "number",
+            "description": "The number of months to display in the calendar.",
+            "defaultValue": "this._config.numberOfMonths",
+            "required": false
+          },
+          {
+            "name": "minDate",
+            "type": "T",
+            "description": "The minimum date that can be selected.",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "maxDate",
+            "type": "T",
+            "description": "The maximum date that can be selected.",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "description": "Determine if the date picker is disabled.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "date",
+            "type": "[T, T]",
+            "description": "The selected value.",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "autoCloseOnEndSelection",
+            "type": "boolean",
+            "description": "If true, the date picker will close when the end date is selected",
+            "defaultValue": "this._config.autoCloseOnEndSelection",
+            "required": false
+          },
+          {
+            "name": "formatDates",
+            "type": "(dates: [T | null, T | null]) => string",
+            "description": "Defines how the date should be displayed in the UI.",
+            "defaultValue": "this._config.formatDates",
+            "required": false
+          },
+          {
+            "name": "transformDates",
+            "type": "(date: [T, T]) => [T, T]",
+            "description": "Defines how the date should be transformed before saving to model/form.",
+            "defaultValue": "this._config.transformDates",
+            "required": false
+          }
+        ],
+        "outputs": [
+          {
+            "name": "dateChange",
+            "type": "[T, T] | null",
+            "description": ""
+          }
+        ],
+        "models": [],
+        "selector": "hlm-date-range-picker",
+        "exportAs": "hlmDateRangePicker"
+      },
+      "HlmMonthYearInput": {
+        "file": "libs/helm/date-picker/src/lib/hlm-month-year-input.ts",
+        "inputs": [
+          {
+            "name": "parseDate",
+            "type": "(value: string) => T | null",
+            "description": "Parses input text into a date value. Return `null` for invalid\ninput - the picker's date is cleared while the text is preserved so\nthe user can fix it.\n\nDefaults to `parseDate` from `HlmMonthYearPickerConfig`.",
+            "defaultValue": "this._config.parseDate",
+            "required": false
+          },
+          {
+            "name": "formatInputDate",
+            "type": "(date: T) => string",
+            "description": "Formats the current date into the input/edit format shown while the\ninput is focused. On blur the picker's display format is restored.\n\nDefaults to `formatInputDate` from `HlmMonthYearPickerConfig`.",
+            "defaultValue": "this._config.formatInputDate",
+            "required": false
+          },
+          {
+            "name": "inputId",
+            "type": "string",
+            "description": "",
+            "defaultValue": "`hlm-date-picker-input-${BrnDateInput._nextId++}`",
+            "required": false
+          },
+          {
+            "name": "inputValue",
+            "type": "string",
+            "description": "Initial text shown in the input. Mirrored by the picker once a date is committed.",
+            "defaultValue": "''",
+            "required": false
+          },
+          {
+            "name": "showClear",
+            "type": "boolean",
+            "description": "Show a clear button that resets the input and picker value. Hidden when empty.",
+            "defaultValue": "true",
+            "required": false
+          },
+          {
+            "name": "openOnClick",
+            "type": "boolean",
+            "description": "Open the popover on input click.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "forceInvalid",
+            "type": "boolean",
+            "description": "Forces the invalid state visually, regardless of form control state.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "aria-label",
+            "type": "string | null",
+            "description": "Accessible name of the text input. Forwarded to the inner `<input>`, not the host.",
+            "defaultValue": "null",
+            "required": false
+          },
+          {
+            "name": "aria-labelledby",
+            "type": "string | null",
+            "description": "Id(s) of the element(s) labelling the text input. Forwarded to the inner `<input>`, not the host.",
+            "defaultValue": "null",
+            "required": false
+          },
+          {
+            "name": "aria-describedby",
+            "type": "string | null",
+            "description": "Id(s) of the element(s) describing the text input. Forwarded to the inner `<input>`, not the host.",
+            "defaultValue": "null",
+            "required": false
+          },
+          {
+            "name": "aria-invalid",
+            "type": "boolean | undefined",
+            "description": "Manual override for aria-invalid, e.g. for server-side validation errors.\nWhen not set, it follows the error state matcher (and `forceInvalid`).",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "clearAriaLabel",
+            "type": "string",
+            "description": "Accessible label for the clear button.",
+            "defaultValue": "'Clear date'",
+            "required": false
+          },
+          {
+            "name": "calendarAriaLabel",
+            "type": "string",
+            "description": "Accessible label for the calendar trigger button.",
+            "defaultValue": "'Open calendar'",
+            "required": false
+          },
+          {
+            "name": "placeholder",
+            "type": "string",
+            "description": "",
+            "defaultValue": "''",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "hlm-month-year-input",
+        "exportAs": "hlmMonthYearInput"
+      },
+      "HlmMonthYearPicker": {
+        "file": "libs/helm/date-picker/src/lib/hlm-month-year-picker.ts",
+        "inputs": [
+          {
+            "name": "align",
+            "type": "BrnPopoverAlign",
+            "description": "",
+            "defaultValue": "'center'",
+            "required": false
+          },
+          {
+            "name": "minDate",
+            "type": "T",
+            "description": "The minimum date that can be selected.",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "maxDate",
+            "type": "T",
+            "description": "The maximum date that can be selected.",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "description": "Determine if the date picker is disabled.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "date",
+            "type": "T",
+            "description": "The selected value.",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "defaultFocusedDate",
+            "type": "T",
+            "description": "The date the calendar focuses on first open when no date is selected.",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "autoCloseOnSelect",
+            "type": "boolean",
+            "description": "If true, the date picker will close when a date is selected.",
+            "defaultValue": "this._config.autoCloseOnSelect",
+            "required": false
+          },
+          {
+            "name": "formatDate",
+            "type": "(date: T) => string",
+            "description": "Defines how the date should be displayed in the UI.",
+            "defaultValue": "this._config.formatDate",
+            "required": false
+          },
+          {
+            "name": "transformDate",
+            "type": "(date: T) => T",
+            "description": "Defines how the date should be transformed before saving to model/form.",
+            "defaultValue": "this._config.transformDate",
+            "required": false
+          }
+        ],
+        "outputs": [
+          {
+            "name": "dateChange",
+            "type": "T | null",
+            "description": ""
+          }
+        ],
+        "models": [],
+        "selector": "hlm-month-year-picker",
+        "exportAs": "hlmMonthYearPicker"
+      }
+    }
+  }
+}

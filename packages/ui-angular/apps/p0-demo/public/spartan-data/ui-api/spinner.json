@@ -1,0 +1,29 @@
+{
+  "spinner": {
+    "helm": {
+      "HlmSpinner": {
+        "file": "libs/helm/spinner/src/lib/hlm-spinner.ts",
+        "inputs": [
+          {
+            "name": "icon",
+            "type": "string",
+            "description": "The name of the icon to be used as the spinner.\nUse provideIcons({ ... }) to register custom icons.",
+            "defaultValue": "'lucideLoader2'",
+            "required": false
+          },
+          {
+            "name": "aria-label",
+            "type": "string",
+            "description": "Aria label for the spinner for accessibility.",
+            "defaultValue": "'Loading'",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "hlm-spinner",
+        "exportAs": "hlmSpinner"
+      }
+    }
+  }
+}

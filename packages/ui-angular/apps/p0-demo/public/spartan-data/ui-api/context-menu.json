@@ -1,0 +1,36 @@
+{
+  "context-menu": {
+    "helm": {
+      "HlmContextMenuTrigger": {
+        "file": "libs/helm/context-menu/src/lib/hlm-context-menu-trigger.ts",
+        "inputs": [
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "this._cdkTrigger.disabled",
+            "required": false
+          },
+          {
+            "name": "align",
+            "type": "MenuAlign",
+            "description": "",
+            "defaultValue": "this._config.align",
+            "required": false
+          },
+          {
+            "name": "side",
+            "type": "MenuSide",
+            "description": "",
+            "defaultValue": "this._config.side",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmContextMenuTrigger]",
+        "exportAs": "hlmContextMenuTrigger"
+      }
+    }
+  }
+}

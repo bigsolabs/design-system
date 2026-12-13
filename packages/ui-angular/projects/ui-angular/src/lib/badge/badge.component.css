@@ -1,0 +1,4 @@
+.badge { background:var(--color-badge-default-surface); color:var(--color-badge-default-text); border-color:transparent; }
+.badge[data-tone=success] { background:var(--color-feedback-success-surface); color:var(--color-feedback-success-text); }
+.badge[data-tone=warning] { background:var(--color-feedback-warning-surface); color:var(--color-feedback-warning-text); }
+.badge[data-tone=error] { background:var(--color-feedback-error-surface); color:var(--color-feedback-error-text); }

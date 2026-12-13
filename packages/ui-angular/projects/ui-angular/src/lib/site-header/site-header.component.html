@@ -1,0 +1,33 @@
+<header class="site-header" [class.ds-header]="config.variant === 'design-system'" [class.is-scrolled]="isScrolled">
+  <div class="nav-pill" [class.ds-header-surface]="config.variant === 'design-system'">
+    <a class="brand-link ds-brand" [class.ds-brand-compact]="config.variant === 'design-system'"
+      [routerLink]="config.brandLink || '/'" [attr.aria-label]="config.brandAlt + ', inicio'">
+      <img [src]="config.brandSrc" [alt]="config.brandAlt" [width]="config.brandWidth" [height]="config.brandHeight">
+      @if (config.brandCaption) { <span>{{config.brandCaption}}</span> }
+    </a>
+    <nav class="desktop-nav" [attr.aria-label]="config.navLabel">
+      @for (link of config.links; track link.href) {
+        @if (link.routerLink) { <a [routerLink]="link.href" (click)="closeMobileNav()">{{link.label}}</a> }
+        @else { <a [href]="link.href" (click)="closeMobileNav()">{{link.label}}</a> }
+      }
+    </nav>
+    @if (config.action.routerLink) {
+      <a class="nav-action"
+        [class.nav-cta]="config.variant === 'landing'" [class.ds-header-link]="config.variant === 'design-system'"
+        [routerLink]="config.action.href">{{config.action.label}} @if (config.action.icon) { <span aria-hidden="true">{{config.action.icon}}</span> }</a>
+    } @else {
+      <a class="nav-action"
+        [class.nav-cta]="config.variant === 'landing'" [class.ds-header-link]="config.variant === 'design-system'"
+        [href]="config.action.href" [attr.download]="config.action.download ? '' : null">{{config.action.label}} @if (config.action.icon) { <span aria-hidden="true">{{config.action.icon}}</span> }</a>
+    }
+    <details #mobileMenu class="mobile-nav" (toggle)="onMobileNavToggle($event)">
+      <summary [attr.aria-expanded]="mobileNavOpen" [attr.aria-label]="mobileNavLabel"><span>Menú</span><svg aria-hidden="true" viewBox="0 0 24 24" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
+      <nav aria-label="Navegación móvil">
+        @for (link of config.links; track link.href) {
+          @if (link.routerLink) { <a [routerLink]="link.href" (click)="closeMobileNav()">{{link.label}}</a> }
+          @else { <a [href]="link.href" (click)="closeMobileNav()">{{link.label}}</a> }
+        }
+      </nav>
+    </details>
+  </div>
+</header>

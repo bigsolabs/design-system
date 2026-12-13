@@ -1,0 +1,70 @@
+{
+  "card": {
+    "helm": {
+      "HlmCardAction": {
+        "file": "libs/helm/card/src/lib/hlm-card-action.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmCardAction]",
+        "exportAs": "hlmCardAction"
+      },
+      "HlmCardContent": {
+        "file": "libs/helm/card/src/lib/hlm-card-content.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmCardContent]",
+        "exportAs": "hlmCardContent"
+      },
+      "HlmCardDescription": {
+        "file": "libs/helm/card/src/lib/hlm-card-description.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmCardDescription]",
+        "exportAs": "hlmCardDescription"
+      },
+      "HlmCardFooter": {
+        "file": "libs/helm/card/src/lib/hlm-card-footer.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmCardFooter],hlm-card-footer",
+        "exportAs": "hlmCardFooter"
+      },
+      "HlmCardHeader": {
+        "file": "libs/helm/card/src/lib/hlm-card-header.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmCardHeader],hlm-card-header",
+        "exportAs": "hlmCardHeader"
+      },
+      "HlmCardTitle": {
+        "file": "libs/helm/card/src/lib/hlm-card-title.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmCardTitle]",
+        "exportAs": "hlmCardTitle"
+      },
+      "HlmCard": {
+        "file": "libs/helm/card/src/lib/hlm-card.ts",
+        "inputs": [
+          {
+            "name": "size",
+            "type": "HlmCardConfig['size']",
+            "description": "",
+            "defaultValue": "this._defaultConfig.size",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmCard],hlm-card",
+        "exportAs": "hlmCard"
+      }
+    }
+  }
+}

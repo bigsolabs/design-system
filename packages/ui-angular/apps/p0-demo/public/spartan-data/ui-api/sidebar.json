@@ -1,0 +1,359 @@
+{
+  "sidebar": {
+    "helm": {
+      "HlmSidebarContent": {
+        "file": "libs/helm/sidebar/src/lib/hlm-sidebar-content.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmSidebarContent],hlm-sidebar-content",
+        "exportAs": "hlmSidebarContent"
+      },
+      "HlmSidebarFooter": {
+        "file": "libs/helm/sidebar/src/lib/hlm-sidebar-footer.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmSidebarFooter],hlm-sidebar-footer",
+        "exportAs": "hlmSidebarFooter"
+      },
+      "HlmSidebarGroupAction": {
+        "file": "libs/helm/sidebar/src/lib/hlm-sidebar-group-action.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "button[hlmSidebarGroupAction]",
+        "exportAs": "hlmSidebarGroupAction"
+      },
+      "HlmSidebarGroupContent": {
+        "file": "libs/helm/sidebar/src/lib/hlm-sidebar-group-content.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "div[hlmSidebarGroupContent]",
+        "exportAs": "hlmSidebarGroupContent"
+      },
+      "HlmSidebarGroupLabel": {
+        "file": "libs/helm/sidebar/src/lib/hlm-sidebar-group-label.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "div[hlmSidebarGroupLabel], button[hlmSidebarGroupLabel]",
+        "exportAs": "hlmSidebarGroupLabel"
+      },
+      "HlmSidebarGroup": {
+        "file": "libs/helm/sidebar/src/lib/hlm-sidebar-group.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmSidebarGroup],hlm-sidebar-group",
+        "exportAs": "hlmSidebarGroup"
+      },
+      "HlmSidebarHeader": {
+        "file": "libs/helm/sidebar/src/lib/hlm-sidebar-header.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmSidebarHeader],hlm-sidebar-header",
+        "exportAs": "hlmSidebarHeader"
+      },
+      "HlmSidebarInput": {
+        "file": "libs/helm/sidebar/src/lib/hlm-sidebar-input.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "input[hlmSidebarInput]",
+        "exportAs": "hlmSidebarInput"
+      },
+      "HlmSidebarInset": {
+        "file": "libs/helm/sidebar/src/lib/hlm-sidebar-inset.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "main[hlmSidebarInset]",
+        "exportAs": "hlmSidebarInset"
+      },
+      "HlmSidebarMenuAction": {
+        "file": "libs/helm/sidebar/src/lib/hlm-sidebar-menu-action.ts",
+        "inputs": [
+          {
+            "name": "showOnHover",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "false",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "button[hlmSidebarMenuAction]",
+        "exportAs": "hlmSidebarMenuAction"
+      },
+      "HlmSidebarMenuBadge": {
+        "file": "libs/helm/sidebar/src/lib/hlm-sidebar-menu-badge.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmSidebarMenuBadge],hlm-sidebar-menu-badge",
+        "exportAs": "hlmSidebarMenuBadge"
+      },
+      "HlmSidebarMenuButton": {
+        "file": "libs/helm/sidebar/src/lib/hlm-sidebar-menu-button.ts",
+        "inputs": [
+          {
+            "name": "variant",
+            "type": "'default' | 'outline'",
+            "description": "",
+            "defaultValue": "'default'",
+            "required": false
+          },
+          {
+            "name": "size",
+            "type": "'default' | 'sm' | 'lg'",
+            "description": "",
+            "defaultValue": "'default'",
+            "required": false
+          },
+          {
+            "name": "isActive",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "closeMobileSidebarOnClick",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "this._config.closeMobileSidebarOnMenuButtonClick",
+            "required": false
+          },
+          {
+            "name": "tooltip",
+            "type": "BrnTooltipType",
+            "description": "",
+            "defaultValue": "null",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "button[hlmSidebarMenuButton], a[hlmSidebarMenuButton]",
+        "exportAs": "hlmSidebarMenuButton"
+      },
+      "HlmSidebarMenuItem": {
+        "file": "libs/helm/sidebar/src/lib/hlm-sidebar-menu-item.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "li[hlmSidebarMenuItem]",
+        "exportAs": "hlmSidebarMenuItem"
+      },
+      "HlmSidebarMenuSkeleton": {
+        "file": "libs/helm/sidebar/src/lib/hlm-sidebar-menu-skeleton.ts",
+        "inputs": [
+          {
+            "name": "showIcon",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "false",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "hlm-sidebar-menu-skeleton,div[hlmSidebarMenuSkeleton]",
+        "exportAs": "hlmSidebarMenuSkeleton"
+      },
+      "HlmSidebarMenuSubButton": {
+        "file": "libs/helm/sidebar/src/lib/hlm-sidebar-menu-sub-button.ts",
+        "inputs": [
+          {
+            "name": "closeMobileSidebarOnClick",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "this._config.closeMobileSidebarOnMenuButtonClick",
+            "required": false
+          },
+          {
+            "name": "size",
+            "type": "'sm' | 'md'",
+            "description": "",
+            "defaultValue": "'md'",
+            "required": false
+          },
+          {
+            "name": "isActive",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "false",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "a[hlmSidebarMenuSubButton], button[hlmSidebarMenuSubButton]",
+        "exportAs": "hlmSidebarMenuSubButton"
+      },
+      "HlmSidebarMenuSubItem": {
+        "file": "libs/helm/sidebar/src/lib/hlm-sidebar-menu-sub-item.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "li[hlmSidebarMenuSubItem]",
+        "exportAs": "hlmSidebarMenuSubItem"
+      },
+      "HlmSidebarMenuSub": {
+        "file": "libs/helm/sidebar/src/lib/hlm-sidebar-menu-sub.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "ul[hlmSidebarMenuSub]",
+        "exportAs": "hlmSidebarMenuSub"
+      },
+      "HlmSidebarMenu": {
+        "file": "libs/helm/sidebar/src/lib/hlm-sidebar-menu.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "ul[hlmSidebarMenu]",
+        "exportAs": "hlmSidebarMenu"
+      },
+      "HlmSidebarRail": {
+        "file": "libs/helm/sidebar/src/lib/hlm-sidebar-rail.ts",
+        "inputs": [
+          {
+            "name": "aria-label",
+            "type": "string",
+            "description": "",
+            "defaultValue": "'Toggle Sidebar'",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "button[hlmSidebarRail]",
+        "exportAs": "hlmSidebarRail"
+      },
+      "HlmSidebarSeparator": {
+        "file": "libs/helm/sidebar/src/lib/hlm-sidebar-separator.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmSidebarSeparator],hlm-sidebar-separator",
+        "exportAs": "hlmSidebarSeparator"
+      },
+      "HlmSidebarTrigger": {
+        "file": "libs/helm/sidebar/src/lib/hlm-sidebar-trigger.ts",
+        "inputs": [
+          {
+            "name": "srOnlyText",
+            "type": "string",
+            "description": "",
+            "defaultValue": "'Toggle Sidebar'",
+            "required": false
+          },
+          {
+            "name": "variant",
+            "type": "ButtonVariants['variant']",
+            "description": "",
+            "defaultValue": "this._config.variant",
+            "required": false
+          },
+          {
+            "name": "size",
+            "type": "ButtonVariants['size']",
+            "description": "",
+            "defaultValue": "this._config.size",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "button[hlmSidebarTrigger]",
+        "exportAs": "hlmSidebarTrigger"
+      },
+      "HlmSidebarWrapper": {
+        "file": "libs/helm/sidebar/src/lib/hlm-sidebar-wrapper.ts",
+        "inputs": [
+          {
+            "name": "sidebarWidth",
+            "type": "string",
+            "description": "",
+            "defaultValue": "this._config.sidebarWidth",
+            "required": false
+          },
+          {
+            "name": "sidebarWidthIcon",
+            "type": "string",
+            "description": "",
+            "defaultValue": "this._config.sidebarWidthIcon",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmSidebarWrapper],hlm-sidebar-wrapper",
+        "exportAs": "hlmSidebarWrapper"
+      },
+      "HlmSidebar": {
+        "file": "libs/helm/sidebar/src/lib/hlm-sidebar.ts",
+        "inputs": [
+          {
+            "name": "sidebarWidthMobile",
+            "type": "string",
+            "description": "",
+            "defaultValue": "this._config.sidebarWidthMobile",
+            "required": false
+          },
+          {
+            "name": "side",
+            "type": "'left' | 'right'",
+            "description": "",
+            "defaultValue": "'left'",
+            "required": false
+          },
+          {
+            "name": "variant",
+            "type": "SidebarVariant",
+            "description": "",
+            "defaultValue": "this._sidebarService.variant()",
+            "required": false
+          },
+          {
+            "name": "collapsible",
+            "type": "'offcanvas' | 'icon' | 'none'",
+            "description": "",
+            "defaultValue": "'offcanvas'",
+            "required": false
+          },
+          {
+            "name": "srOnlySheetTitle",
+            "type": "string",
+            "description": "",
+            "defaultValue": "'Sidebar'",
+            "required": false
+          },
+          {
+            "name": "srOnlySheetDescription",
+            "type": "string",
+            "description": "",
+            "defaultValue": "'Displays the mobile sidebar.'",
+            "required": false
+          },
+          {
+            "name": "sidebarContainerClass",
+            "type": "ClassValue",
+            "description": "",
+            "defaultValue": "''",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "hlm-sidebar",
+        "exportAs": "hlmSidebar"
+      }
+    }
+  }
+}

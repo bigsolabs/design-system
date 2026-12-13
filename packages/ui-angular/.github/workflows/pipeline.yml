@@ -1,0 +1,29 @@
+name: CI validation
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22.22.3, cache: npm }
+      # El peer local @bigso/tokens@0.0.0-local no está publicado; la biblioteca no lo necesita para compilar.
+      - run: npm ci --legacy-peer-deps
+      - name: Validate Conventional Commits
+        run: |
+          FROM="${{ github.event.pull_request.base.sha || github.event.before }}"
+          TO="${{ github.event.pull_request.head.sha || github.sha }}"
+          ZERO_SHA="0000000000000000000000000000000000000000"
+          if [ -z "$FROM" ] || [ "$FROM" = "$ZERO_SHA" ]; then
+            git log -1 --format=%B "$TO" | npx --no-install commitlint
+          else
+            npx --no-install commitlint --from "$FROM" --to "$TO"
+          fi
+      - run: npm test
+      - run: npm run build

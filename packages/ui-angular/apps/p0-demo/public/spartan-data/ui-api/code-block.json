@@ -1,0 +1,158 @@
+{
+  "code-block": {
+    "helm": {
+      "HlmCodeBlockActions": {
+        "file": "libs/helm/code-block/src/lib/hlm-code-block-actions.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmCodeBlockActions],hlm-code-block-actions",
+        "exportAs": "hlmCodeBlockActions"
+      },
+      "HlmCodeBlockContent": {
+        "file": "libs/helm/code-block/src/lib/hlm-code-block-content.ts",
+        "inputs": [
+          {
+            "name": "wrap",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "lineNumbers",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "startLine",
+            "type": "number",
+            "description": "",
+            "defaultValue": "1",
+            "required": false
+          },
+          {
+            "name": "code",
+            "type": "string",
+            "description": "When set, the code is rendered line by line instead of projecting `<ng-content />`.",
+            "defaultValue": null,
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "pre[hlmCodeBlockContent]",
+        "exportAs": "hlmCodeBlockContent"
+      },
+      "HlmCodeBlockCopyButton": {
+        "file": "libs/helm/code-block/src/lib/hlm-code-block-copy-button.ts",
+        "inputs": [
+          {
+            "name": "value",
+            "type": "string",
+            "description": "",
+            "defaultValue": "''",
+            "required": false
+          },
+          {
+            "name": "copyText",
+            "type": "string",
+            "description": "",
+            "defaultValue": "'Copy'",
+            "required": false
+          },
+          {
+            "name": "copiedText",
+            "type": "string",
+            "description": "",
+            "defaultValue": "'Copied'",
+            "required": false
+          },
+          {
+            "name": "variant",
+            "type": "ButtonVariants['variant']",
+            "description": "",
+            "defaultValue": "this._config.variant",
+            "required": false
+          },
+          {
+            "name": "size",
+            "type": "ButtonVariants['size']",
+            "description": "",
+            "defaultValue": "this._config.size",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "button[hlmCodeBlockCopyButton]",
+        "exportAs": "hlmCodeBlockCopyButton"
+      },
+      "HlmCodeBlockFooter": {
+        "file": "libs/helm/code-block/src/lib/hlm-code-block-footer.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmCodeBlockFooter],hlm-code-block-footer",
+        "exportAs": "hlmCodeBlockFooter"
+      },
+      "HlmCodeBlockHeader": {
+        "file": "libs/helm/code-block/src/lib/hlm-code-block-header.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmCodeBlockHeader],hlm-code-block-header",
+        "exportAs": "hlmCodeBlockHeader"
+      },
+      "HlmCodeBlockLine": {
+        "file": "libs/helm/code-block/src/lib/hlm-code-block-line.ts",
+        "inputs": [
+          {
+            "name": "variant",
+            "type": "CodeBlockLineVariants['variant']",
+            "description": "",
+            "defaultValue": "'default'",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "span[hlmCodeBlockLine]",
+        "exportAs": "hlmCodeBlockLine"
+      },
+      "HlmCodeBlockTitle": {
+        "file": "libs/helm/code-block/src/lib/hlm-code-block-title.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmCodeBlockTitle],hlm-code-block-title",
+        "exportAs": "hlmCodeBlockTitle"
+      },
+      "HlmCodeBlock": {
+        "file": "libs/helm/code-block/src/lib/hlm-code-block.ts",
+        "inputs": [
+          {
+            "name": "variant",
+            "type": "CodeBlockVariants['variant']",
+            "description": "",
+            "defaultValue": "'default'",
+            "required": false
+          },
+          {
+            "name": "size",
+            "type": "'default' | 'sm'",
+            "description": "",
+            "defaultValue": "'default'",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmCodeBlock],hlm-code-block",
+        "exportAs": "hlmCodeBlock"
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "chart": {
+    "helm": {
+      "HlmChart": {
+        "file": "libs/helm/chart/src/lib/hlm-chart.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "tanstack-chart[hlmChart]",
+        "exportAs": "hlmChart"
+      }
+    }
+  }
+}

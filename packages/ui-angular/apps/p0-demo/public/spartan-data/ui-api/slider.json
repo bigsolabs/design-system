@@ -1,0 +1,336 @@
+{
+  "slider": {
+    "brain": {
+      "BrnSliderRange": {
+        "file": "libs/brain/slider/src/lib/brn-slider-range.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnSliderRange]",
+        "exportAs": "brnSliderRange"
+      },
+      "BrnSliderThumb": {
+        "file": "libs/brain/slider/src/lib/brn-slider-thumb.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnSliderThumb]",
+        "exportAs": "brnSliderThumb"
+      },
+      "BrnSliderTick": {
+        "file": "libs/brain/slider/src/lib/brn-slider-tick.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnSliderTick]",
+        "exportAs": "brnSliderTick"
+      },
+      "BrnSliderTrack": {
+        "file": "libs/brain/slider/src/lib/brn-slider-track.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnSliderTrack]",
+        "exportAs": "brnSliderTrack"
+      },
+      "BrnSlider": {
+        "file": "libs/brain/slider/src/lib/brn-slider.ts",
+        "inputs": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "Unique identifier for the slider element. Auto-generated if not provided.",
+            "defaultValue": "`brn-slider-${++nextId}`",
+            "required": false
+          },
+          {
+            "name": "aria-label",
+            "type": "string | null",
+            "description": "Accessibility label for the slider. Forwarded to all thumbs.",
+            "defaultValue": "null",
+            "required": false
+          },
+          {
+            "name": "aria-labelledby",
+            "type": "string | null",
+            "description": "ID of the element that labels this slider for accessibility. Forwarded to all thumbs.",
+            "defaultValue": "null",
+            "required": false
+          },
+          {
+            "name": "value",
+            "type": "number[]",
+            "description": "The current slider value(s).\n\nFor single-thumb sliders, this contains one value.\nFor range sliders, values are kept sorted in ascending order.",
+            "defaultValue": "[]",
+            "required": false
+          },
+          {
+            "name": "min",
+            "type": "number",
+            "description": "Minimum allowed slider value.",
+            "defaultValue": "0",
+            "required": false
+          },
+          {
+            "name": "max",
+            "type": "number",
+            "description": "Maximum allowed slider value.",
+            "defaultValue": "100",
+            "required": false
+          },
+          {
+            "name": "step",
+            "type": "number",
+            "description": "Step increment used when changing values.",
+            "defaultValue": "1",
+            "required": false
+          },
+          {
+            "name": "minStepsBetweenThumbs",
+            "type": "number",
+            "description": "Minimum number of steps required between thumbs in a range slider.",
+            "defaultValue": "0",
+            "required": false
+          },
+          {
+            "name": "maxStepsBetweenThumbs",
+            "type": "number",
+            "description": "Maximum number of steps allowed between thumbs in a range slider.",
+            "defaultValue": "Number.POSITIVE_INFINITY",
+            "required": false
+          },
+          {
+            "name": "preventStepOverThumb",
+            "type": "boolean",
+            "description": "Whether a thumb is prevented from being dragged past its neighbouring thumbs in a range slider.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "description": "Whether the slider is disabled.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "inverted",
+            "type": "boolean",
+            "description": "Whether the slider direction is inverted.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "orientation",
+            "type": "'horizontal' | 'vertical'",
+            "description": "Slider orientation.",
+            "defaultValue": "'horizontal'",
+            "required": false
+          },
+          {
+            "name": "showTicks",
+            "type": "boolean",
+            "description": "Whether tick marks should be displayed.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "maxTicks",
+            "type": "number",
+            "description": "Maximum number of ticks to render. Excess ticks are evenly distributed.",
+            "defaultValue": "25",
+            "required": false
+          },
+          {
+            "name": "tickLabelInterval",
+            "type": "number",
+            "description": "Interval at which tick labels are shown. A value of `2` shows a label every second tick.",
+            "defaultValue": "2",
+            "required": false
+          },
+          {
+            "name": "formatTick",
+            "type": "(tick: number) => string",
+            "description": "Defines how the tick should be displayed in the UI.",
+            "defaultValue": "(tick) => tick.toString()",
+            "required": false
+          },
+          {
+            "name": "draggableRange",
+            "type": "boolean",
+            "description": "Whether dragging the selected range should move all thumbs together.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "draggableRangeOnly",
+            "type": "boolean",
+            "description": "Whether only dragging the range should work (overrides normal track clicks).",
+            "defaultValue": "false",
+            "required": false
+          }
+        ],
+        "outputs": [
+          {
+            "name": "valueChange",
+            "type": "number[]",
+            "description": "Emits when the value changes."
+          }
+        ],
+        "models": [],
+        "selector": "[brnSlider]",
+        "exportAs": "brnSlider"
+      }
+    },
+    "helm": {
+      "HlmSlider": {
+        "file": "libs/helm/slider/src/lib/hlm-slider.ts",
+        "inputs": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "Unique identifier for the slider element. Auto-generated if not provided.",
+            "defaultValue": "`brn-slider-${++nextId}`",
+            "required": false
+          },
+          {
+            "name": "value",
+            "type": "number[]",
+            "description": "The current slider value(s).\n\nFor single-thumb sliders, this contains one value.\nFor range sliders, values are kept sorted in ascending order.",
+            "defaultValue": "[]",
+            "required": false
+          },
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "description": "Whether the slider is disabled.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "min",
+            "type": "number",
+            "description": "Minimum allowed slider value.",
+            "defaultValue": "0",
+            "required": false
+          },
+          {
+            "name": "max",
+            "type": "number",
+            "description": "Maximum allowed slider value.",
+            "defaultValue": "100",
+            "required": false
+          },
+          {
+            "name": "step",
+            "type": "number",
+            "description": "Step increment used when changing values.",
+            "defaultValue": "1",
+            "required": false
+          },
+          {
+            "name": "minStepsBetweenThumbs",
+            "type": "number",
+            "description": "Minimum number of steps required between thumbs in a range slider.",
+            "defaultValue": "0",
+            "required": false
+          },
+          {
+            "name": "maxStepsBetweenThumbs",
+            "type": "number",
+            "description": "Maximum number of steps allowed between thumbs in a range slider.",
+            "defaultValue": "Number.POSITIVE_INFINITY",
+            "required": false
+          },
+          {
+            "name": "preventStepOverThumb",
+            "type": "boolean",
+            "description": "Whether a thumb is prevented from being dragged past its neighbouring thumbs in a range slider.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "inverted",
+            "type": "boolean",
+            "description": "Whether the slider direction is inverted.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "orientation",
+            "type": "'horizontal' | 'vertical'",
+            "description": "Slider orientation.",
+            "defaultValue": "'horizontal'",
+            "required": false
+          },
+          {
+            "name": "showTicks",
+            "type": "boolean",
+            "description": "Whether tick marks should be displayed.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "maxTicks",
+            "type": "number",
+            "description": "Maximum number of ticks to render. Excess ticks are evenly distributed.",
+            "defaultValue": "25",
+            "required": false
+          },
+          {
+            "name": "tickLabelInterval",
+            "type": "number",
+            "description": "Interval at which tick labels are shown. A value of `2` shows a label every second tick.",
+            "defaultValue": "2",
+            "required": false
+          },
+          {
+            "name": "formatTick",
+            "type": "(tick: number) => string",
+            "description": "Defines how the tick should be displayed in the UI.",
+            "defaultValue": "(tick) => tick.toString()",
+            "required": false
+          },
+          {
+            "name": "draggableRange",
+            "type": "boolean",
+            "description": "Whether dragging the selected range should move all thumbs together.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "draggableRangeOnly",
+            "type": "boolean",
+            "description": "Whether only dragging the range should work (overrides normal track clicks).",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "aria-label",
+            "type": "string | null",
+            "description": "Accessibility label for the slider. Forwarded to all thumbs.",
+            "defaultValue": "null",
+            "required": false
+          },
+          {
+            "name": "aria-labelledby",
+            "type": "string | null",
+            "description": "ID of the element that labels this slider for accessibility. Forwarded to all thumbs.",
+            "defaultValue": "null",
+            "required": false
+          }
+        ],
+        "outputs": [
+          {
+            "name": "valueChange",
+            "type": "number[]",
+            "description": "Emits when the value changes."
+          }
+        ],
+        "models": [],
+        "selector": "hlm-slider, brn-slider [hlm]",
+        "exportAs": "hlmSlider"
+      }
+    }
+  }
+}

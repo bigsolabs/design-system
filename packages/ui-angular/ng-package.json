@@ -1,0 +1,19 @@
+{
+  "$schema": "./node_modules/ng-packagr/ng-package.schema.json",
+  "dest": "dist",
+  "assets": [
+    {
+      "glob": "LICENSE.md",
+      "input": "projects/ui-angular/src/lib/spartan",
+      "output": "spartan"
+    },
+    {
+      "glob": "style-luma.css",
+      "input": "projects/ui-angular/src/lib/spartan",
+      "output": "spartan"
+    }
+  ],
+  "lib": {
+    "entryFile": "projects/ui-angular/src/public-api.ts"
+  }
+}

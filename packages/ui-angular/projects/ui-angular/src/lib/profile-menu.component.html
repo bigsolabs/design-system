@@ -1,0 +1,109 @@
+<div class="inline-flex min-w-0" [class.w-full]="placement === 'sidebar'">
+  <button
+    hlmBtn
+    variant="ghost"
+    type="button"
+    [id]="id"
+    class="h-11 max-w-full gap-2.5 rounded-lg px-2.5 group-data-[collapsible=icon]:size-10 group-data-[collapsible=icon]:justify-center group-data-[collapsible=icon]:px-0"
+    [class.w-full]="placement === 'sidebar'"
+    [class.justify-start]="placement === 'sidebar'"
+    [class.text-sidebar-foreground]="placement === 'sidebar'"
+    [class.hover:bg-sidebar-accent]="placement === 'sidebar'"
+    [class.text-foreground]="placement !== 'sidebar'"
+    [class.hover:bg-muted]="placement !== 'sidebar'"
+    [attr.aria-label]="triggerAriaLabel"
+    [hlmDropdownMenuTrigger]="menu"
+    align="end"
+    [side]="placement === 'sidebar' ? 'right' : 'bottom'"
+    (hlmDropdownMenuOpened)="setMenuOpen(true)"
+    (hlmDropdownMenuClosed)="setMenuOpen(false)"
+  >
+    <hlm-avatar size="sm" class="size-8 shrink-0">
+      <span hlmAvatarFallback class="bg-primary text-primary-foreground">{{ user.initials }}</span>
+    </hlm-avatar>
+    @if (!compact) { <span class="max-w-36 truncate text-sm font-medium group-data-[collapsible=icon]:hidden">{{ user.name }}</span> }
+    <ng-icon name="lucideChevronDown" aria-hidden="true" class="size-4 shrink-0 group-data-[collapsible=icon]:hidden" />
+  </button>
+
+  <ng-template #menu>
+    <hlm-dropdown-menu class="!w-72 !max-w-[calc(100vw-1rem)] !rounded-xl !p-1 shadow-lg max-h-[min(80dvh,32rem)] overflow-y-auto" [attr.aria-busy]="busy">
+      <div class="flex items-center gap-2.5 px-2 py-2">
+        <hlm-avatar size="sm" class="size-9 shrink-0">
+          <span hlmAvatarFallback class="bg-primary text-primary-foreground">{{ user.initials }}</span>
+        </hlm-avatar>
+        <div class="grid min-w-0 leading-tight">
+          <strong class="truncate text-sm font-semibold">{{ user.name }}</strong>
+          <span class="mt-0.5 truncate text-xs text-muted-foreground">{{ user.email }}</span>
+        </div>
+      </div>
+
+      <hlm-dropdown-menu-separator class="my-1" />
+      <hlm-dropdown-menu-group>
+        <hlm-dropdown-menu-label class="!px-2 !py-1.5 text-[11px] font-semibold uppercase tracking-wide">Cuenta</hlm-dropdown-menu-label>
+        <button hlmDropdownMenuItem class="min-h-9 !rounded-lg !px-2.5 !py-1.5 text-[13px]" [disabled]="busy" (click)="requestAction(profileRequested)"><ng-icon name="lucideUserRound" class="size-4 text-muted-foreground" aria-hidden="true" />Mi perfil</button>
+        <button hlmDropdownMenuItem class="min-h-9 !rounded-lg !px-2.5 !py-1.5 text-[13px]" [disabled]="busy" (click)="requestAction(settingsRequested)"><ng-icon name="lucideSettings" class="size-4 text-muted-foreground" aria-hidden="true" />Configuración</button>
+        <button hlmDropdownMenuItem class="min-h-9 !rounded-lg !px-2.5 !py-1.5 text-[13px]" [disabled]="busy" (click)="requestAction(helpRequested)"><ng-icon name="lucideCircleHelp" class="size-4 text-muted-foreground" aria-hidden="true" />Ayuda y soporte</button>
+      </hlm-dropdown-menu-group>
+
+      @if (currentTenant) {
+        <hlm-dropdown-menu-separator class="my-1" />
+        <hlm-dropdown-menu-group>
+          <hlm-dropdown-menu-label class="!px-2 !py-1.5 text-[11px] font-semibold uppercase tracking-wide">Organización o espacio</hlm-dropdown-menu-label>
+          @if (tenants.length > 1) {
+            <button hlmDropdownMenuItem class="min-h-9 !rounded-lg !px-2.5 !py-1.5 text-[13px]" [disabled]="busy" [hlmDropdownMenuSubTrigger]="tenantMenu" side="right" align="start">
+              <ng-icon name="lucideBuilding2" class="size-4 shrink-0 text-muted-foreground" aria-hidden="true" />
+              <span class="min-w-0 flex-1 truncate">{{ currentTenant.name }}</span>
+              <hlm-dropdown-menu-item-sub-indicator />
+            </button>
+            <ng-template #tenantMenu>
+              <hlm-dropdown-menu-sub class="!w-64 !max-w-[calc(100vw-1rem)] !rounded-xl !p-1 shadow-lg">
+                @for (tenant of tenants; track tenant.id) {
+                  <button hlmDropdownMenuItem class="min-h-10 !rounded-lg !px-2.5 !py-1.5 text-[13px]" [disabled]="busy || tenant.id === currentTenantId" (click)="selectTenant(tenant.id)">
+                    <span class="grid min-w-0 flex-1 leading-tight"><strong class="truncate">{{ tenant.name }}</strong><small class="mt-0.5 truncate text-xs text-muted-foreground">{{ tenant.role || '' }}</small></span>
+                    @if (tenant.id === currentTenantId) { <span class="ml-auto text-[11px] font-medium text-muted-foreground">Actual</span> }
+                  </button>
+                }
+              </hlm-dropdown-menu-sub>
+            </ng-template>
+          } @else {
+            <div class="flex items-center gap-2 px-2.5 py-1.5 text-[13px] text-muted-foreground"><ng-icon name="lucideBuilding2" class="size-4" aria-hidden="true" /><span class="truncate">{{ currentTenant.name }}</span></div>
+          }
+        </hlm-dropdown-menu-group>
+      }
+
+      @if (activeApplications.length) {
+        <hlm-dropdown-menu-separator class="my-1" />
+        <hlm-dropdown-menu-group>
+          <hlm-dropdown-menu-label class="!px-2 !py-1.5 text-[11px] font-semibold uppercase tracking-wide">Sesión activa</hlm-dropdown-menu-label>
+          <button hlmDropdownMenuItem class="min-h-9 !rounded-lg !px-2.5 !py-1.5 text-[13px]" [hlmDropdownMenuSubTrigger]="applicationsMenu" side="right" align="start">
+            <ng-icon name="lucidePanelsTopLeft" class="size-4 shrink-0 text-muted-foreground" aria-hidden="true" />
+            <span class="flex-1">Aplicaciones</span>
+            <span class="text-xs text-muted-foreground">{{ activeApplications.length }}</span>
+            <hlm-dropdown-menu-item-sub-indicator />
+          </button>
+          <ng-template #applicationsMenu>
+            <hlm-dropdown-menu-sub class="!w-64 !max-w-[calc(100vw-1rem)] !rounded-xl !p-1 shadow-lg max-h-[min(70dvh,24rem)] overflow-y-auto">
+              @for (app of activeApplications; track app.appId) {
+                <button hlmDropdownMenuItem class="min-h-9 !rounded-lg !px-2.5 !py-1.5 text-[13px]" disabled>
+                  @if (app.logoUrl) { <img class="size-6 rounded-md object-contain" [src]="app.logoUrl" alt="" /> }
+                  @else { <span class="grid size-6 shrink-0 place-items-center rounded-md bg-muted text-xs font-semibold text-muted-foreground">{{ app.name.charAt(0) }}</span> }
+                  <span class="min-w-0 flex-1 truncate">{{ app.name }}</span>
+                  @if (app.name === currentApplicationName) { <span class="text-[11px] font-medium text-muted-foreground">Actual</span> }
+                </button>
+              }
+            </hlm-dropdown-menu-sub>
+          </ng-template>
+        </hlm-dropdown-menu-group>
+      }
+
+      <hlm-dropdown-menu-separator class="my-1" />
+      <hlm-dropdown-menu-group>
+        <hlm-dropdown-menu-label class="!px-2 !py-1.5 text-[11px] font-semibold uppercase tracking-wide">Sesión</hlm-dropdown-menu-label>
+        <button hlmDropdownMenuItem variant="destructive" class="min-h-9 !rounded-lg !px-2.5 !py-1.5 text-[13px]" [disabled]="busy" (click)="requestLogout('global')"><ng-icon name="lucideLogOut" class="size-4" aria-hidden="true" />{{ pending ? 'Cerrando sesión…' : 'Cerrar sesión en todas las aplicaciones' }}</button>
+        @if (activeApplications.length > 1) {
+          <button hlmDropdownMenuItem class="min-h-9 !rounded-lg !px-2.5 !py-1.5 text-[13px]" [disabled]="busy" (click)="requestLogout('application')"><ng-icon name="lucidePanelsTopLeft" class="size-4 text-muted-foreground" aria-hidden="true" />Cerrar sesión solo en {{ currentApplicationName }}</button>
+        }
+      </hlm-dropdown-menu-group>
+    </hlm-dropdown-menu>
+  </ng-template>
+</div>

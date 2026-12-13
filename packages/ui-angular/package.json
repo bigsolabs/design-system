@@ -1,0 +1,100 @@
+{
+  "name": "@bigso/ui",
+  "version": "0.0.0-local",
+  "description": "Componentes Angular canónicos del ecosistema BIGSO",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cmontesvergara/bigso-ui-angular.git"
+  },
+  "type": "module",
+  "module": "dist/fesm2022/bigso-ui.mjs",
+  "typings": "dist/types/bigso-ui.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/types/bigso-ui.d.ts",
+      "default": "./dist/fesm2022/bigso-ui.mjs"
+    },
+    "./spartan/luma.css": {
+      "style": "./dist/spartan/style-luma.css",
+      "default": "./dist/spartan/style-luma.css"
+    }
+  },
+  "files": [
+    "dist/fesm2022/",
+    "dist/types/",
+    "dist/package.json",
+    "dist/spartan/",
+    "dist/README.md",
+    "docs/layouts-api.md"
+  ],
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "scripts": {
+    "build": "ng-packagr -p ng-package.json",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "@angular/common": "22.3.0",
+    "@angular/core": "22.3.0",
+    "@angular/router": "22.3.0",
+    "@bigso/tokens": "0.0.0-local",
+    "@ng-icons/core": "32.0.0",
+    "rxjs": "7.8.2",
+    "@ng-icons/lucide": "32.0.0",
+    "@angular/cdk": "22.3.0",
+    "@spartan-ng/brain": "1.11.2",
+    "class-variance-authority": "0.7.1",
+    "cn": "0.5.2",
+    "@tanstack/angular-charts": "0.16.0",
+    "@tanstack/charts": "0.16.0",
+    "embla-carousel": "8.6.0",
+    "embla-carousel-angular": "22.0.0",
+    "embla-carousel-reactive-utils": "8.6.0",
+    "@angular/forms": "22.3.0",
+    "ngx-scrollbar": "19.1.5"
+  },
+  "dependencies": {
+    "tslib": "^2.8.1"
+  },
+  "devDependencies": {
+    "@angular/common": "22.3.0",
+    "@angular/compiler": "22.3.0",
+    "@angular/compiler-cli": "22.3.0",
+    "@angular/core": "22.3.0",
+    "@angular/router": "22.3.0",
+    "@commitlint/cli": "^20.4.3",
+    "@commitlint/config-conventional": "^20.4.3",
+    "@ng-icons/core": "32.0.0",
+    "@semantic-release/changelog": "^6.0.3",
+    "@semantic-release/commit-analyzer": "^13.0.1",
+    "@semantic-release/git": "^10.0.1",
+    "@semantic-release/npm": "^12.0.2",
+    "@semantic-release/release-notes-generator": "^14.1.0",
+    "ng-packagr": "22.3.0",
+    "rxjs": "7.8.2",
+    "semantic-release": "^25.0.0",
+    "typescript": "6.0.3",
+    "vitest": "^2.1.9",
+    "@ng-icons/lucide": "32.0.0",
+    "@angular/cdk": "22.3.0",
+    "@spartan-ng/brain": "1.11.2",
+    "class-variance-authority": "0.7.1",
+    "cn": "0.5.2",
+    "@tanstack/angular-charts": "0.16.0",
+    "@tanstack/charts": "0.16.0",
+    "embla-carousel": "8.6.0",
+    "embla-carousel-angular": "22.0.0",
+    "embla-carousel-reactive-utils": "8.6.0",
+    "@angular/forms": "22.3.0",
+    "@angular/platform-browser": "22.3.0",
+    "@bigso/tokens": "file:artifacts/bigso-tokens-local.tgz",
+    "ngx-scrollbar": "19.1.5"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
+  }
+}

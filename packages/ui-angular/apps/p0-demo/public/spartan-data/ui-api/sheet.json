@@ -1,0 +1,518 @@
+{
+  "sheet": {
+    "brain": {
+      "BrnSheetClose": {
+        "file": "libs/brain/sheet/src/lib/brn-sheet-close.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "button[brnSheetClose]",
+        "exportAs": "brnSheetClose"
+      },
+      "BrnSheetContent": {
+        "file": "libs/brain/sheet/src/lib/brn-sheet-content.ts",
+        "inputs": [
+          {
+            "name": "class",
+            "type": "string | null | undefined",
+            "description": "",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "context",
+            "type": "T | undefined",
+            "description": "",
+            "defaultValue": "undefined",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnSheetContent]",
+        "exportAs": "brnSheetContent"
+      },
+      "BrnSheetDescription": {
+        "file": "libs/brain/sheet/src/lib/brn-sheet-description.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnSheetDescription]",
+        "exportAs": "brnSheetDescription"
+      },
+      "BrnSheetOverlay": {
+        "file": "libs/brain/sheet/src/lib/brn-sheet-overlay.ts",
+        "inputs": [
+          {
+            "name": "class",
+            "type": "string | null | undefined",
+            "description": "",
+            "defaultValue": "undefined",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnSheetOverlay],brn-sheet-overlay",
+        "exportAs": "brnSheetOverlay"
+      },
+      "BrnSheetTitle": {
+        "file": "libs/brain/sheet/src/lib/brn-sheet-title.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnSheetTitle]",
+        "exportAs": "brnSheetTitle"
+      },
+      "BrnSheetTrigger": {
+        "file": "libs/brain/sheet/src/lib/brn-sheet-trigger.ts",
+        "inputs": [
+          {
+            "name": "side",
+            "type": "'top' | 'bottom' | 'left' | 'right' | undefined",
+            "description": "Override the side from where the sheet appears for this trigger.",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "id",
+            "type": "string",
+            "description": "",
+            "defaultValue": "`brn-dialog-trigger-${++triggerIdSequence}`",
+            "required": false
+          },
+          {
+            "name": "type",
+            "type": "'button' | 'submit' | 'reset'",
+            "description": "",
+            "defaultValue": "'button'",
+            "required": false
+          },
+          {
+            "name": "brnDialogTriggerFor",
+            "type": "BrnDialog | undefined",
+            "description": "",
+            "defaultValue": "undefined",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "button[brnSheetTrigger]",
+        "exportAs": "brnSheetTrigger"
+      },
+      "BrnSheet": {
+        "file": "libs/brain/sheet/src/lib/brn-sheet.ts",
+        "inputs": [
+          {
+            "name": "side",
+            "type": "'top' | 'bottom' | 'left' | 'right'",
+            "description": "Specifies the side of the screen where the sheet will appear.",
+            "defaultValue": "'top'",
+            "required": false
+          },
+          {
+            "name": "id",
+            "type": "string",
+            "description": "",
+            "defaultValue": "nextBrnDialogId()",
+            "required": false
+          },
+          {
+            "name": "state",
+            "type": "BrnDialogState | null",
+            "description": "",
+            "defaultValue": "null",
+            "required": false
+          },
+          {
+            "name": "role",
+            "type": "BrnDialogOptions['role']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.role",
+            "required": false
+          },
+          {
+            "name": "hasBackdrop",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "this._defaultOptions.hasBackdrop",
+            "required": false
+          },
+          {
+            "name": "positionStrategy",
+            "type": "BrnDialogOptions['positionStrategy']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.positionStrategy",
+            "required": false
+          },
+          {
+            "name": "scrollStrategy",
+            "type": "BrnDialogOptions['scrollStrategy'] | 'close' | 'reposition' | null",
+            "description": "",
+            "defaultValue": "this._defaultOptions.scrollStrategy",
+            "required": false
+          },
+          {
+            "name": "restoreFocus",
+            "type": "BrnDialogOptions['restoreFocus']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.restoreFocus",
+            "required": false
+          },
+          {
+            "name": "closeOnOutsidePointerEvents",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "this._defaultOptions.closeOnOutsidePointerEvents",
+            "required": false
+          },
+          {
+            "name": "attachTo",
+            "type": "BrnDialogOptions['attachTo']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.attachTo",
+            "required": false
+          },
+          {
+            "name": "attachPositions",
+            "type": "BrnDialogOptions['attachPositions']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.attachPositions",
+            "required": false
+          },
+          {
+            "name": "autoFocus",
+            "type": "BrnDialogOptions['autoFocus']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.autoFocus",
+            "required": false
+          },
+          {
+            "name": "disableClose",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "this._defaultOptions.disableClose",
+            "required": false
+          },
+          {
+            "name": "aria-describedby",
+            "type": "BrnDialogOptions['ariaDescribedBy']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.ariaDescribedBy",
+            "required": false
+          },
+          {
+            "name": "aria-labelledby",
+            "type": "BrnDialogOptions['ariaLabelledBy']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.ariaLabelledBy",
+            "required": false
+          },
+          {
+            "name": "aria-label",
+            "type": "BrnDialogOptions['ariaLabel']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.ariaLabel",
+            "required": false
+          },
+          {
+            "name": "aria-modal",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "this._defaultOptions.ariaModal",
+            "required": false
+          }
+        ],
+        "outputs": [
+          {
+            "name": "closed",
+            "type": "TResult",
+            "description": ""
+          },
+          {
+            "name": "stateChanged",
+            "type": "BrnDialogState",
+            "description": ""
+          }
+        ],
+        "models": [],
+        "selector": "[brnSheet],brn-sheet",
+        "exportAs": "brnSheet"
+      }
+    },
+    "helm": {
+      "HlmSheetClose": {
+        "file": "libs/helm/sheet/src/lib/hlm-sheet-close.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "button[hlmSheetClose]",
+        "exportAs": "hlmSheetClose"
+      },
+      "HlmSheetContent": {
+        "file": "libs/helm/sheet/src/lib/hlm-sheet-content.ts",
+        "inputs": [
+          {
+            "name": "showCloseButton",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "true",
+            "required": false
+          },
+          {
+            "name": "closeLabel",
+            "type": "string",
+            "description": "",
+            "defaultValue": "'Close'",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "hlm-sheet-content",
+        "exportAs": "hlmSheetContent"
+      },
+      "HlmSheetDescription": {
+        "file": "libs/helm/sheet/src/lib/hlm-sheet-description.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmSheetDescription]",
+        "exportAs": "hlmSheetDescription"
+      },
+      "HlmSheetFooter": {
+        "file": "libs/helm/sheet/src/lib/hlm-sheet-footer.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmSheetFooter],hlm-sheet-footer",
+        "exportAs": "hlmSheetFooter"
+      },
+      "HlmSheetHeader": {
+        "file": "libs/helm/sheet/src/lib/hlm-sheet-header.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmSheetHeader],hlm-sheet-header",
+        "exportAs": "hlmSheetHeader"
+      },
+      "HlmSheetOverlay": {
+        "file": "libs/helm/sheet/src/lib/hlm-sheet-overlay.ts",
+        "inputs": [
+          {
+            "name": "class",
+            "type": "ClassValue",
+            "description": "",
+            "defaultValue": "''",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmSheetOverlay],hlm-sheet-overlay",
+        "exportAs": "hlmSheetOverlay"
+      },
+      "HlmSheetPortal": {
+        "file": "libs/helm/sheet/src/lib/hlm-sheet-portal.ts",
+        "inputs": [
+          {
+            "name": "context",
+            "type": "T | undefined",
+            "description": "",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "class",
+            "type": "string | null | undefined",
+            "description": "",
+            "defaultValue": "undefined",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmSheetPortal]",
+        "exportAs": "hlmSheetPortal"
+      },
+      "HlmSheetTitle": {
+        "file": "libs/helm/sheet/src/lib/hlm-sheet-title.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmSheetTitle]",
+        "exportAs": "hlmSheetTitle"
+      },
+      "HlmSheetTrigger": {
+        "file": "libs/helm/sheet/src/lib/hlm-sheet-trigger.ts",
+        "inputs": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "",
+            "defaultValue": "`brn-dialog-trigger-${++triggerIdSequence}`",
+            "required": false
+          },
+          {
+            "name": "side",
+            "type": "'top' | 'bottom' | 'left' | 'right' | undefined",
+            "description": "Override the side from where the sheet appears for this trigger.",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "type",
+            "type": "'button' | 'submit' | 'reset'",
+            "description": "",
+            "defaultValue": "'button'",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "button[hlmSheetTrigger]",
+        "exportAs": "hlmSheetTrigger"
+      },
+      "HlmSheet": {
+        "file": "libs/helm/sheet/src/lib/hlm-sheet.ts",
+        "inputs": [
+          {
+            "name": "side",
+            "type": "'top' | 'bottom' | 'left' | 'right'",
+            "description": "Specifies the side of the screen where the sheet will appear.",
+            "defaultValue": "'top'",
+            "required": false
+          },
+          {
+            "name": "id",
+            "type": "string",
+            "description": "",
+            "defaultValue": "nextBrnDialogId()",
+            "required": false
+          },
+          {
+            "name": "state",
+            "type": "BrnDialogState | null",
+            "description": "",
+            "defaultValue": "null",
+            "required": false
+          },
+          {
+            "name": "role",
+            "type": "BrnDialogOptions['role']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.role",
+            "required": false
+          },
+          {
+            "name": "hasBackdrop",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "this._defaultOptions.hasBackdrop",
+            "required": false
+          },
+          {
+            "name": "positionStrategy",
+            "type": "BrnDialogOptions['positionStrategy']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.positionStrategy",
+            "required": false
+          },
+          {
+            "name": "scrollStrategy",
+            "type": "BrnDialogOptions['scrollStrategy'] | 'close' | 'reposition' | null",
+            "description": "",
+            "defaultValue": "this._defaultOptions.scrollStrategy",
+            "required": false
+          },
+          {
+            "name": "restoreFocus",
+            "type": "BrnDialogOptions['restoreFocus']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.restoreFocus",
+            "required": false
+          },
+          {
+            "name": "closeOnOutsidePointerEvents",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "this._defaultOptions.closeOnOutsidePointerEvents",
+            "required": false
+          },
+          {
+            "name": "attachTo",
+            "type": "BrnDialogOptions['attachTo']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.attachTo",
+            "required": false
+          },
+          {
+            "name": "attachPositions",
+            "type": "BrnDialogOptions['attachPositions']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.attachPositions",
+            "required": false
+          },
+          {
+            "name": "autoFocus",
+            "type": "BrnDialogOptions['autoFocus']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.autoFocus",
+            "required": false
+          },
+          {
+            "name": "disableClose",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "this._defaultOptions.disableClose",
+            "required": false
+          },
+          {
+            "name": "aria-describedby",
+            "type": "BrnDialogOptions['ariaDescribedBy']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.ariaDescribedBy",
+            "required": false
+          },
+          {
+            "name": "aria-labelledby",
+            "type": "BrnDialogOptions['ariaLabelledBy']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.ariaLabelledBy",
+            "required": false
+          },
+          {
+            "name": "aria-label",
+            "type": "BrnDialogOptions['ariaLabel']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.ariaLabel",
+            "required": false
+          },
+          {
+            "name": "aria-modal",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "this._defaultOptions.ariaModal",
+            "required": false
+          }
+        ],
+        "outputs": [
+          {
+            "name": "closed",
+            "type": "TResult",
+            "description": ""
+          },
+          {
+            "name": "stateChanged",
+            "type": "BrnDialogState",
+            "description": ""
+          }
+        ],
+        "models": [],
+        "selector": "hlm-sheet",
+        "exportAs": "hlmSheet"
+      }
+    }
+  }
+}

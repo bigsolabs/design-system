@@ -1,0 +1,125 @@
+{
+  "collapsible": {
+    "brain": {
+      "BrnCollapsibleContent": {
+        "file": "libs/brain/collapsible/src/lib/brn-collapsible-content.ts",
+        "inputs": [
+          {
+            "name": "id",
+            "type": "string | null | undefined",
+            "description": "The id of the collapsible content element.",
+            "defaultValue": null,
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnCollapsibleContent],brn-collapsible-content",
+        "exportAs": "brnCollapsibleContent"
+      },
+      "BrnCollapsibleTrigger": {
+        "file": "libs/brain/collapsible/src/lib/brn-collapsible-trigger.ts",
+        "inputs": [
+          {
+            "name": "type",
+            "type": "'button' | 'submit' | 'reset'",
+            "description": "",
+            "defaultValue": "'button'",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "button[brnCollapsibleTrigger]",
+        "exportAs": "brnCollapsibleTrigger"
+      },
+      "BrnCollapsible": {
+        "file": "libs/brain/collapsible/src/lib/brn-collapsible.ts",
+        "inputs": [
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "description": "The disabled state of the collapsible component.",
+            "defaultValue": "false",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [
+          {
+            "name": "expanded",
+            "type": "boolean",
+            "description": "The expanded or collapsed state of the collapsible component.",
+            "defaultValue": "false",
+            "required": false
+          }
+        ],
+        "selector": "[brnCollapsible],brn-collapsible",
+        "exportAs": "brnCollapsible"
+      }
+    },
+    "helm": {
+      "HlmCollapsibleContent": {
+        "file": "libs/helm/collapsible/src/lib/hlm-collapsible-content.ts",
+        "inputs": [
+          {
+            "name": "id",
+            "type": "string | null | undefined",
+            "description": "The id of the collapsible content element.",
+            "defaultValue": null,
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmCollapsibleContent],hlm-collapsible-content",
+        "exportAs": "hlmCollapsibleContent"
+      },
+      "HlmCollapsibleTrigger": {
+        "file": "libs/helm/collapsible/src/lib/hlm-collapsible-trigger.ts",
+        "inputs": [
+          {
+            "name": "type",
+            "type": "'button' | 'submit' | 'reset'",
+            "description": "",
+            "defaultValue": "'button'",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "button[hlmCollapsibleTrigger]",
+        "exportAs": "hlmCollapsibleTrigger"
+      },
+      "HlmCollapsible": {
+        "file": "libs/helm/collapsible/src/lib/hlm-collapsible.ts",
+        "inputs": [
+          {
+            "name": "expanded",
+            "type": "boolean",
+            "description": "The expanded or collapsed state of the collapsible component.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "description": "The disabled state of the collapsible component.",
+            "defaultValue": "false",
+            "required": false
+          }
+        ],
+        "outputs": [
+          {
+            "name": "expandedChange",
+            "type": "boolean",
+            "description": "The expanded or collapsed state of the collapsible component."
+          }
+        ],
+        "models": [],
+        "selector": "[hlmCollapsible],hlm-collapsible",
+        "exportAs": "hlmCollapsible"
+      }
+    }
+  }
+}

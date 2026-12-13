@@ -1,0 +1,54 @@
+{
+  "button": {
+    "brain": {
+      "BrnButton": {
+        "file": "libs/brain/button/src/lib/brn-button.ts",
+        "inputs": [
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "false",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "a[brnButton], button[brnButton]",
+        "exportAs": "brnButton"
+      }
+    },
+    "helm": {
+      "HlmButton": {
+        "file": "libs/helm/button/src/lib/hlm-button.ts",
+        "inputs": [
+          {
+            "name": "variant",
+            "type": "ButtonVariants['variant']",
+            "description": "",
+            "defaultValue": "this._config.variant",
+            "required": false
+          },
+          {
+            "name": "size",
+            "type": "ButtonVariants['size']",
+            "description": "",
+            "defaultValue": "this._config.size",
+            "required": false
+          },
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "false",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "button[hlmBtn], a[hlmBtn]",
+        "exportAs": "hlmBtn"
+      }
+    }
+  }
+}

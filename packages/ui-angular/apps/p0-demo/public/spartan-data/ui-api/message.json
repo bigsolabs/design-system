@@ -1,0 +1,62 @@
+{
+  "message": {
+    "helm": {
+      "HlmMessageAvatar": {
+        "file": "libs/helm/message/src/lib/hlm-message-avatar.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmMessageAvatar],hlm-message-avatar",
+        "exportAs": "hlmMessageAvatar"
+      },
+      "HlmMessageContent": {
+        "file": "libs/helm/message/src/lib/hlm-message-content.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmMessageContent],hlm-message-content",
+        "exportAs": "hlmMessageContent"
+      },
+      "HlmMessageFooter": {
+        "file": "libs/helm/message/src/lib/hlm-message-footer.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmMessageFooter],hlm-message-footer",
+        "exportAs": "hlmMessageFooter"
+      },
+      "HlmMessageGroup": {
+        "file": "libs/helm/message/src/lib/hlm-message-group.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmMessageGroup],hlm-message-group",
+        "exportAs": "hlmMessageGroup"
+      },
+      "HlmMessageHeader": {
+        "file": "libs/helm/message/src/lib/hlm-message-header.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmMessageHeader],hlm-message-header",
+        "exportAs": "hlmMessageHeader"
+      },
+      "HlmMessage": {
+        "file": "libs/helm/message/src/lib/hlm-message.ts",
+        "inputs": [
+          {
+            "name": "align",
+            "type": "MessageAlign",
+            "description": "",
+            "defaultValue": "'start'",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmMessage],hlm-message",
+        "exportAs": "hlmMessage"
+      }
+    }
+  }
+}

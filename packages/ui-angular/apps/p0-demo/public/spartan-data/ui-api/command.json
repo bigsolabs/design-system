@@ -1,0 +1,393 @@
+{
+  "command": {
+    "brain": {
+      "BrnCommandEmpty": {
+        "file": "libs/brain/command/src/lib/brn-command-empty.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnCommandEmpty]",
+        "exportAs": "brnCommandEmpty"
+      },
+      "BrnCommandGroup": {
+        "file": "libs/brain/command/src/lib/brn-command-group.ts",
+        "inputs": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "The id of the command list",
+            "defaultValue": "`brn-command-group-${++BrnCommandGroup._id}`",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnCommandGroup]",
+        "exportAs": "brnCommandGroup"
+      },
+      "BrnCommandInput": {
+        "file": "libs/brain/command/src/lib/brn-command-input.ts",
+        "inputs": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "The id of the command input",
+            "defaultValue": "this._initialId",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "input[brnCommandInput]",
+        "exportAs": "brnCommandInput"
+      },
+      "BrnCommandItem": {
+        "file": "libs/brain/command/src/lib/brn-command-item.ts",
+        "inputs": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "A unique id for the item",
+            "defaultValue": "`brn-command-item-${++BrnCommandItem._id}`",
+            "required": false
+          },
+          {
+            "name": "value",
+            "type": "string",
+            "description": "The value this item represents.",
+            "defaultValue": null,
+            "required": true
+          },
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "description": "Whether the item is disabled.",
+            "defaultValue": "false",
+            "required": false
+          }
+        ],
+        "outputs": [
+          {
+            "name": "selected",
+            "type": "void",
+            "description": "Emits when the item is selected."
+          }
+        ],
+        "models": [],
+        "selector": "button[brnCommandItem]",
+        "exportAs": "brnCommandItem"
+      },
+      "BrnCommandList": {
+        "file": "libs/brain/command/src/lib/brn-command-list.ts",
+        "inputs": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "The id of the command list",
+            "defaultValue": "`brn-command-list-${++BrnCommandList._id}`",
+            "required": false
+          },
+          {
+            "name": "aria-label",
+            "type": "string | undefined",
+            "description": "Optional accessible name for the listbox. Usually not needed as the combobox names the widget.",
+            "defaultValue": "undefined",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnCommandList]",
+        "exportAs": "brnCommandList"
+      },
+      "BrnCommandSeparator": {
+        "file": "libs/brain/command/src/lib/brn-command-separator.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnCommandSeparator]",
+        "exportAs": "brnCommandSeparator"
+      },
+      "BrnCommand": {
+        "file": "libs/brain/command/src/lib/brn-command.ts",
+        "inputs": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "The id of the command",
+            "defaultValue": "`brn-command-${++BrnCommand._id}`",
+            "required": false
+          },
+          {
+            "name": "filter",
+            "type": "CommandFilter",
+            "description": "A custom filter function to use when searching.",
+            "defaultValue": "this._config.filter",
+            "required": false
+          },
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "description": "Whether the command is disabled",
+            "defaultValue": "false",
+            "required": false
+          }
+        ],
+        "outputs": [
+          {
+            "name": "valueChange",
+            "type": "string",
+            "description": "when the selection has changed"
+          }
+        ],
+        "models": [
+          {
+            "name": "search",
+            "type": "string",
+            "description": "The current search query.",
+            "defaultValue": "''",
+            "required": false
+          }
+        ],
+        "selector": "[brnCommand]",
+        "exportAs": "brnCommand"
+      }
+    },
+    "helm": {
+      "HlmCommandDialog": {
+        "file": "libs/helm/command/src/lib/hlm-command-dialog.ts",
+        "inputs": [
+          {
+            "name": "title",
+            "type": "string",
+            "description": "",
+            "defaultValue": "'Command Palette'",
+            "required": false
+          },
+          {
+            "name": "description",
+            "type": "string",
+            "description": "",
+            "defaultValue": "'Search for a command to run...'",
+            "required": false
+          },
+          {
+            "name": "state",
+            "type": "BrnDialogState",
+            "description": "",
+            "defaultValue": "'closed'",
+            "required": false
+          },
+          {
+            "name": "showCloseButton",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "dialogContentClass",
+            "type": "ClassValue",
+            "description": "",
+            "defaultValue": "''",
+            "required": false
+          }
+        ],
+        "outputs": [
+          {
+            "name": "stateChange",
+            "type": "BrnDialogState",
+            "description": ""
+          },
+          {
+            "name": "closed",
+            "type": "void",
+            "description": "Emits once the dialog has fully closed, after its exit animation has finished."
+          }
+        ],
+        "models": [],
+        "selector": "hlm-command-dialog",
+        "exportAs": "hlmCommandDialog"
+      },
+      "HlmCommandEmptyState": {
+        "file": "libs/helm/command/src/lib/hlm-command-empty-state.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmCommandEmptyState]",
+        "exportAs": "hlmCommandEmptyState"
+      },
+      "HlmCommandEmpty": {
+        "file": "libs/helm/command/src/lib/hlm-command-empty.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmCommandEmpty]",
+        "exportAs": "hlmCommandEmpty"
+      },
+      "HlmCommandGroupLabel": {
+        "file": "libs/helm/command/src/lib/hlm-command-group-label.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmCommandGroupLabel],hlm-command-group-label",
+        "exportAs": "hlmCommandGroupLabel"
+      },
+      "HlmCommandGroup": {
+        "file": "libs/helm/command/src/lib/hlm-command-group.ts",
+        "inputs": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "The id of the command list",
+            "defaultValue": "`brn-command-group-${++BrnCommandGroup._id}`",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmCommandGroup],hlm-command-group",
+        "exportAs": "hlmCommandGroup"
+      },
+      "HlmCommandInput": {
+        "file": "libs/helm/command/src/lib/hlm-command-input.ts",
+        "inputs": [
+          {
+            "name": "inputId",
+            "type": "string | undefined",
+            "description": "",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "placeholder",
+            "type": "string",
+            "description": "",
+            "defaultValue": "''",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "hlm-command-input",
+        "exportAs": "hlmCommandInput"
+      },
+      "HlmCommandItem": {
+        "file": "libs/helm/command/src/lib/hlm-command-item.ts",
+        "inputs": [
+          {
+            "name": "value",
+            "type": "string",
+            "description": "The value this item represents.",
+            "defaultValue": null,
+            "required": true
+          },
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "description": "Whether the item is disabled.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "id",
+            "type": "string",
+            "description": "A unique id for the item",
+            "defaultValue": "`brn-command-item-${++BrnCommandItem._id}`",
+            "required": false
+          }
+        ],
+        "outputs": [
+          {
+            "name": "selected",
+            "type": "void",
+            "description": "Emits when the item is selected."
+          }
+        ],
+        "models": [],
+        "selector": "button[hlmCommandItem],button[hlm-command-item]",
+        "exportAs": "hlmCommandItem"
+      },
+      "HlmCommandList": {
+        "file": "libs/helm/command/src/lib/hlm-command-list.ts",
+        "inputs": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "The id of the command list",
+            "defaultValue": "`brn-command-list-${++BrnCommandList._id}`",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmCommandList],hlm-command-list",
+        "exportAs": "hlmCommandList"
+      },
+      "HlmCommandSeparator": {
+        "file": "libs/helm/command/src/lib/hlm-command-separator.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmCommandSeparator],hlm-command-separator",
+        "exportAs": "hlmCommandSeparator"
+      },
+      "HlmCommandShortcut": {
+        "file": "libs/helm/command/src/lib/hlm-command-shortcut.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmCommandShortcut],hlm-command-shortcut",
+        "exportAs": "hlmCommandShortcut"
+      },
+      "HlmCommand": {
+        "file": "libs/helm/command/src/lib/hlm-command.ts",
+        "inputs": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "The id of the command",
+            "defaultValue": "`brn-command-${++BrnCommand._id}`",
+            "required": false
+          },
+          {
+            "name": "filter",
+            "type": "CommandFilter",
+            "description": "A custom filter function to use when searching.",
+            "defaultValue": "this._config.filter",
+            "required": false
+          },
+          {
+            "name": "search",
+            "type": "string",
+            "description": "The current search query.",
+            "defaultValue": "''",
+            "required": false
+          },
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "description": "Whether the command is disabled",
+            "defaultValue": "false",
+            "required": false
+          }
+        ],
+        "outputs": [
+          {
+            "name": "valueChange",
+            "type": "string",
+            "description": "when the selection has changed"
+          },
+          {
+            "name": "searchChange",
+            "type": "string",
+            "description": "The current search query."
+          }
+        ],
+        "models": [],
+        "selector": "[hlmCommand],hlm-command",
+        "exportAs": "hlmCommand"
+      }
+    }
+  }
+}

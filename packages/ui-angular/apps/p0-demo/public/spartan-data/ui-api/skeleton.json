@@ -1,0 +1,14 @@
+{
+  "skeleton": {
+    "helm": {
+      "HlmSkeleton": {
+        "file": "libs/helm/skeleton/src/lib/hlm-skeleton.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmSkeleton],hlm-skeleton",
+        "exportAs": "hlmSkeleton"
+      }
+    }
+  }
+}

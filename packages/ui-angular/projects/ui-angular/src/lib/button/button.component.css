@@ -1,0 +1,47 @@
+:host { display: inline-flex; min-width: 0; }
+:host(.button-host--full-width) { display: flex; width: 100%; }
+
+.button {
+  display: inline-flex;
+  min-width: 44px;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  padding: 10px 16px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+  font: inherit;
+  font-size: var(--component-button-primary-typography-font-size);
+  font-weight: var(--component-button-primary-typography-font-weight);
+  line-height: var(--component-button-primary-typography-line-height);
+  letter-spacing: var(--component-button-primary-typography-letter-spacing);
+  cursor: pointer;
+  transition: background-color var(--duration-fast) var(--ease-in-out), border-color var(--duration-fast) var(--ease-in-out), color var(--duration-fast) var(--ease-in-out), box-shadow var(--duration-fast) var(--ease-in-out), transform var(--duration-fast) var(--ease-in-out);
+}
+
+.button--primary { color: var(--color-brand-action-foreground); background: var(--color-brand); box-shadow: var(--shadow-card); }
+:host-context(:root.dark) .button:focus-visible { outline-color: var(--color-brand); }
+@media (prefers-color-scheme: dark) {
+  :host-context(:root:not(.light):not(.dark)) .button:focus-visible { outline-color: var(--color-brand); }
+}
+.button--primary:hover:not(:disabled) { background: var(--color-brand-hover); }
+.button--primary:active:not(:disabled) { transform: scale(.98); }
+.button--secondary { color: var(--color-ink); background: var(--color-surface); border-color: var(--color-border); }
+.button--secondary:hover:not(:disabled) { background: var(--color-surface-canvas); }
+.button--ghost { color: var(--color-brand); background: transparent; }
+.button--ghost:hover:not(:disabled) { background: var(--color-brand-surface); }
+.button--destructive { color: var(--color-feedback-error-text); background: var(--color-feedback-error-surface); border-color: var(--color-feedback-error-text); }
+.button--destructive:hover:not(:disabled) { background: color-mix(in srgb, var(--color-feedback-error-surface) 94%, var(--color-feedback-error-text)); }
+.button--large { min-height: 48px; }
+:host(.button-host--full-width) .button { width: 100%; justify-content: space-between; }
+.button__content { display: inline-flex; align-items: center; }
+.button__end:empty { display: none; }
+:host ::ng-deep .button__end svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.button:focus-visible { outline: 2px solid var(--color-brand-ring); outline-offset: 2px; }
+.button:disabled { opacity: .5; cursor: not-allowed; }
+.button--loading { cursor: wait; }
+.button--loading:disabled { opacity: .8; pointer-events: none; }
+.spinner { width: 16px; height: 16px; border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%; animation: bigso-spin .7s linear infinite; }
+@keyframes bigso-spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .button { transition: none; } .spinner { animation: none; } }
