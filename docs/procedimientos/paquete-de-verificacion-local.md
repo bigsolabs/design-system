@@ -4,10 +4,9 @@ Este procedimiento crea artefactos reproducibles en `0.0.0-local` y los prueba e
 
 ## 1. Fijar el snapshot
 
-Usar Node `22.22.3` con `fnm`. Registrar el commit y comprobar `git status --short` en los tres repositorios:
+Usar Node `22.22.3` con `fnm`. Registrar el commit y comprobar `git status --short` en el repositorio de este sistema y, si se prueba integración, en el repositorio consumidor:
 
-- `/Users/cmontes/BIGSO/brand/bigso-design-system`
-- `/Users/cmontes/BIGSO/@bigso/ui-angular`
+- `/Users/cmontes/BIGSO/brand/bigso-design-system` (incluye tokens y biblioteca Angular)
 - `/Users/cmontes/BIGSO/mi-bigso-frontend`
 
 Para una verificación candidata, preferir snapshots limpios. Si se verifica código sin commit, guardar también los diffs staged/no staged, archivos sin seguimiento y sus hashes en el expediente; no identificar el resultado solo con el SHA de `HEAD`.
@@ -32,7 +31,7 @@ fnm exec --using 22.22.3 -- npm pack ./packages/tokens --pack-destination "$CAND
 
 ## 3. Empaquetar Bigso UI
 
-Desde `@bigso/ui-angular`:
+Desde `packages/ui-angular`:
 
 ```sh
 fnm exec --using 22.22.3 -- npm ci --offline --legacy-peer-deps
@@ -72,7 +71,7 @@ Si cualquier paso necesita red, detenerse y documentar el bloqueo. No editar el 
 
 Registrar en el expediente:
 
-- snapshot exacto de los tres repositorios y cualquier diff incluido;
+- snapshot exacto del repositorio único y, si aplica, del consumidor y cualquier diff incluido;
 - versiones de Node, Angular, Spartan, Tailwind y peers realmente probadas;
 - nombres, versiones `0.0.0-local`, tamaño, SHA-512/SRI y lista de contenido de ambos tarballs;
 - salida de cada comando, resultado de `npm run check` y evidencia visual/accesible aplicable;

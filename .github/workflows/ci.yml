@@ -1,4 +1,4 @@
-name: CI validation
+name: Validación
 on:
   pull_request:
   push:
@@ -6,17 +6,25 @@ on:
 permissions:
   contents: read
 jobs:
-  validate:
+  ui-angular:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: packages/ui-angular
     steps:
       - uses: actions/checkout@v4
-        with: { fetch-depth: 0 }
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
-        with: { node-version: 22.22.3, cache: npm }
-      # El peer local @bigso/tokens@0.0.0-local no está publicado; la biblioteca no lo necesita para compilar.
+        with:
+          node-version: 22.22.3
+          cache: npm
+          cache-dependency-path: packages/ui-angular/package-lock.json
       - run: npm ci --legacy-peer-deps
-      - name: Validate Conventional Commits
+      - name: Validar Conventional Commits
+        working-directory: .
         run: |
+          cd packages/ui-angular
           FROM="${{ github.event.pull_request.base.sha || github.event.before }}"
           TO="${{ github.event.pull_request.head.sha || github.sha }}"
           ZERO_SHA="0000000000000000000000000000000000000000"

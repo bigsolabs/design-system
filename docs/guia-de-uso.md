@@ -10,16 +10,16 @@ Desde la raíz de `mi-bigso-frontend`, después de construir ambos paquetes loca
 npm install ../@bigso/ui-angular/dist/bigso-ui-0.0.0-local.tgz ../brand/bigso-design-system/dist/adr-0019-body-muted/bigso-tokens-0.0.0-local.tgz
 ```
 
-Los tarballs locales se generan desde sus respectivos repositorios. En la raíz de `bigso-design-system`, ejecuta:
+Los paquetes ahora viven en el mismo repositorio. En la raíz de `bigso-design-system`, valida y empaqueta tokens:
 
 ```sh
 npm run tokens:pack
 ```
 
-En el repositorio de la biblioteca Angular:
+Construye y empaqueta la biblioteca desde el mismo checkout:
 
 ```sh
-cd ../@bigso/ui-angular
+cd packages/ui-angular
 npm run build
 npm pack --pack-destination dist
 ```
