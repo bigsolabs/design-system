@@ -14,7 +14,7 @@ Los archivos siguientes se copiaron desde `/Users/cmontes/BIGSO/brand` al crear 
 
 ## Hallazgos pendientes
 
-- ADR-0003 establece `brand` como fuente normativa. El piloto se sincronizó desde allí; aún falta automatizar el flujo recurrente de sincronización/versionado.
-- Los dos generadores se deben comparar y documentar como una sola ruta de mantenimiento; el piloto ya usa una copia compatible del generador nuevo y los tokens canónicos.
+- ADR-0003 establece `brand` como fuente normativa. `npm run sync:design-system` automatiza localmente la sincronización de copias y la generación/verificación de tokens. La actualización sigue siendo iniciada por una persona; no hay watcher ni CI que la ejecute al cambiar `brand`. La procedencia de cada actualización debe quedar en el commit y changelog; las versiones del paquete siguen ADR-0016.
+- **Comparación de generadores completada:** `inputs/baseline/build-theme.mjs` conserva la generación de `brand/theme.css`; `tools/build-tokens.mjs` genera el CSS de tokens para el sistema y los consumidores. Son salidas con usos distintos: el generador del sistema incorpora `glass` y `css_custom_properties`, que no emite `build-theme.mjs`. El generador del piloto coincide con `tools/build-tokens.mjs` salvo las rutas de contrato y salida. Método, SHA-256 y límites están en la [evidencia de comparación](verificaciones/generadores-tokens.md).
 - El mínimo global de interacción de 44×44 px sigue vigente incluso cuando el tamaño visual del componente es menor.
 - Según el contrato, los temas de productos hijos pueden sustituir paleta, radios, sombras y tokens de componentes. No deben recibir por obligación la identidad visual corporativa de Bigso.

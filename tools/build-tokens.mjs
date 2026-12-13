@@ -79,7 +79,7 @@ function customProperties(block, map, source) {
   for (const line of block.split('\n')) {
     const trimmed = line.trim();
     if (trimmed === ':root {') { mode = 'base'; continue; }
-    if (trimmed === ':root.dark {') { mode = 'dark'; continue; }
+    if (trimmed === ':root.dark {' || trimmed === ':root:not(.light):not(.dark) {') { mode = 'dark'; continue; }
     if (trimmed === '}') { mode = null; continue; }
     if (!mode) continue;
     for (const match of line.matchAll(/(--[a-zA-Z0-9_-]+)\s*:\s*([^;]+);/g)) {
@@ -90,6 +90,8 @@ function customProperties(block, map, source) {
 
 const base = new Map();
 const dark = new Map();
+const spartanBase = new Map();
+const spartanDark = new Map();
 addFlat(base, contract.colors, 'color-', 'colors');
 addFlat(dark, contract.colors_dark, 'color-', 'colors_dark');
 addFlat(base, contract.spacing_primitives, 'space-', 'spacing_primitives');
@@ -143,6 +145,58 @@ for (const [component, definition] of Object.entries(contract.components ?? {}))
 }
 
 customProperties(contract.css_custom_properties, { base, dark }, 'css_custom_properties');
+dark.set('color-scheme', { value: 'dark', source: 'dark_mode.precedence' });
+
+for (const [mode, source] of [['base', base], ['dark', dark]]) {
+  const target = mode === 'base' ? spartanBase : spartanDark;
+  for (const entry of source) target.set(...entry);
+}
+
+const spartanAliases = [
+  ['--background', 'surface-canvas', 'surface-canvas'],
+  ['--foreground', 'ink', 'ink'],
+  ['--card', 'surface', 'surface'],
+  ['--card-foreground', 'ink', 'ink'],
+  ['--popover', 'surface', 'surface'],
+  ['--popover-foreground', 'ink', 'ink'],
+  ['--primary', 'brand', 'brand'],
+  ['--primary-foreground', 'brand-action-foreground', 'brand-action-foreground'],
+  ['--secondary', 'badge-default-surface', 'badge-default-surface'],
+  ['--secondary-foreground', 'badge-default-text', 'badge-default-text'],
+  ['--muted', 'badge-default-surface', 'badge-default-surface'],
+  ['--muted-foreground', 'body-muted', 'body-muted'],
+  ['--accent', 'brand-surface', 'brand-surface'],
+  ['--accent-foreground', 'brand', 'brand'],
+  ['--destructive', 'feedback-error', 'feedback-error'],
+  ['--destructive-foreground', 'ink', 'ink'],
+  ['--border', 'border', 'border'],
+  ['--input', 'badge-default-surface', 'badge-default-surface'],
+  ['--ring', 'brand-ring', 'brand'],
+  ['--chart-1', 'brand', 'brand'],
+  ['--chart-2', 'feedback-success', 'feedback-success'],
+  ['--chart-3', 'feedback-warning', 'feedback-warning'],
+  ['--chart-4', 'feedback-error', 'feedback-error'],
+  ['--chart-5', 'body-muted', 'body-muted'],
+  ['--sidebar', 'sidebar-surface', 'sidebar-surface'],
+  ['--sidebar-foreground', 'sidebar-foreground', 'sidebar-foreground'],
+  ['--sidebar-muted', 'sidebar-muted', 'sidebar-muted'],
+  ['--sidebar-primary', 'brand', 'brand'],
+  ['--sidebar-primary-foreground', 'brand-action-foreground', 'brand-action-foreground'],
+  ['--sidebar-accent', 'sidebar-active-surface', 'sidebar-active-surface'],
+  ['--sidebar-accent-foreground', 'sidebar-foreground', 'sidebar-foreground'],
+  ['--sidebar-border', 'sidebar-separator', 'sidebar-separator'],
+  ['--sidebar-ring', 'sidebar-focus', 'sidebar-focus'],
+];
+
+for (const [alias, lightToken, darkToken] of spartanAliases) {
+  add(spartanBase, alias, `{colors.${lightToken}}`, `spartan.colors.${lightToken}`);
+  const darkValue = contract.colors_dark?.[darkToken] !== undefined
+    ? `{colors_dark.${darkToken}}`
+    : `{colors.${darkToken}}`;
+  add(spartanDark, alias, darkValue, `spartan.colors_dark.${darkToken}`);
+}
+// El preset oficial de Spartan usa esta base para derivar la escala de radios de Luma.
+add(spartanBase, '--radius', '0.625rem', 'spartan.luma.radius');
 
 function declarationBlock(selector, tokens, prefix = '  ') {
   const lines = [`${selector} {`];
@@ -153,6 +207,9 @@ function declarationBlock(selector, tokens, prefix = '  ') {
 
 const darkBlock = declarationBlock(':root.dark', dark);
 const systemDarkBlock = declarationBlock(':root:not(.light):not(.dark)', dark, '    ');
+if (!darkBlock.includes('color-scheme: dark;') || !systemDarkBlock.includes('color-scheme: dark;')) {
+  throw new Error('Los temas oscuros deben declarar color-scheme: dark para los controles nativos.');
+}
 const output = [
   `/* BIGSO corporate design system v${contract.version}; generated from YAML. Do not edit. */`,
   declarationBlock(':root', new Map([['color-scheme', { value: 'light', source: 'generator' }], ...base])),
@@ -166,12 +223,69 @@ if (contract.motion?.reduced_motion_block) output.push(expand(contract.motion.re
 if (contract.accessibility?.focus_visible) output.push(expand(contract.accessibility.focus_visible));
 const css = `${output.join('\n\n')}\n`;
 
+const spartanTheme = [
+  `/* Tema Spartan Bigso v${contract.version}; generado desde YAML. No editar. */`,
+  declarationBlock(':root', new Map([['color-scheme', { value: 'light', source: 'generator' }], ...spartanBase])),
+  ':root.light { color-scheme: light; }',
+  declarationBlock(':root.dark', spartanDark),
+  '@media (prefers-color-scheme: dark) {',
+  `  ${declarationBlock(':root:not(.light):not(.dark)', spartanDark, '    ').replaceAll('\n', '\n  ')}`,
+  '}',
+];
+if (contract.motion?.reduced_motion_block) spartanTheme.push(expand(contract.motion.reduced_motion_block));
+if (contract.accessibility?.focus_visible) spartanTheme.push(expand(contract.accessibility.focus_visible));
+spartanTheme.push(`@theme inline {
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-muted: var(--sidebar-muted);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}`);
+const spartanCss = `${spartanTheme.join('\n\n')}\n`;
+const spartanOutputPath = resolve(options.get('spartan-output') ?? `${root}/packages/tokens/dist/spartan-bigso.css`);
+
 if (options.get('check')) {
   const current = readFileSync(outputPath, 'utf8');
   if (current !== css) throw new Error(`La salida está desactualizada: ${outputPath}`);
+  const currentSpartan = readFileSync(spartanOutputPath, 'utf8');
+  if (currentSpartan !== spartanCss) throw new Error(`La salida está desactualizada: ${spartanOutputPath}`);
   console.log(`OK ${outputPath}`);
+  console.log(`OK ${spartanOutputPath}`);
 } else {
   mkdirSync(dirname(outputPath), { recursive: true });
   writeFileSync(outputPath, css);
   console.log(`Generados ${base.size + dark.size} tokens desde ${contractPath} en ${outputPath}`);
+  mkdirSync(dirname(spartanOutputPath), { recursive: true });
+  writeFileSync(spartanOutputPath, spartanCss);
+  console.log(`Generado tema Spartan Bigso desde ${contractPath} en ${spartanOutputPath}`);
 }

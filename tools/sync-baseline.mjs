@@ -8,7 +8,7 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
 const checkOnly = args.includes('--check');
 const sourceArgumentIndex = args.indexOf('--source');
-const sourceRoot = resolve(sourceArgumentIndex >= 0 ? args[sourceArgumentIndex + 1] : resolve(root, '..'));
+const sourceRoot = resolve(sourceArgumentIndex >= 0 ? args[sourceArgumentIndex + 1] : resolve(root, 'brand'));
 if (sourceArgumentIndex >= 0 && !args[sourceArgumentIndex + 1]) {
   throw new Error('Uso: node tools/sync-baseline.mjs [--check] [--source <directorio-brand>]');
 }

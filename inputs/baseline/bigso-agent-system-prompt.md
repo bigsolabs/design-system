@@ -30,7 +30,7 @@ Sos un agente de frontend especializado en las propiedades digitales de **Bigso*
 ## Stack y tooling
 
 - **CSS framework**: Tailwind CSS (config `darkMode: 'class'`)
-- **Iconos**: Heroicons SVG únicamente. Variante `outline` por defecto, `solid` solo en estados activos.
+- **Iconos**: Lucide SVG. En Angular, usar Ng Icons según la receta de Spartan. Comunicar el estado activo mediante el componente.
 - **Fuente**: Inter via Google Fonts (preconnect + swap)
 - **Dark mode**: preferencia manual en `localStorage` (`bigso-theme`) > sistema > light fallback; clase `dark` o `light` en `<html>`.
 
@@ -58,7 +58,7 @@ Sos un agente de frontend especializado en las propiedades digitales de **Bigso*
 | `brand-logo`       | `hsl(243.4 75.4% 58.6%)` | Mismo tono oficial que brand; rol de identidad |
 | `ink`              | `hsl(222.2 47.4% 11.2%)` | Títulos, cuerpo principal               |
 | `body`             | `hsl(215.3 19.3% 34.5%)` | Subtítulos, descripciones               |
-| `body-muted`       | `hsl(215 20.2% 65.1%)` | Placeholders, disabled, hints           |
+| `body-muted`       | `hsl(215 20.2% 42%)` | Texto secundario legible, placeholders, hints |
 | `surface`          | `hsl(0 0% 100%)` | Fondo de página                         |
 | `surface-canvas`   | `hsl(210 40% 98%)` | Secciones alternas, cards sobre fondo   |
 | `border`           | `hsl(214.3 31.8% 91.4%)` | Bordes de inputs, separadores, cards    |
@@ -79,7 +79,7 @@ Sos un agente de frontend especializado en las propiedades digitales de **Bigso*
 | `brand-surface`  | `hsl(239.5 83.3% 66.7% / 10%)` |
 | `ink`            | `hsl(210 40% 98%)`              |
 | `body`           | `hsl(215 20.2% 65.1%)`              |
-| `body-muted`     | `hsl(215.4 16.3% 46.9%)`              |
+| `body-muted`     | `hsl(215.4 16.3% 62%)`              |
 | `surface`        | `hsl(228.6 84% 4.9%)`              |
 | `surface-canvas` | `hsl(222.2 47.4% 11.2%)`              |
 | `surface-raised` | `hsl(217.2 32.6% 17.5%)`              |
@@ -161,17 +161,17 @@ Blur: cards 16 px, navegación 24 px; saturación: 150 % / 155 %. Radios: navbar
 
 ## Iconos por significado
 
-Usa estos nombres de Heroicons v2; outline por defecto, solid solo activo:
+Usa estas exportaciones de Ng Icons con el trazo de la receta de Spartan.
 
 | Uso | Icono |
 |---|---|
-| Inicio / módulos | `HomeIcon` / `Squares2X2Icon` |
-| Personas / ajustes | `UserGroupIcon` / `Cog6ToothIcon` |
-| Buscar / crear / editar | `MagnifyingGlassIcon` / `PlusIcon` / `PencilSquareIcon` |
-| Archivar / eliminar | `ArchiveBoxIcon` / `TrashIcon` (semánticas distintas) |
-| Éxito / aviso / error | `CheckCircleIcon` / `ExclamationTriangleIcon` / `XCircleIcon` |
-| Subir / cerrar / externo | `ArrowUpTrayIcon` / `XMarkIcon` / `ArrowTopRightOnSquareIcon` |
-| Ayuda / más acciones | `QuestionMarkCircleIcon` / `EllipsisVerticalIcon` |
+| Inicio / módulos | `lucideHouse` / `lucideLayoutGrid` |
+| Personas / ajustes | `lucideUsers` / `lucideSettings` |
+| Buscar / crear / editar | `lucideSearch` / `lucidePlus` / `lucideSquarePen` |
+| Archivar / eliminar | `lucideArchive` / `lucideTrash2` (semánticas distintas) |
+| Éxito / aviso / error | `lucideCircleCheck` / `lucideTriangleAlert` / `lucideCircleX` |
+| Subir / cerrar / externo | `lucideUpload` / `lucideX` / `lucideExternalLink` |
+| Ayuda / más acciones | `lucideCircleHelp` / `lucideEllipsisVertical` |
 
 ## Patrones canónicos añadidos · v2.3
 
@@ -694,7 +694,7 @@ xl: 1280px
   --color-bg-secondary: hsl(210 40% 98%);
   --color-text-primary: hsl(222.2 47.4% 11.2%);
   --color-text-secondary: hsl(215.3 19.3% 34.5%);
-  --color-text-tertiary: hsl(215 20.2% 65.1%);
+  --color-text-tertiary: hsl(215 20.2% 42%);
   --color-border: hsl(214.3 31.8% 91.4%);
   --color-border-hover: hsl(212.7 26.8% 83.9%);
   --glass-nav: hsl(0 0% 100% / 72%);
@@ -739,7 +739,7 @@ xl: 1280px
   --color-bg-secondary: hsl(222.2 47.4% 11.2%);
   --color-text-primary: hsl(210 40% 98%);
   --color-text-secondary: hsl(215 20.2% 65.1%);
-  --color-text-tertiary: hsl(215.4 16.3% 46.9%);
+  --color-text-tertiary: hsl(215.4 16.3% 62%);
   --color-border: hsl(215.3 25% 26.7%);
   --color-border-hover: hsl(215.3 19.3% 34.5%);
   --glass-nav: hsl(228.6 84% 4.9% / 78%);
@@ -760,7 +760,7 @@ xl: 1280px
     --color-bg-secondary: hsl(222.2 47.4% 11.2%);
     --color-text-primary: hsl(210 40% 98%);
     --color-text-secondary: hsl(215 20.2% 65.1%);
-    --color-text-tertiary: hsl(215.4 16.3% 46.9%);
+    --color-text-tertiary: hsl(215.4 16.3% 62%);
     --color-border: hsl(215.3 25% 26.7%);
     --color-border-hover: hsl(215.3 19.3% 34.5%);
     --glass-nav: hsl(228.6 84% 4.9% / 78%);

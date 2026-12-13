@@ -100,7 +100,7 @@ Mantener un margen mínimo equivalente a la altura de la marca compacta alrededo
 | **Bg Secondary** | `hsl(210 40% 98%)` | `slate-50` | Secciones alternas, cards sobre fondo |
 | **Text Primary** | `hsl(222.2 47.4% 11.2%)` | `slate-900` | Títulos, cuerpo principal |
 | **Text Secondary** | `hsl(215.3 19.3% 34.5%)` | `slate-600` | Subtítulos, descripciones |
-| **Text Tertiary** | `hsl(215 20.2% 65.1%)` | `slate-400` | Placeholders, disabled, hints |
+| **Text Tertiary** | `hsl(215 20.2% 42%)` | `slate-600` | Texto secundario legible, placeholders, hints; los controles deshabilitados pueden usarlo sin que ello defina un patrón de texto ilegible. |
 | **Border** | `hsl(214.3 31.8% 91.4%)` | `slate-200` | Bordes de inputs, separadores, cards |
 | **Border Hover** | `hsl(212.7 26.8% 83.9%)` | `slate-300` | Hover en elementos con borde |
 
@@ -362,7 +362,7 @@ border-color: var(--color-border-dark);      /* slate-700 */
     id="email"
     type="email"
     class="
-      w-full px-3.5 py-2.5
+      w-full min-h-11 px-3.5 py-2.5
       bg-white dark:bg-slate-900
       text-slate-900 dark:text-slate-50
       text-sm rounded-md
@@ -494,45 +494,40 @@ Todos los patrones consumen tokens existentes y tienen estados dark mode por rol
 
 ## 9. Iconografía
 
-### Librería oficial: Heroicons
+### Librería oficial de iconos
 
-```bash
-npm install @heroicons/react   # React
-npm install @heroicons/vue     # Vue
-```
-
-O SVG directo desde https://heroicons.com
+Lucide SVG. En Angular se usa Ng Icons con `@ng-icons/core` y `@ng-icons/lucide`, según los ejemplos de Spartan. Consulte el [catálogo de Lucide](https://lucide.dev/icons/).
 
 ### Reglas
 
 | Regla | Detalle |
 |-------|---------|
 | **Solo SVG** | Emojis como iconos de UI están prohibidos |
-| **Outline por defecto** | Usar variante `outline` (stroke 1.5px) |
-| **Solid para active** | Variante `solid` solo para estados activos (ej: nav selected) |
+| **Trazo Lucide** | Conservar el trazo de la receta (2 px por defecto) |
+| **Selección** | Comunicar el estado mediante el componente y su semántica accesible |
 | **Color = currentColor** | Siempre heredar del texto padre |
 
-### Mapa semántico Heroicons
+### Mapa semántico Lucide
 
-| Significado | Icono Heroicons | Nota de uso |
+| Significado | Exportación de Ng Icons | Nota de uso |
 |---|---|---|
-| Inicio | `HomeIcon` | Ir a la página principal |
-| Secciones / módulos | `Squares2X2Icon` | Índices y áreas de producto |
-| Personas y roles | `UserGroupIcon` | Equipos y permisos |
-| Configuración | `Cog6ToothIcon` | Preferencias y ajustes |
-| Buscar | `MagnifyingGlassIcon` | Búsqueda |
-| Crear | `PlusIcon` | Acción de creación |
-| Editar | `PencilSquareIcon` | Modificar elemento |
-| Archivar | `ArchiveBoxIcon` | Retirar conservando posibilidad de restaurar |
-| Eliminar permanente | `TrashIcon` | Destrucción irreversible; siempre destructivo |
-| Confirmación / aviso / error | `CheckCircleIcon` / `ExclamationTriangleIcon` / `XCircleIcon` | Feedback con significado semántico |
-| Subir archivo | `ArrowUpTrayIcon` | Carga de archivos |
-| Cerrar / descartar | `XMarkIcon` | Cerrar diálogo o quitar selección |
-| Enlace externo | `ArrowTopRightOnSquareIcon` | Navegación que abre fuera de la experiencia |
-| Ayuda | `QuestionMarkCircleIcon` | Contexto o asistencia |
-| Más acciones | `EllipsisVerticalIcon` | Menú de acciones secundarias |
+| Inicio | `lucideHouse` | Ir a la página principal |
+| Secciones / módulos | `lucideLayoutGrid` | Índices y áreas de producto |
+| Personas y roles | `lucideUsers` | Equipos y permisos |
+| Configuración | `lucideSettings` | Preferencias y ajustes |
+| Buscar | `lucideSearch` | Búsqueda |
+| Crear | `lucidePlus` | Acción de creación |
+| Editar | `lucideSquarePen` | Modificar elemento |
+| Archivar | `lucideArchive` | Retirar conservando posibilidad de restaurar |
+| Eliminar permanente | `lucideTrash2` | Destrucción irreversible; siempre destructivo |
+| Confirmación / aviso / error | `lucideCircleCheck` / `lucideTriangleAlert` / `lucideCircleX` | Feedback con significado semántico |
+| Subir archivo | `lucideUpload` | Carga de archivos |
+| Cerrar / descartar | `lucideX` | Cerrar diálogo o quitar selección |
+| Enlace externo | `lucideExternalLink` | Navegación que abre fuera de la experiencia |
+| Ayuda | `lucideCircleHelp` | Contexto o asistencia |
+| Más acciones | `lucideEllipsisVertical` | Menú de acciones secundarias |
 
-Usa `ArchiveBoxIcon` para una acción reversible y `TrashIcon` solo para borrar. No intercambies sus significados por similitud visual.
+Usa `lucideArchive` para una acción reversible y `lucideTrash2` solo para borrar. No intercambies sus significados por similitud visual.
 
 ### Tamaños por contexto
 
@@ -760,7 +755,7 @@ Regla: Todo empty state tiene **descripción + acción**.
   --color-bg-secondary: hsl(210 40% 98%);
   --color-text-primary: hsl(222.2 47.4% 11.2%);
   --color-text-secondary: hsl(215.3 19.3% 34.5%);
-  --color-text-tertiary: hsl(215 20.2% 65.1%);
+  --color-text-tertiary: hsl(215 20.2% 42%);
   --color-border: hsl(214.3 31.8% 91.4%);
   --color-border-hover: hsl(212.7 26.8% 83.9%);
 
@@ -838,7 +833,7 @@ Regla: Todo empty state tiene **descripción + acción**.
   --color-bg-secondary: hsl(222.2 47.4% 11.2%);
   --color-text-primary: hsl(210 40% 98%);
   --color-text-secondary: hsl(215 20.2% 65.1%);
-  --color-text-tertiary: hsl(215.4 16.3% 46.9%);
+  --color-text-tertiary: hsl(215.4 16.3% 62%);
   --color-border: hsl(215.3 25% 26.7%);
   --color-border-hover: hsl(215.3 19.3% 34.5%);
   --glass-nav: hsl(228.6 84% 4.9% / 78%);
@@ -860,7 +855,7 @@ Regla: Todo empty state tiene **descripción + acción**.
     --color-bg-secondary: hsl(222.2 47.4% 11.2%);
     --color-text-primary: hsl(210 40% 98%);
     --color-text-secondary: hsl(215 20.2% 65.1%);
-    --color-text-tertiary: hsl(215.4 16.3% 46.9%);
+    --color-text-tertiary: hsl(215.4 16.3% 62%);
     --color-border: hsl(215.3 25% 26.7%);
     --color-border-hover: hsl(215.3 19.3% 34.5%);
     --glass-nav: hsl(228.6 84% 4.9% / 78%);

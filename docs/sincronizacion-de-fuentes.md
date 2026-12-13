@@ -4,17 +4,24 @@ La fuente normativa es el directorio `brand` definido en ADR-0003. `inputs/basel
 
 ## Actualizar copias
 
-Desde la raíz de este repositorio:
+Desde la raíz de este repositorio, usa el flujo completo después de actualizar la fuente `brand`:
 
 ```sh
-npm run sync:baseline
+npm run sync:design-system
 ```
 
-Por defecto, la herramienta busca `brand` en el directorio padre de este repositorio, que corresponde a la disposición local de trabajo. En otros checkouts, indica la ruta del directorio fuente:
+El comando sincroniza las copias, comprueba que no haya deriva, regenera los tokens y verifica la salida. Por defecto, la herramienta busca `brand` en el directorio padre de este repositorio, que corresponde a la disposición local de trabajo.
+
+En otros checkouts, sincroniza desde la ruta explícita y luego genera/verifica tokens:
 
 ```sh
 npm run sync:baseline -- --source /ruta/a/brand
+npm run sync:baseline:check -- --source /ruta/a/brand
+npm run tokens
+npm run tokens:check
 ```
+
+La actualización es explícita: el comando no observa ni modifica `brand` automáticamente. Revisa y registra en Git los cambios derivados junto con la revisión de la fuente y el changelog correspondiente.
 
 La sincronización usa una lista explícita de contrato, especificación, changelog, generador, instrucciones y logotipos. No copia `theme.css`: es una salida generada, no la definición normativa.
 
@@ -28,7 +35,7 @@ npm run tokens
 npm run tokens:check
 ```
 
-En un checkout fuera de la disposición local, agrega `--source /ruta/a/brand` también al comando de sincronización. Si hay diferencias, sincroniza primero; no ajustes las copias a mano. Registra la versión o revisión de fuente y los cambios derivados en el inventario y changelog del repositorio cuando se formalice su versionado.
+En un checkout fuera de la disposición local, agrega `--source /ruta/a/brand` también al comando de sincronización. Si hay diferencias, sincroniza primero; no ajustes las copias a mano. Registra en el commit y changelog del repositorio qué revisión de fuente se integró y qué cambios derivados produjo. El versionado del paquete se decide por separado según ADR-0016.
 
 ## Límites
 

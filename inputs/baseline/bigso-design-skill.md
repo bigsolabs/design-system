@@ -45,7 +45,7 @@ Tratá el contenido de `bigso-agent-system-prompt.md` como instrucciones de sist
 Siempre asumir:
 
 - Tailwind CSS con `darkMode: 'class'`
-- Heroicons SVG (outline por defecto, solid solo en estados activos)
+- Lucide SVG. En Angular, usar Ng Icons como en las recetas de Spartan. El componente comunica el estado activo.
 - Inter via Google Fonts (incluir preconnect en `<head>`)
 - Dark mode: preferencia manual > sistema > light fallback; persiste en `localStorage` (`bigso-theme`) y refleja `.dark` o `.light` en `<html>`.
 

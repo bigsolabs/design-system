@@ -6,8 +6,11 @@
   "scripts": {
     "sync:baseline": "node tools/sync-baseline.mjs",
     "sync:baseline:check": "node tools/sync-baseline.mjs --check",
+    "sync:design-system": "npm run sync:baseline && npm run sync:baseline:check && npm run tokens && npm run tokens:check",
     "tokens": "node tools/build-tokens.mjs",
-    "tokens:check": "node tools/build-tokens.mjs --check"
+    "tokens:check": "node tools/build-tokens.mjs --check",
+    "tokens:package": "npm run build --prefix packages/tokens",
+    "tokens:pack": "npm pack ./packages/tokens --pack-destination dist/adr-0019-body-muted"
   },
   "devDependencies": {
     "js-yaml": "^4.3.1"

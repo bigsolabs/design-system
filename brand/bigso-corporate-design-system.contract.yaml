@@ -1,0 +1,1177 @@
+---
+version: 2.3
+updated: 2026-12-12
+name: Bigso-corporate-ds
+description: Bigso corporate design system for marketing, SSO, admin and docs surfaces. Official indigo-violet brand, global glass surfaces, slate neutrals, Inter typography, Tailwind-aligned spacing.
+voice:
+  marketing: "Seguro, conciso, aspiracional. Sin tecnicismos."
+  legal: "Preciso, formal, sin ambigüedad."
+  docs: "Claro, directo, con ejemplos."
+  errors: "Humano, sin culpar, con acción clara."
+authority:
+  scope:
+    - bigso.cloud
+    - sso.bigso.cloud
+    - admin.bigso.cloud
+    - docs.bigso.cloud
+  reserve_domain: bigso.org
+  out_of_scope: "Productos hijos del ecosistema (ORDAMY, etc.) — cada uno define su propio DS que hereda spacing/font/breakpoints."
+  inheritance:
+    required_for_children:
+      [
+        font_family,
+        spacing_scale,
+        breakpoints,
+        touch_targets,
+        a11y_wcag_aa,
+        reduced_motion,
+      ]
+    overridable_by_children:
+      [palette, border_radius, shadow_levels, component_tokens]
+scope_pages_observed:
+  - marketing_home
+  - sso_login
+  - admin_dashboard
+  - docs_landing
+
+identity:
+  version: 2.3
+  logo_variants:
+    wordmark_full:
+      asset: logos/bigso-wordmark-full.svg
+      use: [hero, full_navigation, corporate_materials]
+      background: light
+    wordmark_compact:
+      asset: logos/bigso-wordmark-compact.svg
+      use: [compact_navigation, mobile_header, constrained_horizontal_space]
+      note: "Retains the BIGSO name; distinct from the SO symbol."
+    symbol_so:
+      asset: logos/bigso-so.svg
+      use: [favicon, avatar, app_icon, very_small_space]
+    monochrome:
+      use: [watermark, discreet_co_branding]
+  clear_space: "At least the height of the compact SO symbol around every logo variant."
+  official_brand_color: hsl(243.4 75.4% 58.6%)
+  logo_muted: hsl(0 0% 70.2%)
+
+colors:
+  brand-logo: hsl(243.4 75.4% 58.6%)
+  brand-logo-muted: hsl(0 0% 70.2%)
+  brand-logo-inverse: hsl(0 0% 100%)
+  brand-marketing-action: hsl(243.4 75.4% 58.6%)
+  brand-marketing-action-hover: hsl(244.5 57.9% 50.6%)
+  brand-marketing-action-focus: hsl(243.4 75.4% 58.6% / 45%)
+  brand-marketing-action-border: hsl(243.4 75.4% 58.6% / 36%)
+  brand-marketing-surface: hsl(225.9 100% 96.7%)
+  brand-marketing-cta-surface: hsl(242 33% 14%)
+  brand-marketing-cta-gradient-end: hsl(244 42% 24%)
+  brand-marketing-cta-glow: hsl(243 75% 61% / 55%)
+  brand-marketing-cta-foreground: hsl(0 0% 100%)
+  brand-marketing-cta-eyebrow: hsl(246 100% 86%)
+  brand-marketing-cta-body: hsl(244 30% 84%)
+  brand-action-foreground: hsl(0 0% 100%)
+  sidebar-surface: "{colors.surface}"
+  sidebar-foreground: "{colors.ink}"
+  sidebar-muted: "{colors.body-muted}"
+  sidebar-active-surface: "{colors.brand-surface}"
+  sidebar-separator: "{colors.border}"
+  sidebar-focus: "{colors.brand}"
+  brand: hsl(243.4 75.4% 58.6%)
+  brand-hover: hsl(244.5 57.9% 50.6%)
+  brand-focus: hsl(243.4 75.4% 58.6%)
+  brand-ring: hsl(243.4 75.4% 58.6%)
+  brand-surface: hsl(225.9 100% 96.7%)
+  ink: hsl(222.2 47.4% 11.2%)
+  body: hsl(215.3 19.3% 34.5%)
+  body-muted: hsl(215 20.2% 42%)
+  surface: hsl(0 0% 100%)
+  surface-canvas: hsl(210 40% 98%)
+  border: hsl(214.3 31.8% 91.4%)
+  border-hover: hsl(212.7 26.8% 83.9%)
+  feedback-success: hsl(160.1 84.1% 39.4%)
+  feedback-warning: hsl(37.7 92.1% 50.2%)
+  feedback-error: hsl(349.7 89.2% 60.2%)
+  badge-default-surface: hsl(210 40% 96.1%)
+  badge-default-text: hsl(215.3 25% 26.7%)
+  badge-brand-surface: hsl(225.9 100% 96.7%)
+  badge-brand-text: hsl(244.5 57.9% 50.6%)
+  feedback-success-surface: hsl(151.8 81% 95.9%)
+  feedback-success-text: hsl(162.9 93.5% 24.3%)
+  feedback-warning-surface: hsl(48 100% 96.1%)
+  feedback-warning-text: hsl(26 90.5% 37.1%)
+  feedback-error-surface: hsl(355.7 100% 97.3%)
+  feedback-error-text: hsl(345.3 82.7% 40.8%)
+
+glass:
+  surface:
+    nav: hsl(0 0% 100% / 72%)
+    card: hsl(0 0% 100% / 70%)
+    solid: hsl(0 0% 100% / 82%)
+    chip: hsl(0 0% 100% / 85%)
+  border: hsl(0 0% 100% / 86%)
+  highlight: hsl(0 0% 100% / 95%)
+  shadow: 0 16px 44px hsl(244 35% 25% / 12%)
+  blur: 16px
+  blur_nav: 24px
+  saturation: 150%
+  saturation_nav: 155%
+  radius:
+    nav: 9999px
+    card: 16px
+    panel: 22px
+  dark:
+    surface:
+      nav: hsl(228.6 84% 4.9% / 78%)
+      card: hsl(222.2 47.4% 11.2% / 78%)
+      solid: hsl(217.2 32.6% 17.5% / 92%)
+      chip: hsl(217.2 32.6% 17.5% / 88%)
+    border: hsl(215.3 25% 26.7% / 80%)
+    highlight: hsl(0 0% 100% / 8%)
+    shadow: 0 16px 44px hsl(0 0% 0% / 30%)
+  rules:
+    - "Use selectively on floating navigation, panels, highlight cards, and chips."
+    - "Keep text contrast readable; use opaque surfaces when translucency reduces legibility."
+    - "Provide an opaque fallback when backdrop-filter is unavailable."
+    - "Respect prefers-reduced-motion; use global 150–300ms interaction durations."
+
+colors_dark:
+  brand: hsl(234.5 89.5% 73.9%)
+  brand-hover: hsl(229.7 93.5% 81.8%)
+  brand-surface: hsl(239.5 83.3% 66.7% / 10%)
+  brand-action-foreground: hsl(228.6 84% 4.9%)
+  brand-marketing-cta-surface: hsl(242 33% 14%)
+  brand-marketing-cta-gradient-end: hsl(244 42% 24%)
+  brand-marketing-cta-glow: hsl(243 75% 61% / 55%)
+  brand-marketing-cta-foreground: hsl(0 0% 100%)
+  brand-marketing-cta-eyebrow: hsl(246 100% 86%)
+  brand-marketing-cta-body: hsl(244 30% 84%)
+  sidebar-surface: "{colors_dark.surface-raised}"
+  sidebar-foreground: "{colors_dark.ink}"
+  sidebar-muted: "{colors_dark.body-muted}"
+  sidebar-active-surface: "{colors_dark.brand-surface}"
+  sidebar-separator: "{colors_dark.border}"
+  sidebar-focus: "{colors_dark.brand}"
+  ink: hsl(210 40% 98%)
+  body: hsl(215 20.2% 65.1%)
+  body-muted: hsl(215.4 16.3% 62%)
+  surface: hsl(228.6 84% 4.9%)
+  surface-canvas: hsl(222.2 47.4% 11.2%)
+  surface-raised: hsl(217.2 32.6% 17.5%)
+  border: hsl(215.3 25% 26.7%)
+  border-hover: hsl(215.3 19.3% 34.5%)
+  badge-default-surface: hsl(215.3 25% 26.7%)
+  badge-default-text: hsl(214.3 31.8% 91.4%)
+  badge-brand-surface: hsl(243.4 75.4% 58.6% / 10%)
+  badge-brand-text: hsl(234.5 89.5% 73.9%)
+  feedback-success-surface: hsl(160.1 84.1% 39.4% / 10%)
+  feedback-success-text: hsl(156.2 71.6% 66.9%)
+  feedback-warning-surface: hsl(37.7 92.1% 50.2% / 10%)
+  feedback-warning-text: hsl(43.3 96.4% 56.3%)
+  feedback-error-surface: hsl(349.7 89.2% 60.2% / 10%)
+  feedback-error-text: hsl(351 95% 71%)
+
+dark_mode:
+  precedence: "explicit user preference > system preference > light fallback"
+  storage_key: bigso-theme
+  storage_values: [light, dark]
+  system_fallback: "prefers-color-scheme when no explicit local preference is stored"
+  scope_class: 'class="dark" or class="light" on <html>; never both'
+  tailwind: "darkMode: class"
+  transition: "instant (no global color transition) to avoid flash"
+  css_precedence: ".dark/.light explicit classes override prefers-color-scheme"
+
+color_rules:
+  brand-logo:
+    alias_of: brand
+    only_for: [official_logo, wordmark, identity_led_headings, CTAs, links, active_states, focus_rings]
+    never_for: [large_backgrounds, body_text, status_feedback]
+  brand-logo-muted:
+    only_for: [muted_wordmark_detail]
+    never_for: [body_text, disabled_text]
+  brand-logo-inverse:
+    only_for: [monochrome_logo_on_dark_surfaces]
+  brand-marketing-action:
+    alias_of: brand
+    only_for: [CTAs, links, active_states, focus_rings, official_logo_assets]
+    status: official
+  brand-marketing-surface:
+    only_for: [soft_marketing_highlights, hover_surfaces]
+  brand:
+    only_for: [CTAs, links, active_states, focus_rings]
+    never_for: [large_backgrounds, body_text, decorative_borders]
+  feedback-success:
+    only_for: [completed_states, confirmations]
+    never_for: [generic_CTAs, decoration]
+  feedback-error:
+    only_for: [errors, destructive_actions]
+    never_for: [non_error_elements]
+  feedback-warning:
+    only_for: [alerts, attention_required_info]
+    never_for: [decoration, normal_states]
+
+font_family:
+  sans: "'Inter', system-ui, -apple-system, sans-serif"
+  mono: "'JetBrains Mono', monospace"
+  import: |
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+typography:
+  display:
+    fontSize: 48px
+    fontWeight: 700
+    lineHeight: 1.1
+    letterSpacing: -0.02em
+  h1:
+    fontSize: 36px
+    fontWeight: 700
+    lineHeight: 1.2
+    letterSpacing: -0.02em
+  h2:
+    fontSize: 30px
+    fontWeight: 600
+    lineHeight: 1.25
+    letterSpacing: -0.01em
+  h3:
+    fontSize: 24px
+    fontWeight: 600
+    lineHeight: 1.3
+    letterSpacing: -0.01em
+  h4:
+    fontSize: 20px
+    fontWeight: 600
+    lineHeight: 1.4
+    letterSpacing: 0
+  body-lg:
+    fontSize: 18px
+    fontWeight: 400
+    lineHeight: 1.6
+    letterSpacing: 0
+  body:
+    fontSize: 16px
+    fontWeight: 400
+    lineHeight: 1.6
+    letterSpacing: 0
+  body-sm:
+    fontSize: 14px
+    fontWeight: 400
+    lineHeight: 1.5
+    letterSpacing: 0
+  caption:
+    fontSize: 12px
+    fontWeight: 500
+    lineHeight: 1.4
+    letterSpacing: 0.02em
+  button:
+    fontSize: 14px
+    fontWeight: 500
+    lineHeight: 1
+    letterSpacing: 0.02em
+
+typography_rules:
+  - "Un solo token display por página (el hero)."
+  - "No saltar niveles de heading (h2 → h4 sin h3)."
+  - "caption solo para metadata y labels auxiliares."
+  - "Mobile: display baja a 36px, h1 a 30px. El resto se mantiene."
+
+spacing_primitives:
+  1: 0.25rem
+  2: 0.5rem
+  3: 0.75rem
+  4: 1rem
+  5: 1.25rem
+  6: 1.5rem
+  8: 2rem
+  10: 2.5rem
+  12: 3rem
+  16: 4rem
+  20: 5rem
+  24: 6rem
+
+spacing:
+  xxs: "var(--space-1)"
+  xs: "var(--space-2)"
+  sm: "var(--space-3)"
+  md: "var(--space-4)"
+  lg: "var(--space-6)"
+  xl: "var(--space-8)"
+  xxl: "var(--space-12)"
+  section: "var(--space-16)"
+
+containers:
+  main:
+    maxWidth: 1280px
+    padding: "px-6 lg:px-8"
+  narrow:
+    maxWidth: 768px
+    padding: "px-6"
+
+elevation:
+  none: "none"
+  card: "0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1)"
+  card-hover: "0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1)"
+  overlay: "0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1)"
+  modal: "0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1)"
+  notification: "0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1)"
+  dark_adjustment: "dark mode: usar shadow-black/20 y reducir intensidad"
+
+elevation_rules:
+  - "Cards: {elevation.card} → hover: {elevation.card-hover} (transición 200ms)"
+  - "Overlays/dropdowns: {elevation.overlay}"
+  - "No usar sombra + borde grueso juntos (redundante)"
+  - "Modales: siempre {elevation.modal} + overlay bg-black/50"
+
+rounded:
+  none: 0px
+  sm: 4px
+  md: 6px
+  lg: 8px
+  xl: 12px
+  xxl: 16px
+  pill: 9999px
+
+borders:
+  default: "1px solid {colors.border}"
+  top: "1px solid {colors.border}"
+  bottom: "1px solid {colors.border}"
+  hover: "1px solid {colors.border-hover}"
+  focus: "1px solid {colors.brand}"
+  ring: "0 0 0 2px {colors.brand-surface}"
+  dark_default: "1px solid {colors_dark.border}"
+  dark_top: "1px solid {colors_dark.border}"
+
+components:
+  button-primary:
+    backgroundColor: "{colors.brand}"
+    textColor: "{colors.brand-action-foreground}"
+    border: none
+    typography: "{typography.button}"
+    rounded: "{rounded.md}"
+    padding: 10px 16px
+    min_height: 40px
+    shadow: "{elevation.card}"
+    rules: "Uno por sección."
+  button-primary-hover:
+    backgroundColor: "{colors.brand-hover}"
+  button-primary-active:
+    backgroundColor: "{colors.brand}"
+    transform: "scale(0.98)"
+  button-primary-focus:
+    outline: "2px solid {colors.brand}"
+    outline_offset: "2px"
+  button-primary-disabled:
+    opacity: 0.5
+    cursor: not-allowed
+  button-primary-loading:
+    opacity: 0.8
+    pointer_events: none
+    aria_busy: true
+    content: "spinner 16px + label 'Guardando...'"
+
+  button-secondary:
+    backgroundColor: "{colors.surface}"
+    textColor: "{colors.ink}"
+    border: "{borders.default}"
+  button-ghost:
+    backgroundColor: transparent
+    textColor: "{colors.brand}"
+  button-destructive:
+    backgroundColor: "{colors.feedback-error-surface}"
+    textColor: "{colors.feedback-error-text}"
+    border: "1px solid {colors.feedback-error-text}"
+
+  input-default:
+    backgroundColor: "{colors.surface}"
+    textColor: "{colors.ink}"
+    typography: "{typography.body-sm}"
+    coarse_pointer_min_font_size: 16px
+    rounded: "{rounded.md}"
+    border: "{borders.default}"
+    padding: 10px 14px
+    min_height: 44px
+    placeholder_color: "{colors.body-muted}"
+  input-focus:
+    border: "{borders.focus}"
+    ring: "{borders.ring}"
+  input-disabled:
+    backgroundColor: "{colors.surface-canvas}"
+    textColor: "{colors.body-muted}"
+    cursor: not-allowed
+  input-invalid:
+    border: "1px solid {colors.feedback-error}"
+    ring: "0 0 0 2px rgba(244,63,94,0.20)"
+    aria_invalid: true
+  input-with-label:
+    label:
+      typography: "{typography.body-sm}"
+      fontWeight: 500
+      textColor: hsl(215.3 25% 26.7%)
+      margin_bottom: 6px
+    helper:
+      typography: "{typography.caption}"
+      textColor: "{colors.body}"
+      margin_top: 6px
+    error:
+      role: alert
+      textColor: "{colors.feedback-error}"
+      margin_top: 6px
+
+  card-default:
+    backgroundColor: "{colors.surface}"
+    rounded: "{rounded.lg}"
+    border: "{borders.default}"
+    shadow: "{elevation.card}"
+    padding: 24px
+  card-hover:
+    shadow: "{elevation.card-hover}"
+    border: "{borders.hover}"
+    transition: "all 200ms"
+
+  badge-default:
+    backgroundColor: hsl(210 40% 96.1%)
+    textColor: hsl(215.3 25% 26.7%)
+    rounded: "{rounded.pill}"
+    padding: 2px 10px
+    typography: "{typography.caption}"
+  badge-primary:
+    backgroundColor: "{colors.brand-surface}"
+    textColor: hsl(244.5 57.9% 50.6%)
+  badge-success:
+    backgroundColor: "rgba(16,185,129,0.10)"
+    textColor: hsl(162.9 93.5% 24.3%)
+  badge-warning:
+    backgroundColor: "rgba(245,158,11,0.10)"
+    textColor: hsl(26 90.5% 37.1%)
+  badge-error:
+    backgroundColor: "rgba(244,63,94,0.10)"
+    textColor: hsl(345.3 82.7% 40.8%)
+
+  header-default:
+    backgroundColor: "rgba(255,255,255,0.95)"
+    backdrop_blur: "sm"
+    border_bottom: "{borders.bottom}"
+    height: 64px
+    sticky: true
+    z_index: 50
+  nav-link:
+    typography: "{typography.body-sm}"
+    fontWeight: 500
+    textColor: "{colors.body}"
+    hover_textColor: "{colors.brand}"
+    transition: "colors 150ms"
+
+  footer-default:
+    backgroundColor: "{colors.surface-canvas}"
+    border_top: "{borders.top}"
+    padding: 48px 0
+    textColor: "{colors.body}"
+    columns: 4
+    columns_gap: 32px
+  footer-link:
+    typography: "{typography.body-sm}"
+    lineHeight: 1.6
+  footer-legal:
+    typography: "{typography.caption}"
+    textColor: "{colors.body-muted}"
+    border_top: "{borders.top}"
+    padding_top: 32px
+    margin_top: 32px
+
+  modal-default:
+    backgroundColor: "{colors.surface}"
+    rounded: "{rounded.xl}"
+    shadow: "{elevation.modal}"
+    border: "{borders.default}"
+    padding: 24px
+    max_width: 512px
+    backdrop_overlay: "bg-black/50"
+    z_index: 100
+    aria:
+      role: dialog
+      aria_modal: true
+      aria_labelledby: required
+  modal-header:
+    padding_bottom: 16px
+    border_bottom: "{borders.bottom}"
+    margin_bottom: 16px
+  modal-footer:
+    padding_top: 16px
+    border_top: "{borders.top}"
+    margin_top: 24px
+    display: flex
+    justify_content: flex-end
+    gap: 12px
+  modal-close:
+    position: absolute
+    top: 16px
+    right: 16px
+    min_size: 44px
+    aria_label: "Cerrar modal"
+
+  tooltip-default:
+    backgroundColor: "{colors.ink}"
+    textColor: hsl(0 0% 100%)
+    typography: "{typography.caption}"
+    rounded: "{rounded.md}"
+    padding: 6px 10px
+    shadow: "{elevation.overlay}"
+    z_index: 60
+    max_width: 240px
+    arrow_size: 6px
+  tooltip-light:
+    backgroundColor: "{colors.surface}"
+    textColor: "{colors.ink}"
+    border: "{borders.default}"
+    rounded: "{rounded.md}"
+    padding: 6px 10px
+    typography: "{typography.caption}"
+    shadow: "{elevation.overlay}"
+    z_index: 60
+
+  dropdown-default:
+    backgroundColor: "{colors.surface}"
+    rounded: "{rounded.md}"
+    border: "{borders.default}"
+    shadow: "{elevation.overlay}"
+    padding: 4px
+    min_width: 180px
+    z_index: 50
+  dropdown-item:
+    padding: 8px 12px
+    rounded: "{rounded.sm}"
+    typography: "{typography.body-sm}"
+    textColor: "{colors.ink}"
+    min_height: 36px
+  dropdown-item-hover:
+    backgroundColor: "{colors.surface-canvas}"
+    textColor: "{colors.ink}"
+  dropdown-item-active:
+    backgroundColor: "{colors.brand-surface}"
+    textColor: "{colors.brand}"
+  dropdown-divider:
+    height: 1px
+    backgroundColor: "{colors.border}"
+    margin: 4px 0
+  dropdown-item-destructive:
+    textColor: "{colors.feedback-error}"
+
+  table-default:
+    backgroundColor: "{colors.surface}"
+    border: "{borders.default}"
+    rounded: "{rounded.lg}"
+    overflow: hidden
+    width: 100%
+  table-header-row:
+    backgroundColor: "{colors.surface-canvas}"
+    border_bottom: "{borders.bottom}"
+  table-header-cell:
+    padding: 12px 16px
+    textAlign: left
+    typography: "{typography.caption}"
+    fontWeight: 600
+    textColor: "{colors.body}"
+  table-row:
+    border_bottom: "{borders.bottom}"
+    transition: "background-color 150ms"
+  table-row-hover:
+    backgroundColor: "{colors.surface-canvas}"
+  table-row-selected:
+    backgroundColor: "{colors.brand-surface}"
+  table-cell:
+    padding: 12px 16px
+    typography: "{typography.body-sm}"
+    textColor: "{colors.ink}"
+  table-cell-numeric:
+    textAlign: right
+    fontVariantNumeric: tabular-nums
+  table-empty:
+    padding: 48px 16px
+    textAlign: center
+    textColor: "{colors.body-muted}"
+
+  toast-default:
+    backgroundColor: "{colors.ink}"
+    textColor: hsl(0 0% 100%)
+    rounded: "{rounded.md}"
+    shadow: "{elevation.notification}"
+    padding: 12px 16px
+    min_width: 288px
+    max_width: 420px
+    z_index: 100
+    position: top-right
+    typography: "{typography.body-sm}"
+    role: status
+    aria_live: polite
+  toast-success:
+    border_left: "4px solid {colors.feedback-success}"
+  toast-warning:
+    border_left: "4px solid {colors.feedback-warning}"
+  toast-error:
+    border_left: "4px solid {colors.feedback-error}"
+    aria_live: assertive
+  toast-dismissible:
+    close_button:
+      min_size: 32px
+      position: right
+      aria_label: "Cerrar notificación"
+  toast-container:
+    position: fixed
+    top: 16px
+    right: 16px
+    z_index: 100
+    gap: 8px
+    display: flex
+    flex_direction: column
+
+  tabs-default:
+    border_bottom: "{borders.bottom}"
+    display: flex
+    gap: 0
+  tab-item:
+    padding: 12px 16px
+    typography: "{typography.body-sm}"
+    fontWeight: 500
+    textColor: "{colors.body}"
+    border_bottom: "2px solid transparent"
+    margin_bottom: "-1px"
+    min_height: 44px
+  tab-item-hover:
+    textColor: "{colors.ink}"
+  tab-item-active:
+    textColor: "{colors.brand}"
+    border_bottom_color: "{colors.brand}"
+  tab-item-disabled:
+    textColor: "{colors.body-muted}"
+    cursor: not-allowed
+  tab-panel:
+    padding_top: 16px
+    role: tabpanel
+  tab-list:
+    role: tablist
+    aria_orientation: horizontal
+
+  checkbox-control:
+    size: 18px
+    min_hit_area: "44 × 44px"
+    border: "1px solid {colors.border-hover}"
+    rounded: "{rounded.sm}"
+    backgroundColor: "{colors.surface}"
+    checked:
+      backgroundColor: "{colors.brand}"
+      borderColor: "{colors.brand}"
+      checkmark: hsl(0 0% 100%)
+    indeterminate:
+      backgroundColor: "{colors.brand}"
+      aria_checked: mixed
+    focus:
+      ring: "{borders.ring}"
+    disabled:
+      opacity: 0.5
+      cursor: not-allowed
+    invalid:
+      borderColor: "{colors.feedback-error}"
+      aria_invalid: true
+    accessibility:
+      label: required
+      description: "Associate helper and error text using aria-describedby."
+      keyboard: "Space toggles the checkbox."
+  radio-control:
+    size: 18px
+    min_hit_area: "44 × 44px"
+    border: "1px solid {colors.border-hover}"
+    backgroundColor: "{colors.surface}"
+    checked:
+      borderColor: "{colors.brand}"
+      dotColor: "{colors.brand}"
+    focus:
+      ring: "{borders.ring}"
+    disabled:
+      opacity: 0.5
+      cursor: not-allowed
+    accessibility:
+      group: "Use fieldset and legend for a labelled group."
+      keyboard: "Arrow keys move selection; Space selects the focused option."
+  switch-control:
+    track_size: "36 × 20px"
+    thumb_size: 16px
+    off:
+      track: "{colors.border-hover}"
+      thumb: "{colors.surface}"
+    on:
+      track: "{colors.brand}"
+      thumb: hsl(0 0% 100%)
+    focus:
+      ring: "{borders.ring}"
+    disabled:
+      opacity: 0.5
+      cursor: not-allowed
+    semantics: "Use a native checkbox styled as a switch or role=switch with aria-checked."
+    keyboard: "Space toggles; the visible label describes the setting."
+    usage: "Use for an immediate binary setting, never as a substitute for a choice group."
+  select-default:
+    extends: input-default
+    min_height: 44px
+    width: 100%
+    appearance: native
+    backgroundColor: "{colors.surface}"
+    textColor: "{colors.ink}"
+    border: "{borders.default}"
+    focus: "{borders.focus}"
+    invalid:
+      border: "1px solid {colors.feedback-error}"
+      aria_invalid: true
+    disabled:
+      backgroundColor: "{colors.surface-canvas}"
+      textColor: "{colors.body-muted}"
+      cursor: not-allowed
+    accessibility:
+      label: required
+      helper_and_error: "Associate with aria-describedby."
+    usage: "Prefer native select for finite options; use combobox only when filtering or searching is required."
+  accordion:
+    mode: multiple
+    trigger:
+      min_height: 44px
+      semantics: "A button inside a heading; aria-expanded and aria-controls reference the panel."
+      focus: "{borders.focus}"
+      keyboard: "Enter or Space toggles the panel."
+    panel:
+      relationship: "The controlled region has the id referenced by aria-controls."
+      hidden_when_collapsed: true
+    motion:
+      duration: "{motion.durations.normal}"
+      reduced_motion: "Disable animated height changes."
+  pagination:
+    semantics: "A nav with an accessible label; current page uses aria-current=page."
+    item:
+      min_size: "44 × 44px"
+      rounded: "{rounded.md}"
+      default_text: "{colors.body}"
+      current_background: "{colors.brand}"
+      current_text: hsl(0 0% 100%)
+      focus: "{borders.focus}"
+    controls: "Provide previous/next with accessible names; disable at range boundaries."
+    ellipsis: "Use non-interactive ellipsis between distant page ranges."
+    responsive: "On narrow viewports show current page, total pages, and previous/next; collapse distant numbers."
+  date-input-default:
+    extends: input-default
+    min_height: 44px
+    native_control: "Use input type=date as the default date entry."
+    locale: "Use the consuming document lang; do not hardcode display locale."
+    value_format: "Keep date-only values as YYYY-MM-DD; do not convert to a timestamp unless the domain requires a time."
+    constraints: "Expose min/max and required constraints in visible helper text when they affect valid choices."
+    focus: "{borders.focus}"
+    invalid:
+      border: "1px solid {colors.feedback-error}"
+      aria_invalid: true
+      error_relation: aria-describedby
+    dark_mode: "Retain native control affordances and apply surface, text, border, and color-scheme tokens."
+    custom_calendar: "A custom calendar popover is not canonical; add it only when product requirements need date ranges or specialized selection, with a separate keyboard and screen-reader specification."
+
+icons:
+  library: "Lucide (solo SVG)"
+  angular_integration: "@ng-icons/core y @ng-icons/lucide"
+  default_variant: "trazo Lucide"
+  stroke_width: 2
+  active_variant: "conservar el trazo e indicar el estado con el componente y su semántica accesible"
+  color_rule: "currentColor (heredar del texto padre)"
+  sizes:
+    navbar:
+      size: 20px
+      class: "w-5 h-5"
+    button:
+      size: 16px
+      class: "w-4 h-4"
+    feature:
+      size: 24px
+      class: "w-6 h-6"
+    inline:
+      size: 16px
+      class: "w-4 h-4"
+    decorative:
+      size: "40-48px"
+      class: "w-10 h-10 / w-12 h-12"
+  semantic_map:
+    navigation_home: lucideHouse
+    navigation_sections: lucideLayoutGrid
+    people_and_roles: lucideUsers
+    settings: lucideSettings
+    search: lucideSearch
+    create: lucidePlus
+    edit: lucideSquarePen
+    archive: lucideArchive
+    delete_permanently: lucideTrash2
+    success: lucideCircleCheck
+    warning: lucideTriangleAlert
+    error: lucideCircleX
+    upload: lucideUpload
+    dismiss: lucideX
+    external_link: lucideExternalLink
+    help: lucideCircleHelp
+    more_actions: lucideEllipsisVertical
+  semantic_rules:
+    - "Choose an icon by the action meaning, not by visual similarity alone."
+    - "Archive is reversible storage; delete is destructive and permanent."
+    - "Icon-only controls require an accessible name and a 44x44px hit area."
+  prohibitions:
+    - "Emojis como iconos de UI"
+
+motion:
+  durations:
+    fast: 75ms
+    quick: 150ms
+    normal: 200ms
+    slow: 300ms
+  easing:
+    out: "cubic-bezier(0.0, 0, 0.2, 1)"
+    in: "cubic-bezier(0.4, 0, 1, 1)"
+    in_out: "cubic-bezier(0.4, 0, 0.2, 1)"
+  reduced_motion_block: |
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  # Note: {motion.reduced_motion_block} es un bloque CSS literal, no un token expandible. Se emite tal cual en theme.css.
+  prohibitions:
+    - "Animaciones > 500ms para interacciones normales"
+    - "Layout shifts durante animaciones"
+    - "Animaciones que bloquean interacción (sin skip)"
+    - "Parallax agresivo que causa motion sickness"
+
+breakpoints:
+  mobile:
+    min: 0
+    class: ""
+  sm:
+    min: 640
+    class: "sm:"
+  md:
+    min: 768
+    class: "md:"
+  lg:
+    min: 1024
+    class: "lg:"
+  xl:
+    min: 1280
+    class: "xl:"
+  xxl:
+    min: 1536
+    class: "2xl:"
+
+grid_patterns:
+  feature_cards:
+    mobile: "1 col"
+    tablet: "2 cols"
+    desktop: "3 cols"
+    gap: 24
+  hero_split:
+    mobile: "1 col stack"
+    tablet: "1 col"
+    desktop: "2 cols"
+    gap: 48
+  footer:
+    mobile: "1 col"
+    tablet: "2 cols"
+    desktop: "4 cols"
+    gap: 32
+  pricing:
+    mobile: "1 col"
+    tablet: "2 cols"
+    desktop: "3 cols"
+    gap: 32
+  examples:
+    feature_cards_html: |
+      <div class="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <article class="rounded-lg border border-slate-200 bg-white p-6 shadow-sm">...</article>
+      </div>
+    hero_split_html: |
+      <section class="grid grid-cols-1 items-center gap-12 lg:grid-cols-2">...</section>
+    responsive_footer_html: |
+      <footer class="grid grid-cols-1 gap-8 md:grid-cols-2 lg:grid-cols-4">...</footer>
+
+forms:
+  multi_step:
+    progress: "Show current step and total steps; mark the current step with aria-current=step."
+    navigation: "Provide Back and Continue controls; keep entered values when moving between steps."
+    validation: "Validate the current step before advancing; focus the first invalid field and associate its message with aria-describedby."
+    completion: "Submit only after the final step validates; expose busy and success/error feedback."
+  conditional_fields:
+    visibility: "Reveal dependent fields when the controlling answer requires them."
+    validation: "Validate only visible, enabled fields."
+    submission: "Omit values from hidden fields from the submitted payload."
+    accessibility: "Keep labels and helper/error relationships stable when fields appear or disappear."
+  file_upload:
+    label: "Use a visible label for the file input."
+    constraints: "State accepted file types and size limits before selection; values are defined by the consuming feature/API."
+    selected_file: "Show file name and size with a keyboard-operable remove action."
+    errors: "Describe unsupported type, size, and upload failure inline; preserve retry access."
+  combobox:
+    semantics: "Use role=combobox with aria-expanded, aria-controls, and aria-activedescendant when a listbox is open."
+    keyboard: "Support typing/filtering, ArrowUp/ArrowDown, Enter to select, Escape to close, and Tab to continue."
+    selection: "Keep the selected option distinct from the active option."
+    empty_results: "Announce that no options match and keep the input editable."
+
+touch_targets:
+  min_size: "44 × 44px"
+  min_gap_between: "8px"
+  mobile_nav_min_height: "48px"
+
+states:
+  loading:
+    skeleton:
+      animation: "animate-pulse"
+      backgroundColor: hsl(214.3 31.8% 91.4%)
+    spinner:
+      size: "16-20px"
+      animation: "animate-spin"
+    progress:
+      orientation: "horizontal"
+      shows_percentage: true
+    optimistic:
+      update_immediately: true
+      revert_on_failure: true
+  empty:
+    structure: [icon, heading, description, action_button]
+    example_heading: "No hay elementos"
+  error:
+    inline_validation:
+      position: "below_field"
+      role: alert
+    toast:
+      position: "top-right"
+      z_index: 50
+    full_page_500:
+      position: "page_center"
+      has_retry: true
+    connection_lost:
+      position: "top_banner_sticky"
+      auto_reconnect: true
+
+accessibility:
+  contrast:
+    text_normal: "≥ 4.5:1"
+    text_large: "≥ 3:1 (≥ 18px o ≥ 14px bold)"
+    ui_components: "≥ 3:1"
+  focus_visible: |
+    :focus-visible {
+      outline: 2px solid {colors.brand};
+      outline-offset: 2px;
+    }
+    .dark :focus-visible { outline-color: {colors_dark.brand}; }
+  focus_prohibition: "NUNCA hacer :focus { outline: none; } sin reemplazo visible"
+  focus_by_component:
+    links: "Use :focus-visible with a 2px brand outline and 2px offset; underline on keyboard focus where color alone is insufficient."
+    buttons: "2px brand ring plus 2px ring offset; maintain the ring on primary, secondary, ghost, and destructive variants."
+    inputs: "2px brand ring at 20% opacity plus brand border; invalid inputs use the error token and keep a visible focus ring."
+    cards_interactive: "When the card is a link/button, show the same 2px outline around the whole hit area; do not create nested interactive controls."
+    tabs: "Keep a visible focus ring on the active roving-tabindex item; arrow keys move focus within the tab list."
+    dark_mode: "Use colors_dark.brand for the focus outline on dark surfaces."
+  aria_required:
+    icon_only_button: 'aria-label="Descripción"'
+    input: "id + <label for> (o aria-label)"
+    input_error: 'aria-invalid="true" + aria-describedby'
+    modal: 'role="dialog" + aria-modal="true" + aria-labelledby'
+    loading_button: 'aria-busy="true"'
+    meaningful_image: 'alt="Descripción" (vacío solo si decorativa)'
+  keyboard:
+    Tab: "Mover entre elementos focusables"
+    Enter_Space: "Activar elemento"
+    Escape: "Cerrar modal/dropdown/overlay"
+    Arrows: "Navegar dentro de menús, tabs, selects"
+
+css_custom_properties: |
+  :root {
+    color-scheme: light;
+    --color-brand: {colors.brand};
+    --color-brand-hover: {colors.brand-hover};
+    --color-brand-surface: {colors.brand-surface};
+    --color-brand-action-foreground: {colors.brand-action-foreground};
+    --color-success: {colors.feedback-success};
+    --color-warning: {colors.feedback-warning};
+    --color-error: {colors.feedback-error};
+    --badge-default-surface: {colors.badge-default-surface};
+    --badge-default-text: {colors.badge-default-text};
+    --badge-brand-surface: {colors.badge-brand-surface};
+    --badge-brand-text: {colors.badge-brand-text};
+    --feedback-success-surface: {colors.feedback-success-surface};
+    --feedback-success-text: {colors.feedback-success-text};
+    --feedback-warning-surface: {colors.feedback-warning-surface};
+    --feedback-warning-text: {colors.feedback-warning-text};
+    --feedback-error-surface: {colors.feedback-error-surface};
+    --feedback-error-text: {colors.feedback-error-text};
+    --color-bg-primary: {colors.surface};
+    --color-bg-secondary: {colors.surface-canvas};
+    --color-text-primary: {colors.ink};
+    --color-text-secondary: {colors.body};
+    --color-text-tertiary: {colors.body-muted};
+    --color-border: {colors.border};
+    --color-border-hover: {colors.border-hover};
+    --glass-nav: {glass.surface.nav};
+    --glass-card: {glass.surface.card};
+    --glass-solid: {glass.surface.solid};
+    --glass-chip: {glass.surface.chip};
+    --glass-border: {glass.border};
+    --glass-highlight: {glass.highlight};
+    --glass-shadow: {glass.shadow};
+    --glass-blur: {glass.blur};
+    --glass-blur-nav: {glass.blur_nav};
+    --glass-saturation-nav: {glass.saturation_nav};
+    --glass-radius-nav: {glass.radius.nav};
+    --glass-radius-card: {glass.radius.card};
+    --glass-radius-panel: {glass.radius.panel};
+    --font-sans: {font_family.sans};
+    --font-mono: {font_family.mono};
+    --space-1: {spacing_primitives.1}; --space-2: {spacing_primitives.2}; --space-3: {spacing_primitives.3};
+    --space-4: {spacing_primitives.4}; --space-5: {spacing_primitives.5}; --space-6: {spacing_primitives.6};
+    --space-8: {spacing_primitives.8}; --space-10: {spacing_primitives.10}; --space-12: {spacing_primitives.12};
+    --space-16: {spacing_primitives.16}; --space-20: {spacing_primitives.20}; --space-24: {spacing_primitives.24};
+    --space-xxs: {spacing.xxs}; --space-xs: {spacing.xs}; --space-sm: {spacing.sm}; --space-md: {spacing.md};
+    --space-lg: {spacing.lg}; --space-xl: {spacing.xl}; --space-xxl: {spacing.xxl}; --space-section: {spacing.section};
+    --radius-sm: 4px; --radius-md: 6px; --radius-lg: 8px;
+    --radius-xl: 12px; --radius-2xl: 16px; --radius-full: 9999px;
+    --shadow-xs: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    --shadow-sm: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+    --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+    --duration-fast: {motion.durations.fast}; --duration-normal: {motion.durations.normal}; --duration-slow: {motion.durations.slow};
+    --ease-default: cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  :root.dark {
+    color-scheme: dark;
+    --color-brand: {colors_dark.brand};
+    --color-brand-hover: {colors_dark.brand-hover};
+    --color-brand-surface: {colors_dark.brand-surface};
+    --color-brand-action-foreground: {colors_dark.brand-action-foreground};
+    --feedback-success-surface: {colors_dark.feedback-success-surface};
+    --feedback-success-text: {colors_dark.feedback-success-text};
+    --feedback-warning-surface: {colors_dark.feedback-warning-surface};
+    --feedback-warning-text: {colors_dark.feedback-warning-text};
+    --feedback-error-surface: {colors_dark.feedback-error-surface};
+    --feedback-error-text: {colors_dark.feedback-error-text};
+    --color-bg-primary: {colors_dark.surface};
+    --color-bg-secondary: {colors_dark.surface-canvas};
+    --color-text-primary: {colors_dark.ink};
+    --color-text-secondary: {colors_dark.body};
+    --color-text-tertiary: {colors_dark.body-muted};
+    --color-border: {colors_dark.border};
+    --color-border-hover: {colors_dark.border-hover};
+    --glass-nav: {glass.dark.surface.nav};
+    --glass-card: {glass.dark.surface.card};
+    --glass-solid: {glass.dark.surface.solid};
+    --glass-chip: {glass.dark.surface.chip};
+    --glass-border: {glass.dark.border};
+    --glass-highlight: {glass.dark.highlight};
+    --glass-shadow: {glass.dark.shadow};
+  }
+  :root.light { color-scheme: light; }
+  @media (prefers-color-scheme: dark) {
+    :root:not(.light):not(.dark) {
+      color-scheme: dark;
+      --color-brand: {colors_dark.brand};
+      --color-brand-hover: {colors_dark.brand-hover};
+      --color-brand-surface: {colors_dark.brand-surface};
+      --color-brand-action-foreground: {colors_dark.brand-action-foreground};
+      --feedback-success-surface: {colors_dark.feedback-success-surface};
+      --feedback-success-text: {colors_dark.feedback-success-text};
+      --feedback-warning-surface: {colors_dark.feedback-warning-surface};
+      --feedback-warning-text: {colors_dark.feedback-warning-text};
+      --feedback-error-surface: {colors_dark.feedback-error-surface};
+      --feedback-error-text: {colors_dark.feedback-error-text};
+      --color-bg-primary: {colors_dark.surface};
+      --color-bg-secondary: {colors_dark.surface-canvas};
+      --color-text-primary: {colors_dark.ink};
+      --color-text-secondary: {colors_dark.body};
+      --color-text-tertiary: {colors_dark.body-muted};
+      --color-border: {colors_dark.border};
+      --color-border-hover: {colors_dark.border-hover};
+      --glass-nav: {glass.dark.surface.nav};
+      --glass-card: {glass.dark.surface.card};
+      --glass-solid: {glass.dark.surface.solid};
+      --glass-chip: {glass.dark.surface.chip};
+      --glass-border: {glass.dark.border};
+      --glass-highlight: {glass.dark.highlight};
+      --glass-shadow: {glass.dark.shadow};
+    }
+  }
+
+do_not:
+  - "Introducir un segundo color de acento — hsl(243.4 75.4% 58.6%) es el tono oficial de identidad y acción."
+  - "Usar {colors.brand} para fondos grandes o texto de cuerpo."
+  - "Marcar el tono oficial de marca como experimental o de preview."
+  - "Usar weight 500 fuera de {typography.caption} y {typography.button} — la jerarquía es 400/600/700."
+  - "Saltar niveles de heading (h2 → h4 sin h3)."
+  - "Combinar shadow + border grueso (redundante)."
+  - "Emplear emojis como iconos."
+  - "Hacer :focus { outline: none; } sin reemplazo focus-visible."
+
+do:
+  - "Usar un solo {components.button-primary} por sección visible."
+  - "Mantener touch targets ≥ 44×44px en todo interactivo."
+  - "Respetar el bloque motion.reduced_motion_block globalmente."
+  - "Cumplir ratios WCAG 2.1 AA en light y dark mode."
+  - "Resolver tema con preferencia manual > sistema > light fallback; sincronizar la clase en html y localStorage."
+  - "Cubrir loading, empty y error para toda feature asíncrona."
+
+validation:
+  visual:
+    - "Sin emojis como iconos (solo SVG)"
+    - "Contraste WCAG 4.5:1 verificado (light + dark)"
+    - "Touch targets ≥ 44×44px"
+    - "Hover states sin layout shift"
+    - "Transiciones 150–300ms"
+    - "Un solo botón primario por sección visible"
+    - "Tipografía solo en tamaños definidos en typography"
+  functional:
+    - "Focus visible en todos los interactivos"
+    - "Dark mode completo y funcional"
+    - "Responsive: 375px, 768px, 1024px, 1440px"
+    - "Sin scroll horizontal en ningún breakpoint"
+    - "Loading states para toda carga asíncrona"
+    - "Empty states con acción"
+    - "Error states con mensaje útil + acción"
+  a11y:
+    - "Labels en todos los inputs"
+    - "aria-label en botones sin texto"
+    - "alt en imágenes significativas"
+    - "Navegación completa por teclado"
+    - "prefers-reduced-motion respetado"
+    - "Skip-to-content link en páginas largas"
+
+versioning:
+  policy:
+    major: "Breaking changes to token names, component semantics, or accessibility behavior."
+    minor: "Additive tokens, variants, examples, and component patterns."
+    patch: "Clarifications and corrections that do not change consumer behavior."
+  changelog: design-system-changelog.md
+  compatibility: "A minor version retains existing token names and meanings."
+
+token_build:
+  parser: "js-yaml 4.x (YAML 1.2-compatible parser)"
+  command: "npm run design-system:tokens"
+  watch_command: "npm run design-system:tokens -- --watch"
+  output: "src/assets/design-system/tokens.css"
+  flattening: "Nested token objects are emitted as kebab-case CSS custom properties; spacing_primitives emits --space-<number> and spacing emits semantic --space-<name> aliases that reference the mapped primitive; component typography maps flatten to one variable per property."
+  theme_resolution: "Manual .dark/.light class overrides system preference; unclassed roots follow prefers-color-scheme."
+
+known_gaps: []
+
+consumer_defined:
+  - "Límites de carga de archivos (tamaño, tipos y cantidad) dependen de la API/feature consumidora y deben documentarse en esa implementación."
+  - "Contraste WCAG, comportamiento responsive y accesibilidad deben verificarse con contenido y estados de cada aplicación; la suite del sistema no certifica automáticamente una app consumidora."
+  - "La regresión visual vigente compara el header de /design-system en escritorio y móvil; no hay baselines visuales para la página completa ni para /."
+
+iteration_guide:
+  - "Focus on ONE component at a time. Reference its key directly (components.button-primary)."
+  - "Variants of an existing component (-hover, -focus, -active, -disabled, -loading, -invalid) live as separate entries in components:."
+  - "Use refs con path (e.g. colors.brand) everywhere — never inline hex or Tailwind classes in components."
+  - "Never document hover/active in prose. Document them as variant keys."
+  - "Display stays weight 700 with negative tracking. Body stays 16/400. The boundary is unbreakable."
+  - "Touch targets ≥ 44×44px is the system-wide invariant."
+  - "When in doubt about emphasis: increase shadow token (card → card-hover → modal) before adding chrome."
+  - "Every new component must include its dark mode variant or declare itself as light-only."

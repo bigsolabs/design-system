@@ -1,6 +1,6 @@
 ---
 version: 2.3
-updated: 2026-12-06
+updated: 2026-12-12
 name: Bigso-corporate-ds
 description: Bigso corporate design system for marketing, SSO, admin and docs surfaces. Official indigo-violet brand, global glass surfaces, slate neutrals, Inter typography, Tailwind-aligned spacing.
 voice:
@@ -63,6 +63,19 @@ colors:
   brand-marketing-action-focus: hsl(243.4 75.4% 58.6% / 45%)
   brand-marketing-action-border: hsl(243.4 75.4% 58.6% / 36%)
   brand-marketing-surface: hsl(225.9 100% 96.7%)
+  brand-marketing-cta-surface: hsl(242 33% 14%)
+  brand-marketing-cta-gradient-end: hsl(244 42% 24%)
+  brand-marketing-cta-glow: hsl(243 75% 61% / 55%)
+  brand-marketing-cta-foreground: hsl(0 0% 100%)
+  brand-marketing-cta-eyebrow: hsl(246 100% 86%)
+  brand-marketing-cta-body: hsl(244 30% 84%)
+  brand-action-foreground: hsl(0 0% 100%)
+  sidebar-surface: "{colors.surface}"
+  sidebar-foreground: "{colors.ink}"
+  sidebar-muted: "{colors.body-muted}"
+  sidebar-active-surface: "{colors.brand-surface}"
+  sidebar-separator: "{colors.border}"
+  sidebar-focus: "{colors.brand}"
   brand: hsl(243.4 75.4% 58.6%)
   brand-hover: hsl(244.5 57.9% 50.6%)
   brand-focus: hsl(243.4 75.4% 58.6%)
@@ -70,7 +83,7 @@ colors:
   brand-surface: hsl(225.9 100% 96.7%)
   ink: hsl(222.2 47.4% 11.2%)
   body: hsl(215.3 19.3% 34.5%)
-  body-muted: hsl(215 20.2% 65.1%)
+  body-muted: hsl(215 20.2% 42%)
   surface: hsl(0 0% 100%)
   surface-canvas: hsl(210 40% 98%)
   border: hsl(214.3 31.8% 91.4%)
@@ -125,9 +138,22 @@ colors_dark:
   brand: hsl(234.5 89.5% 73.9%)
   brand-hover: hsl(229.7 93.5% 81.8%)
   brand-surface: hsl(239.5 83.3% 66.7% / 10%)
+  brand-action-foreground: hsl(228.6 84% 4.9%)
+  brand-marketing-cta-surface: hsl(242 33% 14%)
+  brand-marketing-cta-gradient-end: hsl(244 42% 24%)
+  brand-marketing-cta-glow: hsl(243 75% 61% / 55%)
+  brand-marketing-cta-foreground: hsl(0 0% 100%)
+  brand-marketing-cta-eyebrow: hsl(246 100% 86%)
+  brand-marketing-cta-body: hsl(244 30% 84%)
+  sidebar-surface: "{colors_dark.surface-raised}"
+  sidebar-foreground: "{colors_dark.ink}"
+  sidebar-muted: "{colors_dark.body-muted}"
+  sidebar-active-surface: "{colors_dark.brand-surface}"
+  sidebar-separator: "{colors_dark.border}"
+  sidebar-focus: "{colors_dark.brand}"
   ink: hsl(210 40% 98%)
   body: hsl(215 20.2% 65.1%)
-  body-muted: hsl(215.4 16.3% 46.9%)
+  body-muted: hsl(215.4 16.3% 62%)
   surface: hsl(228.6 84% 4.9%)
   surface-canvas: hsl(222.2 47.4% 11.2%)
   surface-raised: hsl(217.2 32.6% 17.5%)
@@ -318,7 +344,7 @@ borders:
 components:
   button-primary:
     backgroundColor: "{colors.brand}"
-    textColor: hsl(0 0% 100%)
+    textColor: "{colors.brand-action-foreground}"
     border: none
     typography: "{typography.button}"
     rounded: "{rounded.md}"
@@ -351,17 +377,19 @@ components:
     backgroundColor: transparent
     textColor: "{colors.brand}"
   button-destructive:
-    backgroundColor: "{colors.feedback-error}"
-    textColor: hsl(0 0% 100%)
+    backgroundColor: "{colors.feedback-error-surface}"
+    textColor: "{colors.feedback-error-text}"
+    border: "1px solid {colors.feedback-error-text}"
 
   input-default:
     backgroundColor: "{colors.surface}"
     textColor: "{colors.ink}"
     typography: "{typography.body-sm}"
+    coarse_pointer_min_font_size: 16px
     rounded: "{rounded.md}"
     border: "{borders.default}"
     padding: 10px 14px
-    min_height: 40px
+    min_height: 44px
     placeholder_color: "{colors.body-muted}"
   input-focus:
     border: "{borders.focus}"
@@ -742,10 +770,11 @@ components:
     custom_calendar: "A custom calendar popover is not canonical; add it only when product requirements need date ranges or specialized selection, with a separate keyboard and screen-reader specification."
 
 icons:
-  library: "Heroicons (SVG only)"
-  default_variant: "outline"
-  stroke_width: 1.5
-  active_variant: "solid"
+  library: "Lucide (solo SVG)"
+  angular_integration: "@ng-icons/core y @ng-icons/lucide"
+  default_variant: "trazo Lucide"
+  stroke_width: 2
+  active_variant: "conservar el trazo e indicar el estado con el componente y su semántica accesible"
   color_rule: "currentColor (heredar del texto padre)"
   sizes:
     navbar:
@@ -764,23 +793,23 @@ icons:
       size: "40-48px"
       class: "w-10 h-10 / w-12 h-12"
   semantic_map:
-    navigation_home: HomeIcon
-    navigation_sections: Squares2X2Icon
-    people_and_roles: UserGroupIcon
-    settings: Cog6ToothIcon
-    search: MagnifyingGlassIcon
-    create: PlusIcon
-    edit: PencilSquareIcon
-    archive: ArchiveBoxIcon
-    delete_permanently: TrashIcon
-    success: CheckCircleIcon
-    warning: ExclamationTriangleIcon
-    error: XCircleIcon
-    upload: ArrowUpTrayIcon
-    dismiss: XMarkIcon
-    external_link: ArrowTopRightOnSquareIcon
-    help: QuestionMarkCircleIcon
-    more_actions: EllipsisVerticalIcon
+    navigation_home: lucideHouse
+    navigation_sections: lucideLayoutGrid
+    people_and_roles: lucideUsers
+    settings: lucideSettings
+    search: lucideSearch
+    create: lucidePlus
+    edit: lucideSquarePen
+    archive: lucideArchive
+    delete_permanently: lucideTrash2
+    success: lucideCircleCheck
+    warning: lucideTriangleAlert
+    error: lucideCircleX
+    upload: lucideUpload
+    dismiss: lucideX
+    external_link: lucideExternalLink
+    help: lucideCircleHelp
+    more_actions: lucideEllipsisVertical
   semantic_rules:
     - "Choose an icon by the action meaning, not by visual similarity alone."
     - "Archive is reversible storage; delete is destructive and permanent."
@@ -961,6 +990,7 @@ css_custom_properties: |
     --color-brand: {colors.brand};
     --color-brand-hover: {colors.brand-hover};
     --color-brand-surface: {colors.brand-surface};
+    --color-brand-action-foreground: {colors.brand-action-foreground};
     --color-success: {colors.feedback-success};
     --color-warning: {colors.feedback-warning};
     --color-error: {colors.feedback-error};
@@ -990,6 +1020,7 @@ css_custom_properties: |
     --glass-shadow: {glass.shadow};
     --glass-blur: {glass.blur};
     --glass-blur-nav: {glass.blur_nav};
+    --glass-saturation-nav: {glass.saturation_nav};
     --glass-radius-nav: {glass.radius.nav};
     --glass-radius-card: {glass.radius.card};
     --glass-radius-panel: {glass.radius.panel};
@@ -1016,6 +1047,13 @@ css_custom_properties: |
     --color-brand: {colors_dark.brand};
     --color-brand-hover: {colors_dark.brand-hover};
     --color-brand-surface: {colors_dark.brand-surface};
+    --color-brand-action-foreground: {colors_dark.brand-action-foreground};
+    --feedback-success-surface: {colors_dark.feedback-success-surface};
+    --feedback-success-text: {colors_dark.feedback-success-text};
+    --feedback-warning-surface: {colors_dark.feedback-warning-surface};
+    --feedback-warning-text: {colors_dark.feedback-warning-text};
+    --feedback-error-surface: {colors_dark.feedback-error-surface};
+    --feedback-error-text: {colors_dark.feedback-error-text};
     --color-bg-primary: {colors_dark.surface};
     --color-bg-secondary: {colors_dark.surface-canvas};
     --color-text-primary: {colors_dark.ink};
@@ -1038,6 +1076,13 @@ css_custom_properties: |
       --color-brand: {colors_dark.brand};
       --color-brand-hover: {colors_dark.brand-hover};
       --color-brand-surface: {colors_dark.brand-surface};
+      --color-brand-action-foreground: {colors_dark.brand-action-foreground};
+      --feedback-success-surface: {colors_dark.feedback-success-surface};
+      --feedback-success-text: {colors_dark.feedback-success-text};
+      --feedback-warning-surface: {colors_dark.feedback-warning-surface};
+      --feedback-warning-text: {colors_dark.feedback-warning-text};
+      --feedback-error-surface: {colors_dark.feedback-error-surface};
+      --feedback-error-text: {colors_dark.feedback-error-text};
       --color-bg-primary: {colors_dark.surface};
       --color-bg-secondary: {colors_dark.surface-canvas};
       --color-text-primary: {colors_dark.ink};
