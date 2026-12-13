@@ -1,6 +1,6 @@
 # ADR-0041 — Un repositorio único para Bigso Design System
 
-- **Estado:** Aceptado por Carlos Montes; implementación en curso.
+- **Estado:** Aceptado e implementado localmente; push pendiente de permiso en el remoto.
 - **Fecha:** 2026-12-13.
 - **Responsable de la decisión:** Carlos Montes.
 - **Relacionados:** ADR-0001, ADR-0002, ADR-0003, ADR-0004, ADR-0031, ADR-0033 y ADR-0034.
@@ -51,6 +51,14 @@ Los productos consumidores (por ejemplo `mi-bigso-frontend`) siguen siendo repos
 
 - Incorporar el historial de UI como subárbol, registrar `archive/p0-demo`, retirar la demo de `main`, ajustar dependencias locales, CI, rutas y documentación.
 - Crear commits de migración descriptivos y publicar `main` y `archive/p0-demo` en el remoto aprobado, únicamente con fast-forward o merge no destructivo.
+
+## Evidencia de implementación local
+
+- `main` contiene `brand/`, tokens y biblioteca UI; `packages/ui-angular/apps/p0-demo` no está presente.
+- `archive/p0-demo` conserva la aplicación, su catálogo Spartan y una guía de reconstrucción local.
+- La historia previa del remoto (`8bd2c65`) y de UI (`dc107a7` y anteriores) son ancestros alcanzables del historial integrado.
+- Checks locales: baseline 10/10 sincronizado, 291 tokens generados/verificados, build de tokens y build de la biblioteca Angular pasaron con Node 22.22.3.
+- GitHub rechazó `git push origin main archive/p0-demo` con HTTP 403: `Permission to bigsolabs/design-system.git denied to cmontesvergara`. No se forzó la actualización.
 
 ## Revisar esta decisión cuando
 

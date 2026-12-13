@@ -11,7 +11,7 @@
 | Crear `archive/p0-demo` con el catálogo completo y sus archivos de demo; retirarlos de la rama principal | **Cerrado localmente.** Demo conservada en la rama de archivo y retirada de `main`. |
 | Actualizar rutas `file:`, lockfiles, CI de raíz, README y procedimientos para el monorepo | **Cerrado localmente.** Dependencia de tokens usa `file:../tokens`; lockfile regenerado sin red; CI está en `.github/workflows/ci.yml`. |
 | Crear commits organizados preservando ambas historias y el README remoto | **Cerrado localmente.** Commit inicial remoto integrado sin force-push; commits de tokens, documentación, subárbol UI y retiro de demo registrados. |
-| Publicar `main` y `archive/p0-demo` en `https://github.com/bigsolabs/design-system.git` sin sobrescribir historia remota | **Pendiente.** En esta sesión GitHub no resolvió DNS; se reintentará push no forzado cuando la conexión esté disponible. |
+| Publicar `main` y `archive/p0-demo` en `https://github.com/bigsolabs/design-system.git` sin sobrescribir historia remota | **Pendiente de permisos.** GitHub rechazó el push con HTTP 403 para `cmontesvergara`; no se forzó. Las ramas y commits locales están listos. |
 
 **Criterio de cierre:** ambas ramas existen en el remoto objetivo, `main` contiene fuentes, tokens, biblioteca y docs pero no `apps/p0-demo`, `archive/p0-demo` conserva el demo; el README remoto y ambos historiales siguen accesibles; el baseline, generación/build de tokens y build de UI pasan desde el checkout único. No requiere publicar npm, cambiar SemVer ni migrar el piloto.
 
