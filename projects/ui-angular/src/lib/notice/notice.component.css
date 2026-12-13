@@ -1,0 +1,5 @@
+.notice { color:var(--color-badge-brand-text); background:var(--color-badge-brand-surface); border-color:currentColor; }
+.notice--success { color:var(--color-feedback-success-text); background:var(--color-feedback-success-surface); }
+.notice--warning { color:var(--color-feedback-warning-text); background:var(--color-feedback-warning-surface); }
+.notice--error { color:var(--color-feedback-error-text); background:var(--color-feedback-error-surface); }
+.notice > [data-slot=alert-description] { color:inherit; }

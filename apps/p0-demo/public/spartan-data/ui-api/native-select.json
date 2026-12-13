@@ -1,0 +1,93 @@
+{
+  "native-select": {
+    "helm": {
+      "HlmNativeSelectOptGroup": {
+        "file": "libs/helm/native-select/src/lib/hlm-native-select-opt-group.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "optgroup[hlmNativeSelectOptGroup]",
+        "exportAs": "hlmNativeSelectOptGroup"
+      },
+      "HlmNativeSelectOption": {
+        "file": "libs/helm/native-select/src/lib/hlm-native-select-option.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "option[hlmNativeSelectOption]",
+        "exportAs": "hlmNativeSelectOption"
+      },
+      "HlmNativeSelect": {
+        "file": "libs/helm/native-select/src/lib/hlm-native-select.ts",
+        "inputs": [
+          {
+            "name": "selectId",
+            "type": "string",
+            "description": "",
+            "defaultValue": "`hlm-native-select-${HlmNativeSelect._id++}`",
+            "required": false
+          },
+          {
+            "name": "selectClass",
+            "type": "ClassValue",
+            "description": "",
+            "defaultValue": "''",
+            "required": false
+          },
+          {
+            "name": "selectIconClass",
+            "type": "ClassValue",
+            "description": "",
+            "defaultValue": "''",
+            "required": false
+          },
+          {
+            "name": "size",
+            "type": "'sm' | 'default'",
+            "description": "",
+            "defaultValue": "'default'",
+            "required": false
+          },
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "forceInvalid",
+            "type": "boolean",
+            "description": "Whether to force the input into an invalid state.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "aria-invalid",
+            "type": "boolean | undefined",
+            "description": "Manual override for aria-invalid. When not set, auto-detects from the parent autocomplete error state.",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "value",
+            "type": "string | undefined | null",
+            "description": "",
+            "defaultValue": "''",
+            "required": false
+          }
+        ],
+        "outputs": [
+          {
+            "name": "valueChange",
+            "type": "string | undefined | null",
+            "description": ""
+          }
+        ],
+        "models": [],
+        "selector": "hlm-native-select",
+        "exportAs": "hlmNativeSelect"
+      }
+    }
+  }
+}

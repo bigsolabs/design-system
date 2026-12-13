@@ -1,0 +1,67 @@
+:host { display: inline-flex; min-width: 0; }
+:host(.link-host--resource) { display: block; width: 100%; }
+:host(.link-host--skip) { position: fixed; z-index: 1000; inset-block-start: var(--space-4); inset-inline-start: var(--space-4); }
+
+.link {
+  display: inline-flex;
+  min-width: 44px;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  padding: 10px 16px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+  color: var(--color-brand);
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color var(--duration-fast) var(--ease-in-out), border-color var(--duration-fast) var(--ease-in-out), color var(--duration-fast) var(--ease-in-out), box-shadow var(--duration-fast) var(--ease-in-out), transform var(--duration-fast) var(--ease-in-out);
+}
+
+.link__content { display: contents; }
+.link--primary { background: var(--color-brand); color: var(--color-brand-action-foreground); }
+.link--primary:hover { background: var(--color-brand-hover); }
+.link--secondary { border-color: var(--color-border); background: var(--color-surface); color: var(--color-ink); }
+.link--secondary:hover { background: var(--color-surface-canvas); }
+.link--quiet { padding-inline: 8px; background: transparent; color: var(--color-ink); }
+.link--quiet:hover { color: var(--color-brand); background: var(--color-brand-surface); }
+.link--text { padding-inline: 0; background: transparent; color: var(--color-brand); }
+.link--text:hover { text-decoration: underline; text-underline-offset: .18em; }
+.link--muted { padding-inline: 8px; background: transparent; color: var(--color-body); }
+.link--muted:hover { color: var(--color-brand); }
+.link--compact { padding-block: 4px; padding-inline: 8px; }
+.link--pill { border-radius: var(--radius-pill); }
+.link:focus-visible { outline: 2px solid var(--color-brand-ring); outline-offset: 2px; }
+:host-context(:root.dark) .link:focus-visible { outline-color: var(--color-brand); }
+@media (prefers-color-scheme: dark) { :host-context(:root:not(.light):not(.dark)) .link:focus-visible { outline-color: var(--color-brand); } }
+
+.link--skip {
+  position: relative;
+  transform: translateY(calc(-100% - var(--space-4)));
+  border-color: var(--color-brand);
+  color: var(--color-brand-action-foreground);
+  background: var(--color-brand);
+}
+.link-host--skip:focus-within .link--skip { transform: translateY(0); }
+
+.link--resource {
+  display: grid;
+  width: 100%;
+  min-height: 72px;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  justify-content: initial;
+  padding: var(--space-4);
+  border-color: var(--color-border);
+  border-radius: var(--radius-lg);
+  color: var(--color-ink);
+  background: var(--color-surface);
+  text-align: start;
+}
+.link--resource .link__content { display: block; min-width: 0; }
+.link--resource::after { content: '↗'; color: var(--color-brand); }
+.link--resource.link--download::after { content: '↓'; }
+.link--resource:hover { border-color: var(--color-brand); background: var(--color-brand-surface); }
+
+@media (prefers-reduced-motion: reduce) { .link { transition: none; } }

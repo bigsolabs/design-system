@@ -1,0 +1,228 @@
+{
+  "resizable": {
+    "brain": {
+      "BrnResizableGroup": {
+        "file": "libs/brain/resizable/src/lib/brn-resizable-group.ts",
+        "inputs": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "The id of the BrnResizableGroup",
+            "defaultValue": "`brn-resizable-group-${++nextId}`",
+            "required": false
+          },
+          {
+            "name": "direction",
+            "type": "'horizontal' | 'vertical'",
+            "description": "Group orientation",
+            "defaultValue": "'horizontal'",
+            "required": false
+          }
+        ],
+        "outputs": [
+          {
+            "name": "dragStart",
+            "type": "void",
+            "description": "event when resize starts"
+          },
+          {
+            "name": "dragEnd",
+            "type": "void",
+            "description": "event when resize ends"
+          },
+          {
+            "name": "layoutChanged",
+            "type": "number[]",
+            "description": "Called when group layout changes"
+          }
+        ],
+        "models": [
+          {
+            "name": "layout",
+            "type": "number[]",
+            "description": "Resize panel group to the specified layout ([1 - 100, ...]).",
+            "defaultValue": "[]",
+            "required": false
+          }
+        ],
+        "selector": "brn-resizable-group, [brnResizableGroup]",
+        "exportAs": "brnResizableGroup"
+      },
+      "BrnResizableHandle": {
+        "file": "libs/brain/resizable/src/lib/brn-resizable-handle.ts",
+        "inputs": [
+          {
+            "name": "withHandle",
+            "type": "boolean",
+            "description": "Whether a visual handle is rendered inside the separator.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "description": "Whether the handle is disabled (not interactive).",
+            "defaultValue": "false",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "brn-resizable-handle, [brnResizeHandle]",
+        "exportAs": "brnResizableHandle"
+      },
+      "BrnResizablePanel": {
+        "file": "libs/brain/resizable/src/lib/brn-resizable-panel.ts",
+        "inputs": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "Unique ID for the panel.",
+            "defaultValue": "`brn-resizable-panel-${++nextId}`",
+            "required": false
+          },
+          {
+            "name": "defaultSize",
+            "type": "number",
+            "description": "The default size of the panel (percentage of container space).\n- `undefined` → group decides initial size.\n- Number → interpreted as percentage (0–100).",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "minSize",
+            "type": "number",
+            "description": "The minimum size this panel can shrink to (percentage).",
+            "defaultValue": "0",
+            "required": false
+          },
+          {
+            "name": "maxSize",
+            "type": "number",
+            "description": "The maximum size this panel can grow to (percentage).",
+            "defaultValue": "100",
+            "required": false
+          },
+          {
+            "name": "collapsible",
+            "type": "boolean",
+            "description": "Whether this panel can be collapsed entirely.",
+            "defaultValue": "true",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "brn-resizable-panel, [brnResizablePanel]",
+        "exportAs": "brnResizablePanel"
+      }
+    },
+    "helm": {
+      "HlmResizableGroup": {
+        "file": "libs/helm/resizable/src/lib/hlm-resizable-group.ts",
+        "inputs": [
+          {
+            "name": "direction",
+            "type": "'horizontal' | 'vertical'",
+            "description": "Group orientation",
+            "defaultValue": "'horizontal'",
+            "required": false
+          },
+          {
+            "name": "layout",
+            "type": "number[]",
+            "description": "Resize panel group to the specified layout ([1 - 100, ...]).",
+            "defaultValue": "[]",
+            "required": false
+          }
+        ],
+        "outputs": [
+          {
+            "name": "dragEnd",
+            "type": "void",
+            "description": "event when resize ends"
+          },
+          {
+            "name": "dragStart",
+            "type": "void",
+            "description": "event when resize starts"
+          },
+          {
+            "name": "layoutChange",
+            "type": "number[]",
+            "description": "Resize panel group to the specified layout ([1 - 100, ...])."
+          }
+        ],
+        "models": [],
+        "selector": "[hlmResizableGroup],hlm-resizable-group",
+        "exportAs": "hlmResizableGroup"
+      },
+      "HlmResizableHandle": {
+        "file": "libs/helm/resizable/src/lib/hlm-resizable-handle.ts",
+        "inputs": [
+          {
+            "name": "withHandle",
+            "type": "boolean",
+            "description": "Whether a visual handle is rendered inside the separator.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "description": "Whether the handle is disabled (not interactive).",
+            "defaultValue": "false",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "hlm-resizable-handle",
+        "exportAs": "hlmResizableHandle"
+      },
+      "HlmResizablePanel": {
+        "file": "libs/helm/resizable/src/lib/hlm-resizable-panel.ts",
+        "inputs": [
+          {
+            "name": "defaultSize",
+            "type": "number",
+            "description": "The default size of the panel (percentage of container space).\n- `undefined` → group decides initial size.\n- Number → interpreted as percentage (0–100).",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "id",
+            "type": "string",
+            "description": "Unique ID for the panel.",
+            "defaultValue": "`brn-resizable-panel-${++nextId}`",
+            "required": false
+          },
+          {
+            "name": "collapsible",
+            "type": "boolean",
+            "description": "Whether this panel can be collapsed entirely.",
+            "defaultValue": "true",
+            "required": false
+          },
+          {
+            "name": "maxSize",
+            "type": "number",
+            "description": "The maximum size this panel can grow to (percentage).",
+            "defaultValue": "100",
+            "required": false
+          },
+          {
+            "name": "minSize",
+            "type": "number",
+            "description": "The minimum size this panel can shrink to (percentage).",
+            "defaultValue": "0",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmResizablePanel],hlm-resizable-panel",
+        "exportAs": "hlmResizablePanel"
+      }
+    }
+  }
+}

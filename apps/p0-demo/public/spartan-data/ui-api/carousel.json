@@ -1,0 +1,121 @@
+{
+  "carousel": {
+    "helm": {
+      "HlmCarouselContent": {
+        "file": "libs/helm/carousel/src/lib/hlm-carousel-content.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmCarouselContent],hlm-carousel-content",
+        "exportAs": "hlmCarouselContent"
+      },
+      "HlmCarouselItem": {
+        "file": "libs/helm/carousel/src/lib/hlm-carousel-item.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmCarouselItem],hlm-carousel-item",
+        "exportAs": "hlmCarouselItem"
+      },
+      "HlmCarouselNext": {
+        "file": "libs/helm/carousel/src/lib/hlm-carousel-next.ts",
+        "inputs": [
+          {
+            "name": "variant",
+            "type": "ButtonVariants['variant']",
+            "description": "",
+            "defaultValue": "this._config.variant",
+            "required": false
+          },
+          {
+            "name": "size",
+            "type": "ButtonVariants['size']",
+            "description": "",
+            "defaultValue": "this._config.size",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "button[hlm-carousel-next], button[hlmCarouselNext]",
+        "exportAs": "hlmCarouselNext"
+      },
+      "HlmCarouselPrevious": {
+        "file": "libs/helm/carousel/src/lib/hlm-carousel-previous.ts",
+        "inputs": [
+          {
+            "name": "variant",
+            "type": "ButtonVariants['variant']",
+            "description": "",
+            "defaultValue": "this._config.variant",
+            "required": false
+          },
+          {
+            "name": "size",
+            "type": "ButtonVariants['size']",
+            "description": "",
+            "defaultValue": "this._config.size",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "button[hlm-carousel-previous], button[hlmCarouselPrevious]",
+        "exportAs": "hlmCarouselPrevious"
+      },
+      "HlmCarouselSlideDisplay": {
+        "file": "libs/helm/carousel/src/lib/hlm-carousel-slide-display.ts",
+        "inputs": [
+          {
+            "name": "slideClass",
+            "type": "ClassValue",
+            "description": "",
+            "defaultValue": "'text-muted-foreground text-sm'",
+            "required": false
+          },
+          {
+            "name": "label",
+            "type": "string",
+            "description": "Screen reader only text for the slide display",
+            "defaultValue": "'Slide'",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "hlm-carousel-slide-display",
+        "exportAs": "hlmCarouselSlideDisplay"
+      },
+      "HlmCarousel": {
+        "file": "libs/helm/carousel/src/lib/hlm-carousel.ts",
+        "inputs": [
+          {
+            "name": "orientation",
+            "type": "'horizontal' | 'vertical'",
+            "description": "",
+            "defaultValue": "'horizontal'",
+            "required": false
+          },
+          {
+            "name": "options",
+            "type": "Omit<EmblaOptionsType, 'axis'>",
+            "description": "",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "plugins",
+            "type": "EmblaPluginType[]",
+            "description": "",
+            "defaultValue": "[]",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "hlm-carousel",
+        "exportAs": "hlmCarousel"
+      }
+    }
+  }
+}

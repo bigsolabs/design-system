@@ -1,0 +1,68 @@
+{
+  "bubble": {
+    "helm": {
+      "HlmBubbleContent": {
+        "file": "libs/helm/bubble/src/lib/hlm-bubble-content.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmBubbleContent],hlm-bubble-content",
+        "exportAs": "hlmBubbleContent"
+      },
+      "HlmBubbleGroup": {
+        "file": "libs/helm/bubble/src/lib/hlm-bubble-group.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmBubbleGroup],hlm-bubble-group",
+        "exportAs": "hlmBubbleGroup"
+      },
+      "HlmBubbleReactions": {
+        "file": "libs/helm/bubble/src/lib/hlm-bubble-reactions.ts",
+        "inputs": [
+          {
+            "name": "side",
+            "type": "BubbleReactionsVariants['side']",
+            "description": "",
+            "defaultValue": "'bottom'",
+            "required": false
+          },
+          {
+            "name": "align",
+            "type": "BubbleReactionsVariants['align']",
+            "description": "",
+            "defaultValue": "'end'",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmBubbleReactions],hlm-bubble-reactions",
+        "exportAs": "hlmBubbleReactions"
+      },
+      "HlmBubble": {
+        "file": "libs/helm/bubble/src/lib/hlm-bubble.ts",
+        "inputs": [
+          {
+            "name": "variant",
+            "type": "BubbleVariants['variant']",
+            "description": "",
+            "defaultValue": "'default'",
+            "required": false
+          },
+          {
+            "name": "align",
+            "type": "BubbleAlign",
+            "description": "",
+            "defaultValue": "'start'",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmBubble],hlm-bubble",
+        "exportAs": "hlmBubble"
+      }
+    }
+  }
+}

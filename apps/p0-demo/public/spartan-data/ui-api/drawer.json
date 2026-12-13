@@ -1,0 +1,527 @@
+{
+  "drawer": {
+    "brain": {
+      "BrnDrawerClose": {
+        "file": "libs/brain/drawer/src/lib/brn-drawer-close.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "button[brnDrawerClose]",
+        "exportAs": "brnDrawerClose"
+      },
+      "BrnDrawerContent": {
+        "file": "libs/brain/drawer/src/lib/brn-drawer-content.ts",
+        "inputs": [
+          {
+            "name": "class",
+            "type": "string | null | undefined",
+            "description": "",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "context",
+            "type": "T | undefined",
+            "description": "",
+            "defaultValue": "undefined",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnDrawerContent]",
+        "exportAs": "brnDrawerContent"
+      },
+      "BrnDrawerDescription": {
+        "file": "libs/brain/drawer/src/lib/brn-drawer-description.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnDrawerDescription]",
+        "exportAs": "brnDrawerDescription"
+      },
+      "BrnDrawerHandle": {
+        "file": "libs/brain/drawer/src/lib/brn-drawer-handle.ts",
+        "inputs": [
+          {
+            "name": "closeThreshold",
+            "type": "number",
+            "description": "",
+            "defaultValue": "DEFAULT_CLOSE_THRESHOLD",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnDrawerHandle]",
+        "exportAs": "brnDrawerHandle"
+      },
+      "BrnDrawerOverlay": {
+        "file": "libs/brain/drawer/src/lib/brn-drawer-overlay.ts",
+        "inputs": [
+          {
+            "name": "class",
+            "type": "string | null | undefined",
+            "description": "",
+            "defaultValue": "undefined",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnDrawerOverlay],brn-drawer-overlay",
+        "exportAs": "brnDrawerOverlay"
+      },
+      "BrnDrawerTitle": {
+        "file": "libs/brain/drawer/src/lib/brn-drawer-title.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnDrawerTitle]",
+        "exportAs": "brnDrawerTitle"
+      },
+      "BrnDrawerTrigger": {
+        "file": "libs/brain/drawer/src/lib/brn-drawer-trigger.ts",
+        "inputs": [
+          {
+            "name": "direction",
+            "type": "'bottom' | 'top' | 'left' | 'right' | undefined",
+            "description": "",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "id",
+            "type": "string",
+            "description": "",
+            "defaultValue": "`brn-dialog-trigger-${++triggerIdSequence}`",
+            "required": false
+          },
+          {
+            "name": "type",
+            "type": "'button' | 'submit' | 'reset'",
+            "description": "",
+            "defaultValue": "'button'",
+            "required": false
+          },
+          {
+            "name": "brnDialogTriggerFor",
+            "type": "BrnDialog | undefined",
+            "description": "",
+            "defaultValue": "undefined",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "button[brnDrawerTrigger]",
+        "exportAs": "brnDrawerTrigger"
+      },
+      "BrnDrawer": {
+        "file": "libs/brain/drawer/src/lib/brn-drawer.ts",
+        "inputs": [
+          {
+            "name": "direction",
+            "type": "'bottom' | 'top' | 'left' | 'right'",
+            "description": "",
+            "defaultValue": "'bottom'",
+            "required": false
+          },
+          {
+            "name": "id",
+            "type": "string",
+            "description": "",
+            "defaultValue": "nextBrnDialogId()",
+            "required": false
+          },
+          {
+            "name": "state",
+            "type": "BrnDialogState | null",
+            "description": "",
+            "defaultValue": "null",
+            "required": false
+          },
+          {
+            "name": "role",
+            "type": "BrnDialogOptions['role']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.role",
+            "required": false
+          },
+          {
+            "name": "hasBackdrop",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "this._defaultOptions.hasBackdrop",
+            "required": false
+          },
+          {
+            "name": "positionStrategy",
+            "type": "BrnDialogOptions['positionStrategy']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.positionStrategy",
+            "required": false
+          },
+          {
+            "name": "scrollStrategy",
+            "type": "BrnDialogOptions['scrollStrategy'] | 'close' | 'reposition' | null",
+            "description": "",
+            "defaultValue": "this._defaultOptions.scrollStrategy",
+            "required": false
+          },
+          {
+            "name": "restoreFocus",
+            "type": "BrnDialogOptions['restoreFocus']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.restoreFocus",
+            "required": false
+          },
+          {
+            "name": "closeOnOutsidePointerEvents",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "this._defaultOptions.closeOnOutsidePointerEvents",
+            "required": false
+          },
+          {
+            "name": "attachTo",
+            "type": "BrnDialogOptions['attachTo']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.attachTo",
+            "required": false
+          },
+          {
+            "name": "attachPositions",
+            "type": "BrnDialogOptions['attachPositions']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.attachPositions",
+            "required": false
+          },
+          {
+            "name": "autoFocus",
+            "type": "BrnDialogOptions['autoFocus']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.autoFocus",
+            "required": false
+          },
+          {
+            "name": "disableClose",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "this._defaultOptions.disableClose",
+            "required": false
+          },
+          {
+            "name": "aria-describedby",
+            "type": "BrnDialogOptions['ariaDescribedBy']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.ariaDescribedBy",
+            "required": false
+          },
+          {
+            "name": "aria-labelledby",
+            "type": "BrnDialogOptions['ariaLabelledBy']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.ariaLabelledBy",
+            "required": false
+          },
+          {
+            "name": "aria-label",
+            "type": "BrnDialogOptions['ariaLabel']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.ariaLabel",
+            "required": false
+          },
+          {
+            "name": "aria-modal",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "this._defaultOptions.ariaModal",
+            "required": false
+          }
+        ],
+        "outputs": [
+          {
+            "name": "closed",
+            "type": "TResult",
+            "description": ""
+          },
+          {
+            "name": "stateChanged",
+            "type": "BrnDialogState",
+            "description": ""
+          }
+        ],
+        "models": [],
+        "selector": "[brnDrawer],brn-drawer",
+        "exportAs": "brnDrawer"
+      }
+    },
+    "helm": {
+      "HlmDrawerClose": {
+        "file": "libs/helm/drawer/src/lib/hlm-drawer-close.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "button[hlmDrawerClose]",
+        "exportAs": "hlmDrawerClose"
+      },
+      "HlmDrawerContent": {
+        "file": "libs/helm/drawer/src/lib/hlm-drawer-content.ts",
+        "inputs": [
+          {
+            "name": "closeThreshold",
+            "type": "number",
+            "description": "",
+            "defaultValue": "DEFAULT_CLOSE_THRESHOLD",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "hlm-drawer-content",
+        "exportAs": "hlmDrawerContent"
+      },
+      "HlmDrawerDescription": {
+        "file": "libs/helm/drawer/src/lib/hlm-drawer-description.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmDrawerDescription]",
+        "exportAs": "hlmDrawerDescription"
+      },
+      "HlmDrawerFooter": {
+        "file": "libs/helm/drawer/src/lib/hlm-drawer-footer.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmDrawerFooter],hlm-drawer-footer",
+        "exportAs": "hlmDrawerFooter"
+      },
+      "HlmDrawerHeader": {
+        "file": "libs/helm/drawer/src/lib/hlm-drawer-header.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmDrawerHeader],hlm-drawer-header",
+        "exportAs": "hlmDrawerHeader"
+      },
+      "HlmDrawerOverlay": {
+        "file": "libs/helm/drawer/src/lib/hlm-drawer-overlay.ts",
+        "inputs": [
+          {
+            "name": "class",
+            "type": "ClassValue",
+            "description": "",
+            "defaultValue": "''",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmDrawerOverlay],hlm-drawer-overlay",
+        "exportAs": "hlmDrawerOverlay"
+      },
+      "HlmDrawerPortal": {
+        "file": "libs/helm/drawer/src/lib/hlm-drawer-portal.ts",
+        "inputs": [
+          {
+            "name": "context",
+            "type": "T | undefined",
+            "description": "",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "class",
+            "type": "string | null | undefined",
+            "description": "",
+            "defaultValue": "undefined",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmDrawerPortal]",
+        "exportAs": "hlmDrawerPortal"
+      },
+      "HlmDrawerTitle": {
+        "file": "libs/helm/drawer/src/lib/hlm-drawer-title.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmDrawerTitle]",
+        "exportAs": "hlmDrawerTitle"
+      },
+      "HlmDrawerTrigger": {
+        "file": "libs/helm/drawer/src/lib/hlm-drawer-trigger.ts",
+        "inputs": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "",
+            "defaultValue": "`brn-dialog-trigger-${++triggerIdSequence}`",
+            "required": false
+          },
+          {
+            "name": "direction",
+            "type": "'bottom' | 'top' | 'left' | 'right' | undefined",
+            "description": "",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "type",
+            "type": "'button' | 'submit' | 'reset'",
+            "description": "",
+            "defaultValue": "'button'",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "button[hlmDrawerTrigger]",
+        "exportAs": "hlmDrawerTrigger"
+      },
+      "HlmDrawer": {
+        "file": "libs/helm/drawer/src/lib/hlm-drawer.ts",
+        "inputs": [
+          {
+            "name": "direction",
+            "type": "'bottom' | 'top' | 'left' | 'right'",
+            "description": "",
+            "defaultValue": "'bottom'",
+            "required": false
+          },
+          {
+            "name": "id",
+            "type": "string",
+            "description": "",
+            "defaultValue": "nextBrnDialogId()",
+            "required": false
+          },
+          {
+            "name": "state",
+            "type": "BrnDialogState | null",
+            "description": "",
+            "defaultValue": "null",
+            "required": false
+          },
+          {
+            "name": "role",
+            "type": "BrnDialogOptions['role']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.role",
+            "required": false
+          },
+          {
+            "name": "hasBackdrop",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "this._defaultOptions.hasBackdrop",
+            "required": false
+          },
+          {
+            "name": "positionStrategy",
+            "type": "BrnDialogOptions['positionStrategy']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.positionStrategy",
+            "required": false
+          },
+          {
+            "name": "scrollStrategy",
+            "type": "BrnDialogOptions['scrollStrategy'] | 'close' | 'reposition' | null",
+            "description": "",
+            "defaultValue": "this._defaultOptions.scrollStrategy",
+            "required": false
+          },
+          {
+            "name": "restoreFocus",
+            "type": "BrnDialogOptions['restoreFocus']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.restoreFocus",
+            "required": false
+          },
+          {
+            "name": "closeOnOutsidePointerEvents",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "this._defaultOptions.closeOnOutsidePointerEvents",
+            "required": false
+          },
+          {
+            "name": "attachTo",
+            "type": "BrnDialogOptions['attachTo']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.attachTo",
+            "required": false
+          },
+          {
+            "name": "attachPositions",
+            "type": "BrnDialogOptions['attachPositions']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.attachPositions",
+            "required": false
+          },
+          {
+            "name": "autoFocus",
+            "type": "BrnDialogOptions['autoFocus']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.autoFocus",
+            "required": false
+          },
+          {
+            "name": "disableClose",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "this._defaultOptions.disableClose",
+            "required": false
+          },
+          {
+            "name": "aria-describedby",
+            "type": "BrnDialogOptions['ariaDescribedBy']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.ariaDescribedBy",
+            "required": false
+          },
+          {
+            "name": "aria-labelledby",
+            "type": "BrnDialogOptions['ariaLabelledBy']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.ariaLabelledBy",
+            "required": false
+          },
+          {
+            "name": "aria-label",
+            "type": "BrnDialogOptions['ariaLabel']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.ariaLabel",
+            "required": false
+          },
+          {
+            "name": "aria-modal",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "this._defaultOptions.ariaModal",
+            "required": false
+          }
+        ],
+        "outputs": [
+          {
+            "name": "closed",
+            "type": "TResult",
+            "description": ""
+          },
+          {
+            "name": "stateChanged",
+            "type": "BrnDialogState",
+            "description": ""
+          }
+        ],
+        "models": [],
+        "selector": "hlm-drawer",
+        "exportAs": "hlmDrawer"
+      }
+    }
+  }
+}

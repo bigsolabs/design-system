@@ -1,0 +1,44 @@
+:host {
+  display: block;
+  margin-block: var(--space-4);
+}
+
+details {
+  overflow: clip;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  color: var(--color-ink);
+}
+
+summary {
+  min-block-size: 44px;
+  padding: var(--space-3) var(--space-4);
+  align-content: center;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 600;
+}
+
+summary:focus-visible {
+  outline: 2px solid var(--color-brand-ring);
+  outline-offset: -2px;
+}
+
+:host-context(:root.dark) summary:focus-visible {
+  outline-color: var(--color-brand);
+}
+
+@media (prefers-color-scheme: dark) {
+  :host-context(:root:not(.light):not(.dark)) summary:focus-visible {
+    outline-color: var(--color-brand);
+  }
+}
+
+details[open] > summary {
+  border-block-end: 1px solid var(--color-border);
+}
+
+.content {
+  padding: var(--space-4);
+}

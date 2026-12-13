@@ -1,0 +1,54 @@
+{
+  "label": {
+    "brain": {
+      "BrnLabel": {
+        "file": "libs/brain/label/src/lib/brn-label.ts",
+        "inputs": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "The id of the label.",
+            "defaultValue": "`brn-label-${++BrnLabel._id}`",
+            "required": false
+          },
+          {
+            "name": "for",
+            "type": "string",
+            "description": "The id of the form control this label is associated with.",
+            "defaultValue": null,
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnLabel]",
+        "exportAs": "brnLabel"
+      }
+    },
+    "helm": {
+      "HlmLabel": {
+        "file": "libs/helm/label/src/lib/hlm-label.ts",
+        "inputs": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "The id of the label.",
+            "defaultValue": "`brn-label-${++BrnLabel._id}`",
+            "required": false
+          },
+          {
+            "name": "for",
+            "type": "string",
+            "description": "The id of the form control this label is associated with.",
+            "defaultValue": null,
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmLabel]",
+        "exportAs": "hlmLabel"
+      }
+    }
+  }
+}

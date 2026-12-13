@@ -1,15 +1,9 @@
-import { ChangeDetectionStrategy, Component, EventEmitter, HostListener, Input, Output } from '@angular/core';
+import { ChangeDetectionStrategy, Component, EventEmitter, Input, Output } from '@angular/core';
 import { NgIconComponent, provideIcons } from '@ng-icons/core';
-import {
-  heroArrowRightStartOnRectangle,
-  heroBuildingOffice2,
-  heroChevronDown,
-  heroChevronRight,
-  heroCog6Tooth,
-  heroQuestionMarkCircle,
-  heroUser,
-  heroXMark,
-} from '@ng-icons/heroicons/outline';
+import { lucideBuilding2, lucideChevronDown, lucideCircleHelp, lucideLogOut, lucidePanelsTopLeft, lucideSettings, lucideUserRound } from '@ng-icons/lucide';
+import { HlmAvatarImports } from './spartan/avatar/index';
+import { HlmButtonImports } from './spartan/button/index';
+import { HlmDropdownMenuImports } from './spartan/dropdown-menu/index';
 
 export interface BigsoProfileUser { name: string; email: string; initials: string; }
 export interface BigsoTenantOption { id: string; name: string; role?: string; }
@@ -19,13 +13,15 @@ export type BigsoLogoutScope = 'application' | 'global';
 @Component({
   selector: 'bigso-profile-menu',
   standalone: true,
-  imports: [NgIconComponent],
-  providers: [provideIcons({ heroArrowRightStartOnRectangle, heroBuildingOffice2, heroChevronDown, heroChevronRight, heroCog6Tooth, heroQuestionMarkCircle, heroUser, heroXMark })],
+  imports: [HlmAvatarImports, HlmButtonImports, HlmDropdownMenuImports, NgIconComponent],
+  providers: [provideIcons({ lucideBuilding2, lucideChevronDown, lucideCircleHelp, lucideLogOut, lucidePanelsTopLeft, lucideSettings, lucideUserRound })],
   templateUrl: './profile-menu.component.html',
-  styleUrl: './profile-menu.component.css',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class BigsoProfileMenuComponent {
+  @Input() id = 'bigso-profile-menu';
+  @Input() compact = false;
+  @Input() placement: 'bottom-end' | 'sidebar' = 'bottom-end';
   @Input({ required: true }) user!: BigsoProfileUser;
   @Input() tenants: BigsoTenantOption[] = [];
   @Input() currentTenantId = '';
@@ -45,19 +41,24 @@ export class BigsoProfileMenuComponent {
   @Output() logoutRequested = new EventEmitter<BigsoLogoutScope>();
 
   open = false;
-  tenantsOpen = false;
-  overflowOpen = false;
-
+  get triggerAriaLabel(): string { return `${this.open ? 'Cerrar' : 'Abrir'} menú de perfil de ${this.user.name}, ${this.user.initials}`; }
   get currentTenant(): BigsoTenantOption | undefined { return this.tenants.find((tenant) => tenant.id === this.currentTenantId); }
-  get visibleApplications(): BigsoActiveApplication[] { return this.activeApplications.slice(0, 4); }
-  get overflowApplications(): BigsoActiveApplication[] { return this.activeApplications.slice(4); }
   get busy(): boolean { return this.pending || this.tenantSwitchPending || this.interactionLocked; }
 
-  toggle(event: Event): void { event.stopPropagation(); this.open = !this.open; this.tenantsOpen = false; this.overflowOpen = false; }
-  toggleTenants(event: Event): void { event.stopPropagation(); if (this.tenants.length > 1 && !this.busy) this.tenantsOpen = !this.tenantsOpen; }
-  selectTenant(tenantId: string): void { if (!this.busy && tenantId !== this.currentTenantId) { this.interactionLocked = true; this.tenantSelected.emit(tenantId); } this.tenantsOpen = false; }
-  requestLogout(scope: BigsoLogoutScope): void { if (!this.busy) { this.interactionLocked = true; this.logoutRequested.emit(scope); } }
-  close(): void { this.open = false; this.tenantsOpen = false; this.overflowOpen = false; }
-  @HostListener('document:click') onOutsideClick(): void { this.close(); }
-  @HostListener('document:keydown.escape') onEscape(): void { this.close(); }
+  setMenuOpen(open: boolean): void { this.open = open; }
+  selectTenant(tenantId: string): void {
+    if (!this.busy && tenantId !== this.currentTenantId) {
+      this.interactionLocked = true;
+      this.tenantSelected.emit(tenantId);
+    }
+  }
+  requestAction(action: EventEmitter<void>): void {
+    if (!this.busy) action.emit();
+  }
+  requestLogout(scope: BigsoLogoutScope): void {
+    if (!this.busy) {
+      this.interactionLocked = true;
+      this.logoutRequested.emit(scope);
+    }
+  }
 }

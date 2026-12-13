@@ -1,0 +1,20 @@
+:host { display: inline-flex; min-width: 0; }
+
+.status {
+  display: inline-flex;
+  min-height: 26px;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 9px;
+  border-radius: var(--radius-pill);
+  background: var(--color-badge-brand-surface);
+  color: var(--color-badge-brand-text);
+  font-size: var(--text-caption-font-size);
+  font-weight: 700;
+  line-height: var(--text-caption-line-height);
+}
+
+.status--success { background: var(--color-feedback-success-surface); color: var(--color-feedback-success-text); }
+.status--warning { background: var(--color-feedback-warning-surface); color: var(--color-feedback-warning-text); }
+.status--error { background: var(--color-feedback-error-surface); color: var(--color-feedback-error-text); }
+.status__indicator { width: 7px; height: 7px; flex: 0 0 auto; border-radius: 50%; background: currentColor; }

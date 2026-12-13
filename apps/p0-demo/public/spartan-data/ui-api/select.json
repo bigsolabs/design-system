@@ -1,0 +1,678 @@
+{
+  "select": {
+    "brain": {
+      "BrnSelectContent": {
+        "file": "libs/brain/select/src/lib/brn-select-content.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnSelectContent]",
+        "exportAs": "brnSelectContent"
+      },
+      "BrnSelectGroup": {
+        "file": "libs/brain/select/src/lib/brn-select-group.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnSelectGroup]",
+        "exportAs": "brnSelectGroup"
+      },
+      "BrnSelectItem": {
+        "file": "libs/brain/select/src/lib/brn-select-item.ts",
+        "inputs": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "A unique id for the item",
+            "defaultValue": "`brn-select-item-${++BrnSelectItem._id}`",
+            "required": false
+          },
+          {
+            "name": "value",
+            "type": "T",
+            "description": "The value this item represents.",
+            "defaultValue": null,
+            "required": true
+          },
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "false",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnSelectItem]",
+        "exportAs": "brnSelectItem"
+      },
+      "BrnSelectLabel": {
+        "file": "libs/brain/select/src/lib/brn-select-label.ts",
+        "inputs": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "",
+            "defaultValue": "`brn-select-label-${++BrnSelectLabel._id}`",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnSelectLabel]",
+        "exportAs": "brnSelectLabel"
+      },
+      "BrnSelectList": {
+        "file": "libs/brain/select/src/lib/brn-select-list.ts",
+        "inputs": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "The id of the select list",
+            "defaultValue": "`brn-select-list-${++BrnSelectList._id}`",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnSelectList]",
+        "exportAs": "brnSelectList"
+      },
+      "BrnSelectMultiple": {
+        "file": "libs/brain/select/src/lib/brn-select-multiple.ts",
+        "inputs": [
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "description": "Whether the combobox is disabled",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "isItemEqualToValue",
+            "type": "SelectItemEqualToValue<T>",
+            "description": "A function to compare an item with the selected value.",
+            "defaultValue": "this._config.isItemEqualToValue",
+            "required": false
+          },
+          {
+            "name": "itemToString",
+            "type": "SelectItemToString<T> | undefined",
+            "description": "A function to convert an item to a string for display.",
+            "defaultValue": "this._config.itemToString",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [
+          {
+            "name": "value",
+            "type": "T[] | undefined | null",
+            "description": "The selected value of the select.",
+            "defaultValue": "null",
+            "required": false
+          }
+        ],
+        "selector": "[brnSelectMultiple]",
+        "exportAs": "brnSelectMultiple"
+      },
+      "BrnSelectPlaceholder": {
+        "file": "libs/brain/select/src/lib/brn-select-placeholder.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnSelectPlaceholder]",
+        "exportAs": "brnSelectPlaceholder"
+      },
+      "BrnSelectScrollDown": {
+        "file": "libs/brain/select/src/lib/brn-select-scroll-down.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnSelectScrollDown]",
+        "exportAs": "brnSelectScrollDown"
+      },
+      "BrnSelectScrollUp": {
+        "file": "libs/brain/select/src/lib/brn-select-scroll-up.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnSelectScrollUp]",
+        "exportAs": "brnSelectScrollUp"
+      },
+      "BrnSelectSeparator": {
+        "file": "libs/brain/select/src/lib/brn-select-separator.ts",
+        "inputs": [
+          {
+            "name": "orientation",
+            "type": "'horizontal' | 'vertical'",
+            "description": "",
+            "defaultValue": "'horizontal'",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnSelectSeparator]",
+        "exportAs": "brnSelectSeparator"
+      },
+      "BrnSelectTrigger": {
+        "file": "libs/brain/select/src/lib/brn-select-trigger.ts",
+        "inputs": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "",
+            "defaultValue": "`brn-select-trigger-${++BrnSelectTrigger._id}`",
+            "required": false
+          },
+          {
+            "name": "forceInvalid",
+            "type": "boolean",
+            "description": "Whether to force the trigger into an invalid state.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "aria-invalid",
+            "type": "boolean | undefined",
+            "description": "Manual override for aria-invalid. When not set, auto-detects from the parent autocomplete error state.",
+            "defaultValue": "undefined",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "button[brnSelectTrigger]",
+        "exportAs": "brnSelectTrigger"
+      },
+      "BrnSelectValueTemplate": {
+        "file": "libs/brain/select/src/lib/brn-select-value-template.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnSelectValueTemplate]",
+        "exportAs": "brnSelectValueTemplate"
+      },
+      "BrnSelectValue": {
+        "file": "libs/brain/select/src/lib/brn-select-value.ts",
+        "inputs": [
+          {
+            "name": "placeholder",
+            "type": "string",
+            "description": "",
+            "defaultValue": "''",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnSelectValue]",
+        "exportAs": "brnSelectValue"
+      },
+      "BrnSelectValues": {
+        "file": "libs/brain/select/src/lib/brn-select-values.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnSelectValues]",
+        "exportAs": "brnSelectValues"
+      },
+      "BrnSelect": {
+        "file": "libs/brain/select/src/lib/brn-select.ts",
+        "inputs": [
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "description": "Whether the select is disabled",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "isSingleValuePresent",
+            "type": "(value: T | undefined | null) => boolean",
+            "description": "Determines whether a single value is present (i.e., has been selected).\nConsiders `undefined`, `null`, and empty string as \"not present\".\nOnly used by single select, ignored by the multiple select variant.",
+            "defaultValue": "this._config.isSingleValuePresent",
+            "required": false
+          },
+          {
+            "name": "isItemEqualToValue",
+            "type": "SelectItemEqualToValue<T>",
+            "description": "A function to compare an item with the selected value.",
+            "defaultValue": "this._config.isItemEqualToValue",
+            "required": false
+          },
+          {
+            "name": "itemToString",
+            "type": "SelectItemToString<T> | undefined",
+            "description": "A function to convert an item to a string for display.",
+            "defaultValue": "this._config.itemToString",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [
+          {
+            "name": "value",
+            "type": "T | undefined | null",
+            "description": "The selected value of the select.",
+            "defaultValue": "null",
+            "required": false
+          }
+        ],
+        "selector": "[brnSelect]",
+        "exportAs": "brnSelect"
+      }
+    },
+    "helm": {
+      "HlmSelectContent": {
+        "file": "libs/helm/select/src/lib/hlm-select-content.ts",
+        "inputs": [
+          {
+            "name": "showScroll",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "false",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "hlm-select-content",
+        "exportAs": "hlmSelectContent"
+      },
+      "HlmSelectGroup": {
+        "file": "libs/helm/select/src/lib/hlm-select-group.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmSelectGroup],hlm-select-group",
+        "exportAs": "hlmSelectGroup"
+      },
+      "HlmSelectItem": {
+        "file": "libs/helm/select/src/lib/hlm-select-item.ts",
+        "inputs": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "A unique id for the item",
+            "defaultValue": "`brn-select-item-${++BrnSelectItem._id}`",
+            "required": false
+          },
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "value",
+            "type": "T",
+            "description": "The value this item represents.",
+            "defaultValue": null,
+            "required": true
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "hlm-select-item",
+        "exportAs": "hlmSelectItem"
+      },
+      "HlmSelectLabel": {
+        "file": "libs/helm/select/src/lib/hlm-select-label.ts",
+        "inputs": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "",
+            "defaultValue": "`brn-select-label-${++BrnSelectLabel._id}`",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmSelectLabel],hlm-select-label",
+        "exportAs": "hlmSelectLabel"
+      },
+      "HlmSelectMultiple": {
+        "file": "libs/helm/select/src/lib/hlm-select-multiple.ts",
+        "inputs": [
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "description": "Whether the combobox is disabled",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "value",
+            "type": "T[] | undefined | null",
+            "description": "The selected value of the select.",
+            "defaultValue": "null",
+            "required": false
+          },
+          {
+            "name": "isItemEqualToValue",
+            "type": "SelectItemEqualToValue<T>",
+            "description": "A function to compare an item with the selected value.",
+            "defaultValue": "this._config.isItemEqualToValue",
+            "required": false
+          },
+          {
+            "name": "itemToString",
+            "type": "SelectItemToString<T> | undefined",
+            "description": "A function to convert an item to a string for display.",
+            "defaultValue": "this._config.itemToString",
+            "required": false
+          },
+          {
+            "name": "align",
+            "type": "BrnPopoverAlign",
+            "description": "",
+            "defaultValue": "this._config.align",
+            "required": false
+          },
+          {
+            "name": "closeOnOutsidePointerEvents",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "this._defaultOptions.closeOnOutsidePointerEvents",
+            "required": false
+          },
+          {
+            "name": "sideOffset",
+            "type": "number",
+            "description": "",
+            "defaultValue": "this._config.sideOffset",
+            "required": false
+          },
+          {
+            "name": "state",
+            "type": "BrnOverlayState | null",
+            "description": "",
+            "defaultValue": "null",
+            "required": false
+          },
+          {
+            "name": "offsetX",
+            "type": "number",
+            "description": "",
+            "defaultValue": "this._config.offsetX",
+            "required": false
+          },
+          {
+            "name": "scrollStrategy",
+            "type": "BrnOverlayOptions['scrollStrategy'] | 'close' | 'reposition' | null",
+            "description": "",
+            "defaultValue": "this._defaultOptions.scrollStrategy",
+            "required": false
+          }
+        ],
+        "outputs": [
+          {
+            "name": "valueChange",
+            "type": "T[] | undefined | null",
+            "description": "The selected value of the select."
+          },
+          {
+            "name": "stateChanged",
+            "type": "BrnOverlayState",
+            "description": ""
+          },
+          {
+            "name": "closed",
+            "type": "TResult",
+            "description": ""
+          }
+        ],
+        "models": [],
+        "selector": "[hlmSelectMultiple],hlm-select-multiple",
+        "exportAs": "hlmSelectMultiple"
+      },
+      "HlmSelectPlaceholder": {
+        "file": "libs/helm/select/src/lib/hlm-select-placeholder.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmSelectPlaceholder],hlm-select-placeholder",
+        "exportAs": "hlmSelectPlaceholder"
+      },
+      "HlmSelectPortal": {
+        "file": "libs/helm/select/src/lib/hlm-select-portal.ts",
+        "inputs": [
+          {
+            "name": "context",
+            "type": "T | undefined",
+            "description": "",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "class",
+            "type": "string | null | undefined",
+            "description": "",
+            "defaultValue": "undefined",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmSelectPortal]",
+        "exportAs": "hlmSelectPortal"
+      },
+      "HlmSelectScrollDown": {
+        "file": "libs/helm/select/src/lib/hlm-select-scroll-down.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "hlm-select-scroll-down",
+        "exportAs": "hlmSelectScrollDown"
+      },
+      "HlmSelectScrollUp": {
+        "file": "libs/helm/select/src/lib/hlm-select-scroll-up.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "hlm-select-scroll-up",
+        "exportAs": "hlmSelectScrollUp"
+      },
+      "HlmSelectSeparator": {
+        "file": "libs/helm/select/src/lib/hlm-select-separator.ts",
+        "inputs": [
+          {
+            "name": "orientation",
+            "type": "'horizontal' | 'vertical'",
+            "description": "",
+            "defaultValue": "'horizontal'",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmSelectSeparator],hlm-select-separator",
+        "exportAs": "hlmSelectSeparator"
+      },
+      "HlmSelectTrigger": {
+        "file": "libs/helm/select/src/lib/hlm-select-trigger.ts",
+        "inputs": [
+          {
+            "name": "class",
+            "type": "ClassValue",
+            "description": "",
+            "defaultValue": "''",
+            "required": false
+          },
+          {
+            "name": "buttonId",
+            "type": "string",
+            "description": "",
+            "defaultValue": "`hlm-select-trigger-${HlmSelectTrigger._id++}`",
+            "required": false
+          },
+          {
+            "name": "size",
+            "type": "'default' | 'sm'",
+            "description": "",
+            "defaultValue": "'default'",
+            "required": false
+          },
+          {
+            "name": "forceInvalid",
+            "type": "boolean",
+            "description": "Whether to force the trigger into an invalid state.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "aria-invalid",
+            "type": "boolean | undefined",
+            "description": "Manual override for aria-invalid. When not set, auto-detects from the parent autocomplete error state.",
+            "defaultValue": "undefined",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "hlm-select-trigger",
+        "exportAs": "hlmSelectTrigger"
+      },
+      "HlmSelectValueTemplate": {
+        "file": "libs/helm/select/src/lib/hlm-select-value-template.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmSelectValueTemplate]",
+        "exportAs": "hlmSelectValueTemplate"
+      },
+      "HlmSelectValue": {
+        "file": "libs/helm/select/src/lib/hlm-select-value.ts",
+        "inputs": [
+          {
+            "name": "placeholder",
+            "type": "string",
+            "description": "",
+            "defaultValue": "''",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmSelectValue],hlm-select-value",
+        "exportAs": "hlmSelectValue"
+      },
+      "HlmSelectValuesContent": {
+        "file": "libs/helm/select/src/lib/hlm-select-values-content.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmSelectValuesContent],hlm-select-values-content",
+        "exportAs": "hlmSelectValuesContent"
+      },
+      "HlmSelectValues": {
+        "file": "libs/helm/select/src/lib/hlm-select-values.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmSelectValues]",
+        "exportAs": "hlmSelectValues"
+      },
+      "HlmSelect": {
+        "file": "libs/helm/select/src/lib/hlm-select.ts",
+        "inputs": [
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "description": "Whether the select is disabled",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "value",
+            "type": "T | undefined | null",
+            "description": "The selected value of the select.",
+            "defaultValue": "null",
+            "required": false
+          },
+          {
+            "name": "isItemEqualToValue",
+            "type": "SelectItemEqualToValue<T>",
+            "description": "A function to compare an item with the selected value.",
+            "defaultValue": "this._config.isItemEqualToValue",
+            "required": false
+          },
+          {
+            "name": "itemToString",
+            "type": "SelectItemToString<T> | undefined",
+            "description": "A function to convert an item to a string for display.",
+            "defaultValue": "this._config.itemToString",
+            "required": false
+          },
+          {
+            "name": "align",
+            "type": "BrnPopoverAlign",
+            "description": "",
+            "defaultValue": "this._config.align",
+            "required": false
+          },
+          {
+            "name": "closeOnOutsidePointerEvents",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "this._defaultOptions.closeOnOutsidePointerEvents",
+            "required": false
+          },
+          {
+            "name": "sideOffset",
+            "type": "number",
+            "description": "",
+            "defaultValue": "this._config.sideOffset",
+            "required": false
+          },
+          {
+            "name": "state",
+            "type": "BrnOverlayState | null",
+            "description": "",
+            "defaultValue": "null",
+            "required": false
+          },
+          {
+            "name": "offsetX",
+            "type": "number",
+            "description": "",
+            "defaultValue": "this._config.offsetX",
+            "required": false
+          },
+          {
+            "name": "scrollStrategy",
+            "type": "BrnOverlayOptions['scrollStrategy'] | 'close' | 'reposition' | null",
+            "description": "",
+            "defaultValue": "this._defaultOptions.scrollStrategy",
+            "required": false
+          }
+        ],
+        "outputs": [
+          {
+            "name": "valueChange",
+            "type": "T | undefined | null",
+            "description": "The selected value of the select."
+          },
+          {
+            "name": "stateChanged",
+            "type": "BrnOverlayState",
+            "description": ""
+          },
+          {
+            "name": "closed",
+            "type": "TResult",
+            "description": ""
+          }
+        ],
+        "models": [],
+        "selector": "[hlmSelect],hlm-select",
+        "exportAs": "hlmSelect"
+      }
+    }
+  }
+}
