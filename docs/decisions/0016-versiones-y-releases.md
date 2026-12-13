@@ -18,6 +18,12 @@ El nombre `@bigso/ui` y el consumo desde tarball local están aceptados para el 
 - Mantener el consumo local desde tarball hasta completar el checklist y recibir autorización específica para publicar.
 - No deprecar ni retirar `@bigso/ui-angular@1.0.1` automáticamente. Una deprecación o migración de otros consumidores requiere una decisión y autorización propias.
 - La primera publicación debe tener aprobación ejecutiva específica para el paquete, registro, versión y alcance de consumidores.
+- Las publicaciones npm desde GitHub Actions usarán **npm Trusted Publishing (OIDC)**. No se guardará un token npm de escritura de larga duración en GitHub Actions.
+- Se configurará un trusted publisher independiente en npm para cada paquete, vinculado a la organización `bigsolabs`, el repositorio `design-system` y el workflow de publicación aprobado. Si el workflow usa un GitHub Environment, su nombre debe coincidir exactamente con el registrado en npm.
+- El job de publicación usará un runner alojado por GitHub, permiso `id-token: write` y npm CLI 11.5.1 o posterior. El repositorio y paquete públicos permitirán provenance automático de npm.
+- La configuración trusted publisher se creará al preparar el release, no con mucha anticipación: npm exige que el primer publish exitoso ocurra dentro de los dos días siguientes a crearla; para corregir una asociación equivocada hay que eliminarla y crear otra.
+- Antes de publicar, cada `package.json` debe identificar el repositorio canónico `https://github.com/bigsolabs/design-system`. `@bigso/ui` ya lo declara; falta incorporarlo a `@bigso/tokens`.
+- Usar Trusted Publishing no autoriza una publicación. Siguen vigentes el checklist, la revisión de los artefactos/SRI y la autorización ejecutiva específica de este ADR.
 
 ## Alternativas
 
@@ -32,6 +38,7 @@ El usuario aceptó SemVer, el checklist y npm público como canal objetivo el 20
 - **Política aceptada:** SemVer y checklist de evidencia.
 - **Canal objetivo aceptado:** npm público.
 - **Gate de publicación:** la primera publicación y cualquier deprecación requieren autorización ejecutiva específica para la acción concreta.
+- **Autenticación de publicación aceptada:** Trusted Publishing de npm mediante OIDC desde el workflow aprobado de GitHub Actions, con provenance y sin secreto npm de escritura persistente.
 
 ## Consecuencias si se acepta
 
