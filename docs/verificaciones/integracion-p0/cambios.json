@@ -1,0 +1,704 @@
+[
+  {
+    "ruta": ".gitignore",
+    "tipo": "modificado",
+    "sha256_original": "2d8d58ec053b6efb3bf8fc1f026c15863f97a7ebb02ad9d3f0c7680bb9776049",
+    "sha256_candidato": "457ae8b2ddabb7f7939ca14d685d609fc8e136c4f132ced4ea14c821246c9285"
+  },
+  {
+    "ruta": "apps/p0-demo/.postcssrc.json",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "9a04a1d2c4117f46851df55e0fe7e6ca1238ba044c21a8f683d2ee8da7740e50"
+  },
+  {
+    "ruta": "apps/p0-demo/README.md",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "034f551caba919b91a2b85c8911c8fe3269060475097fd30f9d560b8fd1d5ccb"
+  },
+  {
+    "ruta": "apps/p0-demo/angular.json",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "852a58b6fbb8e1372b07bdadaa96612ab3ffcc147d72c0fe79e5d19f38ec1291"
+  },
+  {
+    "ruta": "apps/p0-demo/package-lock.json",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "d03efba6b982ddaf082dfea504b86cda6e3a958220c6067c68130c627b9b05ec"
+  },
+  {
+    "ruta": "apps/p0-demo/package.json",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "d8de9ec41064e90b276463c6bf51052cd1891f7bfcdeaa0193aa6ae27e4154fb"
+  },
+  {
+    "ruta": "apps/p0-demo/src/blocks.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "99e3e5be1e3cf881a91d8972306961cfd03008992a7954564ca5901913a5bfb5"
+  },
+  {
+    "ruta": "apps/p0-demo/src/clients.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "c4074ef9623d6784af15c68bb3abef7b53409fc001621a21114421ac5ca38cfb"
+  },
+  {
+    "ruta": "apps/p0-demo/src/index.html",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "aa73c8b093e5b3a48d5ebadac2cfa67cc2e93b9ff7c0e85903c43048323859d9"
+  },
+  {
+    "ruta": "apps/p0-demo/src/main.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "93567311dd6f4c495d8129a3b3d969f5eddba69a3527ac210fffaadf85be3ae3"
+  },
+  {
+    "ruta": "apps/p0-demo/src/spartan-theme.css",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "48ae07da5b0858b9f91e4bb1793df8b608a61480a3bfbf8e2b2c7fe52cd2b8ad"
+  },
+  {
+    "ruta": "apps/p0-demo/src/styles.css",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "0dc40395d471a6a03a7963d031cc9e0a57cb0453aaeff77bf85c1914a667fd40"
+  },
+  {
+    "ruta": "apps/p0-demo/src/surfaces.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "607b5800eb60f0d6d95ea03add443e0a7d834b6bafc161979f07d6a6a516b760"
+  },
+  {
+    "ruta": "apps/p0-demo/tsconfig.json",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "3f296973c0b699930e3f5ecd73bea5caef2b9954bf167773ebb2fa5f9f3aefa0"
+  },
+  {
+    "ruta": "package-lock.json",
+    "tipo": "modificado",
+    "sha256_original": "bb67473cc6826f8b427c9b3a2f99cd35286a48fdf661c6537b0351a6d34b20a4",
+    "sha256_candidato": "8570bcb259c041240967e5e3e973c01f3a67b07019d3ae5807f53ce8bfca3057"
+  },
+  {
+    "ruta": "package.json",
+    "tipo": "modificado",
+    "sha256_original": "e0d88c76a74e33be07a631c48591007cd25c1633d4c13f4420a556e4a81070b1",
+    "sha256_candidato": "3588948d8995a2c5ecaeee07e6479db5007c0dd2776a6d9d7cb8a6622f23cb6a"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/badge/badge.component.css",
+    "tipo": "modificado",
+    "sha256_original": "d4dcf78c5f2e18786149f095b3c0a4927e04a235e51c7d28d21309314753addf",
+    "sha256_candidato": "ef6c42d9c061c07529b08589be7e4d3db08479205bf9fb45ce38c25d2d030c17"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/badge/badge.component.ts",
+    "tipo": "modificado",
+    "sha256_original": "dc096c02f94cded81183ff336d13b1150b9d5b536864477e0555ad3aa6389a10",
+    "sha256_candidato": "3c54f6d534c916b06b5a99c33080aaa7a0b5be05c97680a0f0aac76badeadc5b"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/button/button.component.spec.ts",
+    "tipo": "modificado",
+    "sha256_original": "7e0ed0c8fb6e4ea11a1dc4faf9d4df9106aa0f07ccf4abcb12e6adc7f3d64e8e",
+    "sha256_candidato": "a31775e40c89105482997befafb8cd22262fc7d3e643d2fbc028ea9b16c6479c"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/button/button.component.ts",
+    "tipo": "modificado",
+    "sha256_original": "afb4758f3e665090bc2ed91a6af3fb25c99b40428f4bf5d27334096ac4270d31",
+    "sha256_candidato": "48a438fd94f9e7664604901cb3e97b257e132bdf6859e48131d56b3e0c3b4b9f"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/confirm-dialog/confirm-dialog.component.spec.ts",
+    "tipo": "modificado",
+    "sha256_original": "45a560f3be1351ed0cc7222cf58ac7e34e26721f853d25db13e10b49e3bff5b8",
+    "sha256_candidato": "77baa193e6d48eb83efbf24ddabb8922adc862fbc3536aa8e655249b254f197b"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/link/link.component.spec.ts",
+    "tipo": "modificado",
+    "sha256_original": "7e8ba30b9a000396188553527e3f4872686f166a24400fd16de08fa631c13f0b",
+    "sha256_candidato": "43c74340da25b81e6def238c9f27b83c0c56ba997d4888d72c6ab3f0bee6247f"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/link/link.component.ts",
+    "tipo": "modificado",
+    "sha256_original": "96ce95eb0434e25928a362712963a7222f72c6be676af9b59894a1b488c5ad52",
+    "sha256_candidato": "4c4c7f855f3130018a0ad426c85fa7afee7646982e8afc17a1ea0dc0715c1b49"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/link/link.utils.ts",
+    "tipo": "modificado",
+    "sha256_original": "3bab90892e50ed7e60c0067ed1e9aeb3e7e28f9973c2ff72552606d41e0c8c27",
+    "sha256_candidato": "2a6e1811222fa58f3a2ffef03396ba18c1bf8e5ef3c3675ea1c9b8fd6cf05a03"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/notice/notice.component.css",
+    "tipo": "modificado",
+    "sha256_original": "4485f67418d850eafca1e8f507143f7d576cf2edf7fef4791da930ad52f21f68",
+    "sha256_candidato": "54fffdeda5314e03d37ec4cf83e566d547c72ebca90f9f1e25f3302293ad19a8"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/notice/notice.component.ts",
+    "tipo": "modificado",
+    "sha256_original": "97623814b882ee8735418d818788dae33bd090bbb22e38a188716e053e76b16c",
+    "sha256_candidato": "e16d1bc1141a4a5ea76c78a29e9baddf38dca2bca346451cb425d2f29191aa2a"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/p0/collection.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "8d0c2b696976d6acd623ef8a6b38c4a23e935fa4a57be83c2646d9dc70623c9a"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/presentational-contracts.spec.ts",
+    "tipo": "modificado",
+    "sha256_original": "93ac287591939d72d8b4ae3f6a91e77e9aa185ebf601229c6f4b40810b3afef4",
+    "sha256_candidato": "4dbfd3f6ef96c307aae26b61cb5ad4610f469a893c300ae026dbd11f9917f2e7"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/alert/index.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "7dd3cbfbd75f3a5e77256911bd51501651f3966008ee47a3c40083eaa149a0c8"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/alert/lib/hlm-alert-action.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "f650d79fd48b9fb1bd886a8f98244831d79bee238b64c66639717e6213ab3f4f"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/alert/lib/hlm-alert-description.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "9d6fa7d7657cd18e12500f97d7132156e0ec26750b145fc41f430eec31dfe040"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/alert/lib/hlm-alert-title.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "afcbda071ce1540f270c820085b8e3a60572bf04c1055f505edafd349619ddc5"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/alert/lib/hlm-alert.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "cb6dfda50f06e2e109772548a0841af7425d8b5231a01528f3f46bd34ccd6fd6"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/badge/lib/hlm-badge.ts",
+    "tipo": "modificado",
+    "sha256_original": "bfc7eb9d4e4dcec167fbaf70c027257014c55781f5761ac0946387d236bf5930",
+    "sha256_candidato": "e4512a26d200879e889638f14b6c2e4f0918dbadc176bdef543a0f91587708f2"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/breadcrumb/index.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "e359574ffda3ed65a99bedb2aa4fd63ea481e1f3a0b30e4a0a90282a89796228"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/breadcrumb/lib/hlm-breadcrumb-ellipsis.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "d8ac706d727b7517045ee81e7d0a01483f57e0da53f1644229b9ce9d435fbef2"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/breadcrumb/lib/hlm-breadcrumb-item.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "c408ecdfab8a6329bad8e410d52d80a26ccba6543625b4f55e1acedab8fea734"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/breadcrumb/lib/hlm-breadcrumb-link.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "ddccb106de85202144df37ce2119ac0d372f2baa055682b8e7871af331d39319"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/breadcrumb/lib/hlm-breadcrumb-list.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "590928d53ed459250f3a4d9b7b17e0ed1fb3eaf349e8dba17a4aa39b517a4785"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/breadcrumb/lib/hlm-breadcrumb-page.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "81c1d46fbf019077f5e34fb1242a277e5ef3d2c80943759733947ca45d936d14"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/breadcrumb/lib/hlm-breadcrumb-separator.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "1b0dea666cea93c9d99e3153f39413a45a5f3f6485799e226580a3f0d9556085"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/breadcrumb/lib/hlm-breadcrumb.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "7a0d40198dfdbe9e1787e5f08f1ce469de3a7c81cfc6a77f5e246d89ab6d1a20"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/button/lib/hlm-button.ts",
+    "tipo": "modificado",
+    "sha256_original": "7690cdc2e546f0ae9a8e35df015654c487f366f9de9441304dba2797987e0a70",
+    "sha256_candidato": "66655b9dc0ffaf8d1a523828104872f0005ffa4793ff8e1438639a6401a66d6f"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/card/lib/hlm-card-footer.ts",
+    "tipo": "modificado",
+    "sha256_original": "0882e349b522eeee82bcaf712f898cbe610493f5287f9752bc4114d3b16691a8",
+    "sha256_candidato": "76c2c3f8a71f5836137f62ca40cae3e49fbe8cc9d2358877747b0c80d8f53091"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/card/lib/hlm-card-header.ts",
+    "tipo": "modificado",
+    "sha256_original": "578388db87da346d9bd611126b7c0d4fda48f13e2cecf5fb419c13cc6704e593",
+    "sha256_candidato": "e015932100ff25bcf534d9e67167b294e551cd2914fe7f6583541c38e5f93944"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/card/lib/hlm-card.ts",
+    "tipo": "modificado",
+    "sha256_original": "c7dfb385b620f992dbd9e7cf57cbc1c6006a47501c6165283f5e1c8a3b65d6a6",
+    "sha256_candidato": "773b0f53d29d260749a2a5859a1a487686dd3946b9a71ee7e63cf4e52b3b41c1"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/checkbox/index.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "bd5c3fd3f7ebefe59ed2a8298e19a5f7fc742ca83a0d6253cc3bf8201e08aa85"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/checkbox/lib/hlm-checkbox.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "b5d1ec407873fa3532af9110294d193153a0c034e2681aaa870b39888fa49701"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/dialog/lib/hlm-dialog-content.ts",
+    "tipo": "modificado",
+    "sha256_original": "cf18bce182329f73993684229b8e1229ef7b2ffb3809600c00f62d9797eb6000",
+    "sha256_candidato": "85f74d9ea47e3bcefe1e07f7ec064efde169200a891c034c829227c027ded08c"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/dialog/lib/hlm-dialog-header.ts",
+    "tipo": "modificado",
+    "sha256_original": "50db9a66f1cf653032d76b205490f6d7b9ff790d72fb5fd76bc32720e05801c3",
+    "sha256_candidato": "f93708072b56aad02c0d56c8eee8f48bd3ba9e4ac76579b01fbd8dab2bacbb28"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/dialog/lib/hlm-dialog-overlay.ts",
+    "tipo": "modificado",
+    "sha256_original": "ae10208bfb1957cf92704b6a59a4a981729a95f3cd62054ff6e6e7546363ed1f",
+    "sha256_candidato": "ccbfce74e898b37dfd8eadfbfecdffc07c7396894d70144e1699f1a363f501dd"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/dropdown-menu/index.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "db15f4ac3d08235d1324760667128a3ecc96c0071b05a5819e1ecc0fed3251cd"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/dropdown-menu/lib/hlm-dropdown-menu-checkbox-indicator.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "5bfbd7e86037d52e485f7b970e8b6297a47fc365806731399aacf241e85feb8a"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/dropdown-menu/lib/hlm-dropdown-menu-checkbox.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "571a30ee50ce9ad79280eadbbd30e1958f0fe50f40f639d06455097628b9550e"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/dropdown-menu/lib/hlm-dropdown-menu-focus-on-hover.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "75179af65185fa8f788db41b9413e6a2418d5e8d38f7fd36c52bd7b7e62f1002"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/dropdown-menu/lib/hlm-dropdown-menu-group.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "f491701606784b907bc86995e0f3507caeac85cca8646b3fd4dd5cdb122b5ab5"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/dropdown-menu/lib/hlm-dropdown-menu-item-sub-indicator.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "1de6230b05deb44e4f36cd7b0958404f47291a1803474c958d9198b43014fc50"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/dropdown-menu/lib/hlm-dropdown-menu-item.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "f27bd41396afea15875ef51e6c4604854bb53401e3a57717d9c65050b49b73c1"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/dropdown-menu/lib/hlm-dropdown-menu-label.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "4a3f580dbe8478529e9c3dc8ddfe2302df8606a6fe5345be9a59e8651b4ba895"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/dropdown-menu/lib/hlm-dropdown-menu-radio-indicator.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "757a48abf50d4d11f7e0dbe24209b5b046bff514bd18360db9614a60ce456458"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/dropdown-menu/lib/hlm-dropdown-menu-radio.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "f2b904ec9a7f27b908584d749781195a648fcf4d2e7248fee977ea2b946313e5"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/dropdown-menu/lib/hlm-dropdown-menu-separator.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "bdf3a040d8bf93cddce68031675f939847fadfed2cf550c4824fe641e210033e"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/dropdown-menu/lib/hlm-dropdown-menu-shortcut.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "d64217abe76228d221f5504aef1f2360b2ca6deb10db60d3fc66af7f13eddc24"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/dropdown-menu/lib/hlm-dropdown-menu-sub-trigger.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "14d5cc88ff5c3da15652c4be37e6f00df4b80afea916cf53edb3ac2bc7342abb"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/dropdown-menu/lib/hlm-dropdown-menu-sub.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "44d2e628dc8bcb47f5808f529615becc47ed65c8e76e0714f9d527646c8aa291"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/dropdown-menu/lib/hlm-dropdown-menu-token.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "aee4098e6d97569d8ecf9929f85f8a2fbd0095f172ee5ecc61374e572707e95f"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/dropdown-menu/lib/hlm-dropdown-menu-trigger.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "11e6cf2ebfc6a5c6b4dc4c1582e919a112d751c5d5cef54be49e6b30d44610b8"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/dropdown-menu/lib/hlm-dropdown-menu.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "6e4ae42dc69fbb9341e75d46870b7783b239fff2e359f033d454d9676543b89b"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/field/index.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "32e37ab334e8a0a83d27fba2231aad59679f89af3777806f5e9ae1f607011471"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/field/lib/hlm-field-content.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "223b549625266ed7a62f8aac967d734c373870b5e2e34984e5862ad611555a37"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/field/lib/hlm-field-description.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "3aea5a8884745e6cbc9e04921b69256ed00cb6b88c7d4c5dbcba40bd4f78fbc9"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/field/lib/hlm-field-error.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "d5661eec5e084f4b112cd7e1eeb7379ad2cfcafd44fb122d9b8dba23b7214ff3"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/field/lib/hlm-field-group.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "d156772248cfcb223d091a4552c136c0b7bd00c1f71f054c379597763208007e"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/field/lib/hlm-field-label.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "83be980b20424a5798dcab053ca01bf36e309d61a06346c202d145f27c6f98eb"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/field/lib/hlm-field-legend.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "47b38bfb0adf7d2baf58ae3d55d7fcc36c4f04aacd435adfe77842ee0d744e02"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/field/lib/hlm-field-separator.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "49f5cfe54527197034a559382e1da86a81f20c996d889d4fb682e09124f801fe"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/field/lib/hlm-field-set.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "3d23eb751edb949c3675f60151d69448bc9bcc85df796941b134a2876dee4576"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/field/lib/hlm-field-title.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "819902f4a55c1a4564a3bffd47bddf1dfdd54d6606b8d45f9434ffeee45ec64a"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/field/lib/hlm-field.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "586394e6c29d10ea246c0f7143688501a975b0d38ef490d0828b1bda1bd3b975"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/input/lib/hlm-input.ts",
+    "tipo": "modificado",
+    "sha256_original": "32cf2e45e3b8554251d491726e2410282ad63be47ff61c2911fa42ebb806f15c",
+    "sha256_candidato": "a917181c402bfaf977d64f3e5fec12fa80d8dac2ef9e00c59d41d6ad1c191326"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/label/index.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "28f6ab0d33fe58d32eb54c0c4333242544a460b1cf62bd4b14c5ec93dab07e14"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/label/lib/hlm-label.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "7a67c1c579625de7fc406fdec22cf3ec1c7797497a4311bb93170bd7c7543896"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/native-select/index.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "deb91f5b0caa0f845409e5fce8931d02b4feff75f8701f91bd7f38434b82f4ee"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/native-select/lib/hlm-native-select-opt-group.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "9e50b9c200b3a8c48ab67699f6326cd9953ffa5a2d5b6534fc76e508a52aeafd"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/native-select/lib/hlm-native-select-option.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "45c67838fa01ba779873b7b306c98be72c5023ae6c11482bfc59e3e0da72ffba"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/native-select/lib/hlm-native-select.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "88d1cf0fe905291318dbd013fb685ca4963675b0d20823ffbd857e3d8c8fdf2a"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/pagination/index.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "ca789dd64aa3fccd54dc04e21d4b1428302ce071f36ed140c8c737c7eaea8317"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/pagination/lib/hlm-numbered-pagination-query-params.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "859eff603b5ac4d17b1f825119c747cb275d45ce4f4e33d8940c13dd269358a5"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/pagination/lib/hlm-numbered-pagination.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "75423964fc3d2d34d652629f39571160524cc3f3d5df108b68964c7f88425e91"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/pagination/lib/hlm-pagination-content.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "a3474fdabe062c566db7bfc4fe0d74e645e9db71be96e35afd58f9e0274fffd8"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/pagination/lib/hlm-pagination-ellipsis.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "7c0bdf1ef2f5c62d0f2a4b5aac4dfb9322d3f00366f7f8fb497a2df2d0a6678d"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/pagination/lib/hlm-pagination-item.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "df4cf70289c339f9b7644c167eb7b08e9e3828e0a3dfcba762d050ecce914e7c"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/pagination/lib/hlm-pagination-link.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "a848725a3a6278f1c62742cf06d1523ba51c77e99bb162815c4d3eede0c00450"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/pagination/lib/hlm-pagination-next.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "1b08d79005df6e3fb826a94467bbb6ab2e4d785dc533294fbeb6e7444d2f48e3"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/pagination/lib/hlm-pagination-previous.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "a560b5c214b9acd5e66ed4c3bcaf0c4c299fc3d676460d28af34d2f10750ca34"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/pagination/lib/hlm-pagination.token.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "601b66922e82da939b3e07a09c9569a73ae748a1d34ce9c79d63bf9217d43050"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/pagination/lib/hlm-pagination.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "2d5d20cd908f4daa785fac424491b1f10eff16000a58d8f7f9531028fc24b258"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/sheet/lib/hlm-sheet-content.ts",
+    "tipo": "modificado",
+    "sha256_original": "52bc594def00584a7db2718cdc7905e4b25c625c1006dd28a820ad611dcba32d",
+    "sha256_candidato": "97ba2d3690b8c7dc3eafe9800bed2e084681a78aa27e9b6a37da7ffa7b91e42f"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/sheet/lib/hlm-sheet-overlay.ts",
+    "tipo": "modificado",
+    "sha256_original": "b334f513a5a828300262f28501f9e054ee5f995c3edf379ab12cd3fb27db7165",
+    "sha256_candidato": "048ac339c7f38231b7d77520265b07a6094a78dd9a5a037d619af56e82628998"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/sidebar/lib/hlm-sidebar-group-action.ts",
+    "tipo": "modificado",
+    "sha256_original": "3b68788e72e9f6a3d571f0c6a442dfe388f96b2a91801bebf5cb52507eda9b5a",
+    "sha256_candidato": "0e81a693ce0b4ab09422c3139655377f3ed7e00d52f3a0007bff64037685657b"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/sidebar/lib/hlm-sidebar-group-label.ts",
+    "tipo": "modificado",
+    "sha256_original": "28f06029719ee608a94a1b206306c17eda9dfdef9222e6b9f12f6b44848f2b49",
+    "sha256_candidato": "29668654a1dadc596ca203dc81e363ca013eac4bafabea76d8591da6cedb3e63"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/sidebar/lib/hlm-sidebar-input.ts",
+    "tipo": "modificado",
+    "sha256_original": "3024f8a172914e9e3178d3a0a4bfb77567a5362ae63f7031b9d93c042e86924c",
+    "sha256_candidato": "777b16413736e2b067cdcc3d303217cb6072f542297907d11feb5d0938dc3e48"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/sidebar/lib/hlm-sidebar-inset.ts",
+    "tipo": "modificado",
+    "sha256_original": "ae3637852f9d6b076066c94410f35c4a44e5efc24cd607313ccd17f20678e720",
+    "sha256_candidato": "8cef13d87b4a7e6dc3c1ded989d470f7d3970c51fe97968430f61763b9c78896"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/sidebar/lib/hlm-sidebar-menu-action.ts",
+    "tipo": "modificado",
+    "sha256_original": "8d5bd23fd57ed2e04b146d7ce0e06c93e99ac767fb68aa2bc2a04b3327f2ae12",
+    "sha256_candidato": "50ab0db70ffcca390c0f433cdc1e3948602d7de8785a549afa8d5bb4d89befe9"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/sidebar/lib/hlm-sidebar-menu-badge.ts",
+    "tipo": "modificado",
+    "sha256_original": "794c235ab8147ed7b940c36564cf8628c6ca7ae9a6a6d4b69335311f17287a1e",
+    "sha256_candidato": "ee6fb95bc07cc89500deb7ffd0403afe5e663038a6f58a52c27e6450ace2457c"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/sidebar/lib/hlm-sidebar-menu-button.ts",
+    "tipo": "modificado",
+    "sha256_original": "8b3f244dfb69640c1196163f0490ff9fd8a85da520986437010da48912bd2f22",
+    "sha256_candidato": "8914b6ccd14e47ae7e68351844adc8710e35aa7583e84ed3f7bfee3c0e35ee7e"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/sidebar/lib/hlm-sidebar-menu-skeleton.ts",
+    "tipo": "modificado",
+    "sha256_original": "d667524bbbef1c7da482213d527f0aac2442af9312eeeed924d2515eda993fc9",
+    "sha256_candidato": "d6c9d2f4729a14bbec6f92b46ccaa0e2bf8599f8c6d88c0ba4351f7d259e957c"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/sidebar/lib/hlm-sidebar-menu-sub-button.ts",
+    "tipo": "modificado",
+    "sha256_original": "38af57217333e0b3f5182daeb0eae2a4ead2d34c56bc9ca9b03e8c1ab7a90c49",
+    "sha256_candidato": "dda339ac8088f331be92548e4e200523e075acf5c1ff43476d05a483a527eeea"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/sidebar/lib/hlm-sidebar-menu.ts",
+    "tipo": "modificado",
+    "sha256_original": "0484c740aeb0b0968e1b26a8e4cb26df4e645cfaf04f91e9ed5a455cc7176ff2",
+    "sha256_candidato": "253c5a0d68b7550ba9ab971fbf2fe217c59d4299db504d56badbf7ec7470e7d6"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/sidebar/lib/hlm-sidebar.token.ts",
+    "tipo": "modificado",
+    "sha256_original": "68e0f75491bda7847f24c4f0d9d5f66cfaea667aa1dd3ce3c017395e0fd1b910",
+    "sha256_candidato": "1d630e60ff50616c32730268576a5c96804999dc9badb62e9deda0588772ae0d"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/sidebar/lib/hlm-sidebar.ts",
+    "tipo": "modificado",
+    "sha256_original": "db20f3f27877c392affb3eeb0adf192b0936e1d127add3acaad6be0e7e29d27b",
+    "sha256_candidato": "16d8c7d603b12533614a379535222bb4fe9c946adce92285a17bf8fab1d5d7a3"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/skeleton/lib/hlm-skeleton.ts",
+    "tipo": "modificado",
+    "sha256_original": "cc94127536026af5707ab1eae5fe011b1c205ae39ed99071ac4fbe8dad00abff",
+    "sha256_candidato": "93d6b9a11d86d153d71b94f8a46e83c939b12f13edbd4196f4e7f153f8b05b16"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/textarea/index.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "b311cc1f5fd5cd5bbb6e4d126c4b5ecd377080848cc86871ae0fcba7c709db97"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/textarea/lib/hlm-textarea.ts",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "f27e95dae5b83e3dae5c552ed0bc33181898acf58ffc0d9af881376ba3c6b367"
+  },
+  {
+    "ruta": "projects/ui-angular/src/lib/spartan/tooltip/lib/hlm-tooltip.ts",
+    "tipo": "modificado",
+    "sha256_original": "4e4999dd06346faf783a6446e0a190f969271280588dbae0646fe67f4d925384",
+    "sha256_candidato": "f1f8835bdaad90e7cc7ec46383ce1f2a7155ce68be62198fdbb4a4d0b197da90"
+  },
+  {
+    "ruta": "projects/ui-angular/src/public-api.ts",
+    "tipo": "modificado",
+    "sha256_original": "3c041ad9e0be1e90c0fb1f105886414ce6dbbecf94845d13a2e974aba4345df5",
+    "sha256_candidato": "fba400a0b4f47360fca1a912f7c8d108eca52908a6fe9940eb868b4f6d762019"
+  },
+  {
+    "ruta": "scripts/preparar-artefactos-p0.mjs",
+    "tipo": "nuevo",
+    "sha256_original": null,
+    "sha256_candidato": "79c7d9add30a5ee28a704cfdd94b490f7a82d59e7389e971f2ef3c6a8944dbd0"
+  }
+]

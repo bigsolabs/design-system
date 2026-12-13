@@ -1,0 +1,9 @@
+PASS shell, 5 filas, CSS calculado, ambos temas { background: 'rgb(248, 250, 252)', token: 'hsl(210 40% 98%)' } rgb(15, 23, 42)
+PASS validación, foco, creación, select Helm
+PASS cancelación Escape
+PASS detalle, edición y persistencia de ID
+PASS eliminar/cancelar, foco seguro y confirmación
+PASS paginación y extremos, orden, búsqueda global, filtro, cero resultados y limpiar
+PASS carga, error y reintento
+PASS sin desbordamiento horizontal a 390 px { errors: [] }
+PASS vacío y acción de crear

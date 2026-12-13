@@ -1,0 +1,78 @@
+[
+  {
+    "file": "pack.json",
+    "sha256": "ddcc2f470c7a026cecf1d3d4ff13d3b5b6517ec8490ea9087aac747663f3369a"
+  },
+  {
+    "file": "prueba.cjs",
+    "sha256": "13d5221edf267b8df841865ac7323dbc7e744e5ca3a540dc63adeb903aec10c5"
+  },
+  {
+    "file": "install-final.log",
+    "sha256": "0b9aeb313a1f3242ad118e53bd98dc386865daccfc87d1247f4558d397ecc2c5"
+  },
+  {
+    "file": "cambios-candidato.json",
+    "sha256": "7b9240a96a393d3b7235182f7ff569f235663e3dfc7618b7cb7be3537de112ae"
+  },
+  {
+    "file": "page-1440-light.png",
+    "sha256": "97e718cfd2ba4c439f24f932cd08f922abf9d43766c5417b6b4c2ddfe455ff11"
+  },
+  {
+    "file": "integrar.py",
+    "sha256": "15ac69789b6bfc96195ab5964ee56125c0aafbd6f33055ed52877c52032d8953"
+  },
+  {
+    "file": "generar.cjs",
+    "sha256": "03f25406fb1d7d61b88c058019047f993830370d47ba5577c252250dfa081c97"
+  },
+  {
+    "file": "consumer-build.log",
+    "sha256": "fa092aebede7d625f30c72349f798f389b9211d91d1c945ca796fa5589635f3c"
+  },
+  {
+    "file": "candidato-y-consumidor.tar.gz",
+    "sha256": "5e8324b82bd38769f9b18d82b428313f1748dc43bca43bf27d9a95e719cfd843"
+  },
+  {
+    "file": "tests.log",
+    "sha256": "98540616731ec519ebad74f9550d880ba7b64f147822a273df577c686cb7176f"
+  },
+  {
+    "file": "build-inicial.log",
+    "sha256": "0ccfea9a987894c5580ef9ef2fc98de2b732b61433b1e72584efb1548f124884"
+  },
+  {
+    "file": "dialog-375-dark.png",
+    "sha256": "3a1da9857c60bd2ebbcead5615cec83bfcf3496e8d2c83199308badf9f835dbb"
+  },
+  {
+    "file": "install.log",
+    "sha256": "b3315fa46b21a3ba5f0c5457042c93a4665c8b080b4983bba970119b6443c852"
+  },
+  {
+    "file": "resultados.json",
+    "sha256": "d3e8d710c54d9a80b4b7a3ae2a10398c8fce80a28f2041c016e51e989d2d3e9b"
+  },
+  {
+    "file": "page-375-dark.png",
+    "sha256": "e26246c6107aa2966de3d8a9d7161db72c10c6216467d26f23a34da703d9b85b"
+  },
+  {
+    "file": "ci.log",
+    "sha256": "72f283eece8b2c7310acafcacb4bbfc2ebd62f80bbf4b78e5e8aa0171019659d"
+  },
+  {
+    "file": "peers.json",
+    "sha256": "4f9272bd10425d468ec8c71f6c682c765a084ee289a4de4b1fdf8f3a2007308f"
+  },
+  {
+    "file": "dialog-1440-light.png",
+    "sha256": "5aa7e695d20c05f02a52aa036a524098ba976a0d03e0587b200e55753433b089"
+  },
+  {
+    "file": "build.log",
+    "sha256": "5fed25699734c2f388fa148e669407414e2f0f4af46ce6d6fa6d1b5ee7f49feb"
+  }
+]

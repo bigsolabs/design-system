@@ -1,0 +1,34 @@
+375 light lista sin violaciones
+375 light formulario-invalido sin violaciones
+375 light detalle sin violaciones
+375 light confirmacion sin violaciones
+375 light sin-resultados sin violaciones
+375 light carga sin violaciones
+375 light error sin violaciones
+375 light vacio sin violaciones
+375 dark lista sin violaciones
+375 dark formulario-invalido sin violaciones
+375 dark detalle sin violaciones
+375 dark confirmacion sin violaciones
+375 dark sin-resultados sin violaciones
+375 dark carga sin violaciones
+375 dark error sin violaciones
+375 dark vacio sin violaciones
+1440 light lista label-content-name-mismatch:serious
+1440 light formulario-invalido sin violaciones
+1440 light detalle sin violaciones
+1440 light confirmacion sin violaciones
+1440 light sin-resultados label-content-name-mismatch:serious
+1440 light carga label-content-name-mismatch:serious
+1440 light error label-content-name-mismatch:serious
+1440 light vacio label-content-name-mismatch:serious
+1440 dark lista label-content-name-mismatch:serious
+1440 dark formulario-invalido sin violaciones
+1440 dark detalle sin violaciones
+1440 dark confirmacion sin violaciones
+1440 dark sin-resultados label-content-name-mismatch:serious
+1440 dark carga label-content-name-mismatch:serious
+1440 dark error label-content-name-mismatch:serious
+1440 dark vacio label-content-name-mismatch:serious
+Error: 10 casos con violaciones críticas/serias
+    at /private/tmp/bigso-luma-p0-completo/a11y-integrado.spec.cjs:4:338

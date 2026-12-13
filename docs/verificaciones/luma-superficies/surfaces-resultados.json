@@ -1,0 +1,1058 @@
+[
+  {
+    "width": 375,
+    "theme": "light",
+    "cardSlots": true,
+    "cardNonInteractive": true,
+    "lumaRadius": 26,
+    "announcement": true,
+    "retry": true,
+    "noActionOverlap": true,
+    "samples": [
+      {
+        "tone": "neutral",
+        "bg": [
+          241,
+          245,
+          249
+        ],
+        "fg": [
+          51,
+          65,
+          85
+        ],
+        "text": "Neutral",
+        "contrast": 9.451924418631656
+      },
+      {
+        "tone": "success",
+        "bg": [
+          236,
+          253,
+          245
+        ],
+        "fg": [
+          4,
+          120,
+          87
+        ],
+        "text": "Éxito",
+        "contrast": 5.205862916797388
+      },
+      {
+        "tone": "warning",
+        "bg": [
+          255,
+          251,
+          235
+        ],
+        "fg": [
+          180,
+          83,
+          9
+        ],
+        "text": "Advertencia",
+        "contrast": 4.842409024801452
+      },
+      {
+        "tone": "error",
+        "bg": [
+          255,
+          241,
+          242
+        ],
+        "fg": [
+          190,
+          18,
+          60
+        ],
+        "text": "Error",
+        "contrast": 5.721379238070055
+      },
+      {
+        "tone": "info",
+        "bg": [
+          238,
+          242,
+          255
+        ],
+        "fg": [
+          67,
+          56,
+          202
+        ],
+        "text": "InformaciónAviso informativo estático.",
+        "contrast": 7.067745388921498
+      },
+      {
+        "tone": "success",
+        "bg": [
+          236,
+          253,
+          245
+        ],
+        "fg": [
+          4,
+          120,
+          87
+        ],
+        "text": "ÉxitoEl registro está actualizado.",
+        "contrast": 5.205862916797388
+      },
+      {
+        "tone": "warning",
+        "bg": [
+          255,
+          251,
+          235
+        ],
+        "fg": [
+          180,
+          83,
+          9
+        ],
+        "text": "AdvertenciaRevisa los datos antes de continuar.",
+        "contrast": 4.842409024801452
+      },
+      {
+        "tone": "error",
+        "bg": [
+          255,
+          241,
+          242
+        ],
+        "fg": [
+          190,
+          18,
+          60
+        ],
+        "text": "ErrorNo se pudo completar el ejemplo.Reintentar",
+        "contrast": 5.721379238070055
+      }
+    ]
+  },
+  {
+    "width": 375,
+    "theme": "dark",
+    "cardSlots": true,
+    "cardNonInteractive": true,
+    "lumaRadius": 26,
+    "announcement": true,
+    "retry": true,
+    "noActionOverlap": true,
+    "samples": [
+      {
+        "tone": "neutral",
+        "bg": [
+          51,
+          65,
+          85
+        ],
+        "fg": [
+          226,
+          232,
+          240
+        ],
+        "text": "Neutral",
+        "contrast": 8.39949824990323
+      },
+      {
+        "tone": "success",
+        "bg": [
+          15,
+          39,
+          50
+        ],
+        "fg": [
+          110,
+          231,
+          183
+        ],
+        "text": "Éxito",
+        "contrast": 10.155813873011791
+      },
+      {
+        "tone": "warning",
+        "bg": [
+          38,
+          36,
+          38
+        ],
+        "fg": [
+          251,
+          191,
+          36
+        ],
+        "text": "Advertencia",
+        "contrast": 9.231054131278928
+      },
+      {
+        "tone": "error",
+        "bg": [
+          38,
+          26,
+          47
+        ],
+        "fg": [
+          251,
+          111,
+          132
+        ],
+        "text": "Error",
+        "contrast": 6.064109821907479
+      },
+      {
+        "tone": "info",
+        "bg": [
+          21,
+          27,
+          60
+        ],
+        "fg": [
+          129,
+          140,
+          248
+        ],
+        "text": "InformaciónAviso informativo estático.",
+        "contrast": 5.6145437226056885
+      },
+      {
+        "tone": "success",
+        "bg": [
+          15,
+          39,
+          50
+        ],
+        "fg": [
+          110,
+          231,
+          183
+        ],
+        "text": "ÉxitoEl registro está actualizado.",
+        "contrast": 10.155813873011791
+      },
+      {
+        "tone": "warning",
+        "bg": [
+          38,
+          36,
+          38
+        ],
+        "fg": [
+          251,
+          191,
+          36
+        ],
+        "text": "AdvertenciaRevisa los datos antes de continuar.",
+        "contrast": 9.231054131278928
+      },
+      {
+        "tone": "error",
+        "bg": [
+          38,
+          26,
+          47
+        ],
+        "fg": [
+          251,
+          111,
+          132
+        ],
+        "text": "ErrorNo se pudo completar el ejemplo.Reintentar",
+        "contrast": 6.064109821907479
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "theme": "light",
+    "cardSlots": true,
+    "cardNonInteractive": true,
+    "lumaRadius": 26,
+    "announcement": true,
+    "retry": true,
+    "noActionOverlap": true,
+    "samples": [
+      {
+        "tone": "neutral",
+        "bg": [
+          241,
+          245,
+          249
+        ],
+        "fg": [
+          51,
+          65,
+          85
+        ],
+        "text": "Neutral",
+        "contrast": 9.451924418631656
+      },
+      {
+        "tone": "success",
+        "bg": [
+          236,
+          253,
+          245
+        ],
+        "fg": [
+          4,
+          120,
+          87
+        ],
+        "text": "Éxito",
+        "contrast": 5.205862916797388
+      },
+      {
+        "tone": "warning",
+        "bg": [
+          255,
+          251,
+          235
+        ],
+        "fg": [
+          180,
+          83,
+          9
+        ],
+        "text": "Advertencia",
+        "contrast": 4.842409024801452
+      },
+      {
+        "tone": "error",
+        "bg": [
+          255,
+          241,
+          242
+        ],
+        "fg": [
+          190,
+          18,
+          60
+        ],
+        "text": "Error",
+        "contrast": 5.721379238070055
+      },
+      {
+        "tone": "info",
+        "bg": [
+          238,
+          242,
+          255
+        ],
+        "fg": [
+          67,
+          56,
+          202
+        ],
+        "text": "InformaciónAviso informativo estático.",
+        "contrast": 7.067745388921498
+      },
+      {
+        "tone": "success",
+        "bg": [
+          236,
+          253,
+          245
+        ],
+        "fg": [
+          4,
+          120,
+          87
+        ],
+        "text": "ÉxitoEl registro está actualizado.",
+        "contrast": 5.205862916797388
+      },
+      {
+        "tone": "warning",
+        "bg": [
+          255,
+          251,
+          235
+        ],
+        "fg": [
+          180,
+          83,
+          9
+        ],
+        "text": "AdvertenciaRevisa los datos antes de continuar.",
+        "contrast": 4.842409024801452
+      },
+      {
+        "tone": "error",
+        "bg": [
+          255,
+          241,
+          242
+        ],
+        "fg": [
+          190,
+          18,
+          60
+        ],
+        "text": "ErrorNo se pudo completar el ejemplo.Reintentar",
+        "contrast": 5.721379238070055
+      }
+    ]
+  },
+  {
+    "width": 768,
+    "theme": "dark",
+    "cardSlots": true,
+    "cardNonInteractive": true,
+    "lumaRadius": 26,
+    "announcement": true,
+    "retry": true,
+    "noActionOverlap": true,
+    "samples": [
+      {
+        "tone": "neutral",
+        "bg": [
+          51,
+          65,
+          85
+        ],
+        "fg": [
+          226,
+          232,
+          240
+        ],
+        "text": "Neutral",
+        "contrast": 8.39949824990323
+      },
+      {
+        "tone": "success",
+        "bg": [
+          15,
+          39,
+          50
+        ],
+        "fg": [
+          110,
+          231,
+          183
+        ],
+        "text": "Éxito",
+        "contrast": 10.155813873011791
+      },
+      {
+        "tone": "warning",
+        "bg": [
+          38,
+          36,
+          38
+        ],
+        "fg": [
+          251,
+          191,
+          36
+        ],
+        "text": "Advertencia",
+        "contrast": 9.231054131278928
+      },
+      {
+        "tone": "error",
+        "bg": [
+          38,
+          26,
+          47
+        ],
+        "fg": [
+          251,
+          111,
+          132
+        ],
+        "text": "Error",
+        "contrast": 6.064109821907479
+      },
+      {
+        "tone": "info",
+        "bg": [
+          21,
+          27,
+          60
+        ],
+        "fg": [
+          129,
+          140,
+          248
+        ],
+        "text": "InformaciónAviso informativo estático.",
+        "contrast": 5.6145437226056885
+      },
+      {
+        "tone": "success",
+        "bg": [
+          15,
+          39,
+          50
+        ],
+        "fg": [
+          110,
+          231,
+          183
+        ],
+        "text": "ÉxitoEl registro está actualizado.",
+        "contrast": 10.155813873011791
+      },
+      {
+        "tone": "warning",
+        "bg": [
+          38,
+          36,
+          38
+        ],
+        "fg": [
+          251,
+          191,
+          36
+        ],
+        "text": "AdvertenciaRevisa los datos antes de continuar.",
+        "contrast": 9.231054131278928
+      },
+      {
+        "tone": "error",
+        "bg": [
+          38,
+          26,
+          47
+        ],
+        "fg": [
+          251,
+          111,
+          132
+        ],
+        "text": "ErrorNo se pudo completar el ejemplo.Reintentar",
+        "contrast": 6.064109821907479
+      }
+    ]
+  },
+  {
+    "width": 1024,
+    "theme": "light",
+    "cardSlots": true,
+    "cardNonInteractive": true,
+    "lumaRadius": 26,
+    "announcement": true,
+    "retry": true,
+    "noActionOverlap": true,
+    "samples": [
+      {
+        "tone": "neutral",
+        "bg": [
+          241,
+          245,
+          249
+        ],
+        "fg": [
+          51,
+          65,
+          85
+        ],
+        "text": "Neutral",
+        "contrast": 9.451924418631656
+      },
+      {
+        "tone": "success",
+        "bg": [
+          236,
+          253,
+          245
+        ],
+        "fg": [
+          4,
+          120,
+          87
+        ],
+        "text": "Éxito",
+        "contrast": 5.205862916797388
+      },
+      {
+        "tone": "warning",
+        "bg": [
+          255,
+          251,
+          235
+        ],
+        "fg": [
+          180,
+          83,
+          9
+        ],
+        "text": "Advertencia",
+        "contrast": 4.842409024801452
+      },
+      {
+        "tone": "error",
+        "bg": [
+          255,
+          241,
+          242
+        ],
+        "fg": [
+          190,
+          18,
+          60
+        ],
+        "text": "Error",
+        "contrast": 5.721379238070055
+      },
+      {
+        "tone": "info",
+        "bg": [
+          238,
+          242,
+          255
+        ],
+        "fg": [
+          67,
+          56,
+          202
+        ],
+        "text": "InformaciónAviso informativo estático.",
+        "contrast": 7.067745388921498
+      },
+      {
+        "tone": "success",
+        "bg": [
+          236,
+          253,
+          245
+        ],
+        "fg": [
+          4,
+          120,
+          87
+        ],
+        "text": "ÉxitoEl registro está actualizado.",
+        "contrast": 5.205862916797388
+      },
+      {
+        "tone": "warning",
+        "bg": [
+          255,
+          251,
+          235
+        ],
+        "fg": [
+          180,
+          83,
+          9
+        ],
+        "text": "AdvertenciaRevisa los datos antes de continuar.",
+        "contrast": 4.842409024801452
+      },
+      {
+        "tone": "error",
+        "bg": [
+          255,
+          241,
+          242
+        ],
+        "fg": [
+          190,
+          18,
+          60
+        ],
+        "text": "ErrorNo se pudo completar el ejemplo.Reintentar",
+        "contrast": 5.721379238070055
+      }
+    ]
+  },
+  {
+    "width": 1024,
+    "theme": "dark",
+    "cardSlots": true,
+    "cardNonInteractive": true,
+    "lumaRadius": 26,
+    "announcement": true,
+    "retry": true,
+    "noActionOverlap": true,
+    "samples": [
+      {
+        "tone": "neutral",
+        "bg": [
+          51,
+          65,
+          85
+        ],
+        "fg": [
+          226,
+          232,
+          240
+        ],
+        "text": "Neutral",
+        "contrast": 8.39949824990323
+      },
+      {
+        "tone": "success",
+        "bg": [
+          15,
+          39,
+          50
+        ],
+        "fg": [
+          110,
+          231,
+          183
+        ],
+        "text": "Éxito",
+        "contrast": 10.155813873011791
+      },
+      {
+        "tone": "warning",
+        "bg": [
+          38,
+          36,
+          38
+        ],
+        "fg": [
+          251,
+          191,
+          36
+        ],
+        "text": "Advertencia",
+        "contrast": 9.231054131278928
+      },
+      {
+        "tone": "error",
+        "bg": [
+          38,
+          26,
+          47
+        ],
+        "fg": [
+          251,
+          111,
+          132
+        ],
+        "text": "Error",
+        "contrast": 6.064109821907479
+      },
+      {
+        "tone": "info",
+        "bg": [
+          21,
+          27,
+          60
+        ],
+        "fg": [
+          129,
+          140,
+          248
+        ],
+        "text": "InformaciónAviso informativo estático.",
+        "contrast": 5.6145437226056885
+      },
+      {
+        "tone": "success",
+        "bg": [
+          15,
+          39,
+          50
+        ],
+        "fg": [
+          110,
+          231,
+          183
+        ],
+        "text": "ÉxitoEl registro está actualizado.",
+        "contrast": 10.155813873011791
+      },
+      {
+        "tone": "warning",
+        "bg": [
+          38,
+          36,
+          38
+        ],
+        "fg": [
+          251,
+          191,
+          36
+        ],
+        "text": "AdvertenciaRevisa los datos antes de continuar.",
+        "contrast": 9.231054131278928
+      },
+      {
+        "tone": "error",
+        "bg": [
+          38,
+          26,
+          47
+        ],
+        "fg": [
+          251,
+          111,
+          132
+        ],
+        "text": "ErrorNo se pudo completar el ejemplo.Reintentar",
+        "contrast": 6.064109821907479
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "theme": "light",
+    "cardSlots": true,
+    "cardNonInteractive": true,
+    "lumaRadius": 26,
+    "announcement": true,
+    "retry": true,
+    "noActionOverlap": true,
+    "samples": [
+      {
+        "tone": "neutral",
+        "bg": [
+          241,
+          245,
+          249
+        ],
+        "fg": [
+          51,
+          65,
+          85
+        ],
+        "text": "Neutral",
+        "contrast": 9.451924418631656
+      },
+      {
+        "tone": "success",
+        "bg": [
+          236,
+          253,
+          245
+        ],
+        "fg": [
+          4,
+          120,
+          87
+        ],
+        "text": "Éxito",
+        "contrast": 5.205862916797388
+      },
+      {
+        "tone": "warning",
+        "bg": [
+          255,
+          251,
+          235
+        ],
+        "fg": [
+          180,
+          83,
+          9
+        ],
+        "text": "Advertencia",
+        "contrast": 4.842409024801452
+      },
+      {
+        "tone": "error",
+        "bg": [
+          255,
+          241,
+          242
+        ],
+        "fg": [
+          190,
+          18,
+          60
+        ],
+        "text": "Error",
+        "contrast": 5.721379238070055
+      },
+      {
+        "tone": "info",
+        "bg": [
+          238,
+          242,
+          255
+        ],
+        "fg": [
+          67,
+          56,
+          202
+        ],
+        "text": "InformaciónAviso informativo estático.",
+        "contrast": 7.067745388921498
+      },
+      {
+        "tone": "success",
+        "bg": [
+          236,
+          253,
+          245
+        ],
+        "fg": [
+          4,
+          120,
+          87
+        ],
+        "text": "ÉxitoEl registro está actualizado.",
+        "contrast": 5.205862916797388
+      },
+      {
+        "tone": "warning",
+        "bg": [
+          255,
+          251,
+          235
+        ],
+        "fg": [
+          180,
+          83,
+          9
+        ],
+        "text": "AdvertenciaRevisa los datos antes de continuar.",
+        "contrast": 4.842409024801452
+      },
+      {
+        "tone": "error",
+        "bg": [
+          255,
+          241,
+          242
+        ],
+        "fg": [
+          190,
+          18,
+          60
+        ],
+        "text": "ErrorNo se pudo completar el ejemplo.Reintentar",
+        "contrast": 5.721379238070055
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "theme": "dark",
+    "cardSlots": true,
+    "cardNonInteractive": true,
+    "lumaRadius": 26,
+    "announcement": true,
+    "retry": true,
+    "noActionOverlap": true,
+    "samples": [
+      {
+        "tone": "neutral",
+        "bg": [
+          51,
+          65,
+          85
+        ],
+        "fg": [
+          226,
+          232,
+          240
+        ],
+        "text": "Neutral",
+        "contrast": 8.39949824990323
+      },
+      {
+        "tone": "success",
+        "bg": [
+          15,
+          39,
+          50
+        ],
+        "fg": [
+          110,
+          231,
+          183
+        ],
+        "text": "Éxito",
+        "contrast": 10.155813873011791
+      },
+      {
+        "tone": "warning",
+        "bg": [
+          38,
+          36,
+          38
+        ],
+        "fg": [
+          251,
+          191,
+          36
+        ],
+        "text": "Advertencia",
+        "contrast": 9.231054131278928
+      },
+      {
+        "tone": "error",
+        "bg": [
+          38,
+          26,
+          47
+        ],
+        "fg": [
+          251,
+          111,
+          132
+        ],
+        "text": "Error",
+        "contrast": 6.064109821907479
+      },
+      {
+        "tone": "info",
+        "bg": [
+          21,
+          27,
+          60
+        ],
+        "fg": [
+          129,
+          140,
+          248
+        ],
+        "text": "InformaciónAviso informativo estático.",
+        "contrast": 5.6145437226056885
+      },
+      {
+        "tone": "success",
+        "bg": [
+          15,
+          39,
+          50
+        ],
+        "fg": [
+          110,
+          231,
+          183
+        ],
+        "text": "ÉxitoEl registro está actualizado.",
+        "contrast": 10.155813873011791
+      },
+      {
+        "tone": "warning",
+        "bg": [
+          38,
+          36,
+          38
+        ],
+        "fg": [
+          251,
+          191,
+          36
+        ],
+        "text": "AdvertenciaRevisa los datos antes de continuar.",
+        "contrast": 9.231054131278928
+      },
+      {
+        "tone": "error",
+        "bg": [
+          38,
+          26,
+          47
+        ],
+        "fg": [
+          251,
+          111,
+          132
+        ],
+        "text": "ErrorNo se pudo completar el ejemplo.Reintentar",
+        "contrast": 6.064109821907479
+      }
+    ]
+  }
+]

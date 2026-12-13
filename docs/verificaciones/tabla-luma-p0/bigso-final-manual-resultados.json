@@ -1,0 +1,974 @@
+[
+  {
+    "width": 375,
+    "theme": "light",
+    "mode": "form",
+    "rootHidden": "true",
+    "focusSteps": [
+      {
+        "tag": "INPUT",
+        "id": "client-email",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "SELECT",
+        "id": "client-status",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": "client-note",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "INPUT",
+        "id": "client-name",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": "client-note",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "SELECT",
+        "id": "client-status",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "INPUT",
+        "id": "client-email",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "INPUT",
+        "id": "client-name",
+        "hidden": null,
+        "inDialog": true
+      }
+    ],
+    "restore": true
+  },
+  {
+    "width": 375,
+    "theme": "light",
+    "mode": "confirm",
+    "rootHidden": "true",
+    "focusSteps": [
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "delete-cancel",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "delete-cancel",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "delete-cancel",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "delete-cancel",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "delete-cancel",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "delete-cancel",
+        "hidden": null,
+        "inDialog": true
+      }
+    ],
+    "restore": true
+  },
+  {
+    "width": 375,
+    "theme": "light",
+    "colors": [
+      {
+        "bg": [
+          237,
+          241,
+          246
+        ],
+        "fg": [
+          15,
+          23,
+          42
+        ],
+        "text": "",
+        "html": "<input data-slot=\"input\" hlminput=\"\" type=\"search\" class=\"bg-input/50 focus-visible:border-ring focus-visible:ring-ring/30 data-[matches-spartan-invalid=true]:ring-destructive/20 d",
+        "ratio": 15.7389546001031
+      },
+      {
+        "bg": [
+          237,
+          241,
+          246
+        ],
+        "fg": [
+          15,
+          23,
+          42
+        ],
+        "text": "TodosActivoInactivo",
+        "html": "<select data-slot=\"native-select\" class=\"appearance-none bg-input/50 border border-transparent dark:data-[matches-spartan-invalid=true]:border-destructive/50 dark:data-[matches-spa",
+        "ratio": 15.7389546001031
+      },
+      {
+        "bg": [
+          79,
+          70,
+          229
+        ],
+        "fg": [
+          255,
+          255,
+          255
+        ],
+        "text": "Buscar",
+        "html": "<span _ngcontent-ng-c2968113674=\"\" class=\"button__content\">Buscar</span>",
+        "ratio": 6.287528596095884
+      },
+      {
+        "bg": [
+          248,
+          250,
+          252
+        ],
+        "fg": [
+          15,
+          23,
+          42
+        ],
+        "text": "Clientes",
+        "html": "<h1 class=\"text-2xl font-semibold\">Clientes</h1>",
+        "ratio": 17.062933971317335
+      }
+    ]
+  },
+  {
+    "width": 375,
+    "theme": "dark",
+    "mode": "form",
+    "rootHidden": "true",
+    "focusSteps": [
+      {
+        "tag": "INPUT",
+        "id": "client-email",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "SELECT",
+        "id": "client-status",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": "client-note",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "INPUT",
+        "id": "client-name",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": "client-note",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "SELECT",
+        "id": "client-status",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "INPUT",
+        "id": "client-email",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "INPUT",
+        "id": "client-name",
+        "hidden": null,
+        "inDialog": true
+      }
+    ],
+    "restore": true
+  },
+  {
+    "width": 375,
+    "theme": "dark",
+    "mode": "confirm",
+    "rootHidden": "true",
+    "focusSteps": [
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "delete-cancel",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "delete-cancel",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "delete-cancel",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "delete-cancel",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "delete-cancel",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "delete-cancel",
+        "hidden": null,
+        "inDialog": true
+      }
+    ],
+    "restore": true
+  },
+  {
+    "width": 375,
+    "theme": "dark",
+    "colors": [
+      {
+        "bg": [
+          33,
+          44,
+          64
+        ],
+        "fg": [
+          248,
+          250,
+          252
+        ],
+        "text": "",
+        "html": "<input data-slot=\"input\" hlminput=\"\" type=\"search\" class=\"bg-input/50 focus-visible:border-ring focus-visible:ring-ring/30 data-[matches-spartan-invalid=true]:ring-destructive/20 d",
+        "ratio": 13.3899647980426
+      },
+      {
+        "bg": [
+          33,
+          44,
+          64
+        ],
+        "fg": [
+          248,
+          250,
+          252
+        ],
+        "text": "TodosActivoInactivo",
+        "html": "<select data-slot=\"native-select\" class=\"appearance-none bg-input/50 border border-transparent dark:data-[matches-spartan-invalid=true]:border-destructive/50 dark:data-[matches-spa",
+        "ratio": 13.3899647980426
+      },
+      {
+        "bg": [
+          129,
+          140,
+          248
+        ],
+        "fg": [
+          2,
+          6,
+          23
+        ],
+        "text": "Buscar",
+        "html": "<span _ngcontent-ng-c2968113674=\"\" class=\"button__content\">Buscar</span>",
+        "ratio": 6.762821857631787
+      },
+      {
+        "bg": [
+          15,
+          23,
+          42
+        ],
+        "fg": [
+          248,
+          250,
+          252
+        ],
+        "text": "Clientes",
+        "html": "<h1 class=\"text-2xl font-semibold\">Clientes</h1>",
+        "ratio": 17.062933971317335
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "theme": "light",
+    "mode": "form",
+    "rootHidden": "true",
+    "focusSteps": [
+      {
+        "tag": "INPUT",
+        "id": "client-email",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "SELECT",
+        "id": "client-status",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": "client-note",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "INPUT",
+        "id": "client-name",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": "client-note",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "SELECT",
+        "id": "client-status",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "INPUT",
+        "id": "client-email",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "INPUT",
+        "id": "client-name",
+        "hidden": null,
+        "inDialog": true
+      }
+    ],
+    "restore": true
+  },
+  {
+    "width": 1440,
+    "theme": "light",
+    "mode": "confirm",
+    "rootHidden": "true",
+    "focusSteps": [
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "delete-cancel",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "delete-cancel",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "delete-cancel",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "delete-cancel",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "delete-cancel",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "delete-cancel",
+        "hidden": null,
+        "inDialog": true
+      }
+    ],
+    "restore": true
+  },
+  {
+    "width": 1440,
+    "theme": "light",
+    "colors": [
+      {
+        "bg": [
+          237,
+          241,
+          246
+        ],
+        "fg": [
+          15,
+          23,
+          42
+        ],
+        "text": "",
+        "html": "<input data-slot=\"input\" hlminput=\"\" type=\"search\" class=\"bg-input/50 focus-visible:border-ring focus-visible:ring-ring/30 data-[matches-spartan-invalid=true]:ring-destructive/20 d",
+        "ratio": 15.7389546001031
+      },
+      {
+        "bg": [
+          237,
+          241,
+          246
+        ],
+        "fg": [
+          15,
+          23,
+          42
+        ],
+        "text": "TodosActivoInactivo",
+        "html": "<select data-slot=\"native-select\" class=\"appearance-none bg-input/50 border border-transparent dark:data-[matches-spartan-invalid=true]:border-destructive/50 dark:data-[matches-spa",
+        "ratio": 15.7389546001031
+      },
+      {
+        "bg": [
+          79,
+          70,
+          229
+        ],
+        "fg": [
+          255,
+          255,
+          255
+        ],
+        "text": "Buscar",
+        "html": "<span _ngcontent-ng-c2968113674=\"\" class=\"button__content\">Buscar</span>",
+        "ratio": 6.287528596095884
+      },
+      {
+        "bg": [
+          248,
+          250,
+          252
+        ],
+        "fg": [
+          15,
+          23,
+          42
+        ],
+        "text": "Clientes",
+        "html": "<h1 class=\"text-2xl font-semibold\">Clientes</h1>",
+        "ratio": 17.062933971317335
+      },
+      {
+        "bg": [
+          23,
+          23,
+          45
+        ],
+        "fg": [
+          255,
+          255,
+          255
+        ],
+        "text": "BIGSO · Clientes",
+        "html": "<span bigsoadminbrand=\"\" class=\"font-semibold\">BIGSO · Clientes</span>",
+        "ratio": 17.545582496552917
+      },
+      {
+        "bg": [
+          23,
+          23,
+          45
+        ],
+        "fg": [
+          255,
+          255,
+          255
+        ],
+        "text": "Clientes",
+        "html": "<span>Clientes</span>",
+        "ratio": 17.545582496552917
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "theme": "dark",
+    "mode": "form",
+    "rootHidden": "true",
+    "focusSteps": [
+      {
+        "tag": "INPUT",
+        "id": "client-email",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "SELECT",
+        "id": "client-status",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": "client-note",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "INPUT",
+        "id": "client-name",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "TEXTAREA",
+        "id": "client-note",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "SELECT",
+        "id": "client-status",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "INPUT",
+        "id": "client-email",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "INPUT",
+        "id": "client-name",
+        "hidden": null,
+        "inDialog": true
+      }
+    ],
+    "restore": true
+  },
+  {
+    "width": 1440,
+    "theme": "dark",
+    "mode": "confirm",
+    "rootHidden": "true",
+    "focusSteps": [
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "delete-cancel",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "delete-cancel",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "delete-cancel",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "delete-cancel",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "delete-cancel",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "",
+        "hidden": null,
+        "inDialog": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "delete-cancel",
+        "hidden": null,
+        "inDialog": true
+      }
+    ],
+    "restore": true
+  },
+  {
+    "width": 1440,
+    "theme": "dark",
+    "colors": [
+      {
+        "bg": [
+          33,
+          44,
+          64
+        ],
+        "fg": [
+          248,
+          250,
+          252
+        ],
+        "text": "",
+        "html": "<input data-slot=\"input\" hlminput=\"\" type=\"search\" class=\"bg-input/50 focus-visible:border-ring focus-visible:ring-ring/30 data-[matches-spartan-invalid=true]:ring-destructive/20 d",
+        "ratio": 13.3899647980426
+      },
+      {
+        "bg": [
+          33,
+          44,
+          64
+        ],
+        "fg": [
+          248,
+          250,
+          252
+        ],
+        "text": "TodosActivoInactivo",
+        "html": "<select data-slot=\"native-select\" class=\"appearance-none bg-input/50 border border-transparent dark:data-[matches-spartan-invalid=true]:border-destructive/50 dark:data-[matches-spa",
+        "ratio": 13.3899647980426
+      },
+      {
+        "bg": [
+          129,
+          140,
+          248
+        ],
+        "fg": [
+          2,
+          6,
+          23
+        ],
+        "text": "Buscar",
+        "html": "<span _ngcontent-ng-c2968113674=\"\" class=\"button__content\">Buscar</span>",
+        "ratio": 6.762821857631787
+      },
+      {
+        "bg": [
+          15,
+          23,
+          42
+        ],
+        "fg": [
+          248,
+          250,
+          252
+        ],
+        "text": "Clientes",
+        "html": "<h1 class=\"text-2xl font-semibold\">Clientes</h1>",
+        "ratio": 17.062933971317335
+      },
+      {
+        "bg": [
+          23,
+          23,
+          45
+        ],
+        "fg": [
+          255,
+          255,
+          255
+        ],
+        "text": "BIGSO · Clientes",
+        "html": "<span bigsoadminbrand=\"\" class=\"font-semibold\">BIGSO · Clientes</span>",
+        "ratio": 17.545582496552917
+      },
+      {
+        "bg": [
+          23,
+          23,
+          45
+        ],
+        "fg": [
+          255,
+          255,
+          255
+        ],
+        "text": "Clientes",
+        "html": "<span>Clientes</span>",
+        "ratio": 17.545582496552917
+      }
+    ]
+  }
+]

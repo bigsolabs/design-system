@@ -15,3 +15,14 @@
 - Conserva navegación por teclado, nombres accesibles, foco visible, movimiento reducido y áreas interactivas de 44×44 px según el contrato recibido.
 - No publiques paquetes ni afirmes compatibilidad antes de demostrarlo con una aplicación consumidora.
 - Relaciona cada cambio con una decisión aceptada o un entregable identificado en la hoja de ruta.
+
+## Guía para cambios de componentes
+
+- Antes de crear o modificar un componente, revisa [`docs/catalogo-de-componentes.md`](docs/catalogo-de-componentes.md), [`docs/guia-de-uso.md`](docs/guia-de-uso.md) y [`docs/component-ownership.md`](docs/component-ownership.md).
+- Consulta [`docs/compatibilidad.md`](docs/compatibilidad.md) antes de afirmar soporte de versiones y [`docs/checklist-release.md`](docs/checklist-release.md) antes de preparar una distribución.
+- Bigso UI solo declara las versiones listadas en la matriz; no deduzcas soporte a partir de rangos de npm ni de un build aislado.
+- Los productos que copien componentes registran procedencia con [`docs/plantillas/procedencia-componente-copiado.md`](docs/plantillas/procedencia-componente-copiado.md) y revisan el registro central de avisos.
+- No cambies el estado de ciclo de vida de un componente compartido mientras ADR-0017 siga propuesto; una deprecación o retirada requiere su decisión específica y el gate ejecutivo.
+- Mantén en `@bigso/ui` solo componentes compartidos aceptados; la lógica de negocio, navegación y permisos permanecen en el producto.
+- No promociones automáticamente un componente propio. Registra la necesidad en más de un producto, el responsable y la propuesta de contrato antes de cambiar su ownership.
+- Si cambian API, estados, dependencias o requisitos de accesibilidad, actualiza catálogo, guía, evidencia y ADR relacionados en el mismo incremento.

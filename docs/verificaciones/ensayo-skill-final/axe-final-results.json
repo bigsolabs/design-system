@@ -1,0 +1,300 @@
+[
+  {
+    "width": 390,
+    "theme": "light",
+    "state": "list",
+    "passes": 29,
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-allowed-attr",
+        "nodes": 1
+      },
+      {
+        "id": "color-contrast",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "theme": "light",
+    "state": "create-dialog",
+    "passes": 22,
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          [
+            "#brn-label-4"
+          ],
+          [
+            "button[data-slot=\"dialog-close\"]"
+          ],
+          [
+            "hlm-dialog-footer > .bg-primary.text-primary-foreground.hover\\:bg-\\[var\\(--color-brand-hover\\)\\]"
+          ]
+        ]
+      }
+    ],
+    "incomplete": [
+      {
+        "id": "aria-hidden-focus",
+        "nodes": 3
+      },
+      {
+        "id": "color-contrast",
+        "nodes": 10
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "theme": "dark",
+    "state": "list",
+    "passes": 29,
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          [
+            "#client-filters-status"
+          ],
+          [
+            "button[aria-label=\"Ordenar por Nombre\"]"
+          ],
+          [
+            "button[aria-label=\"Ordenar por Correo\"]"
+          ],
+          [
+            "tr:nth-child(1) > td:nth-child(1)"
+          ],
+          [
+            "tr:nth-child(1) > td:nth-child(2)"
+          ],
+          [
+            "tr:nth-child(1) > td:nth-child(3)"
+          ],
+          [
+            "tr:nth-child(2) > td:nth-child(1)"
+          ],
+          [
+            "tr:nth-child(2) > td:nth-child(2)"
+          ],
+          [
+            "tr:nth-child(2) > td:nth-child(3)"
+          ],
+          [
+            "tr:nth-child(3) > td:nth-child(1)"
+          ],
+          [
+            "tr:nth-child(3) > td:nth-child(2)"
+          ],
+          [
+            "tr:nth-child(3) > td:nth-child(3)"
+          ],
+          [
+            "tr:nth-child(4) > td:nth-child(1)"
+          ],
+          [
+            "tr:nth-child(4) > td:nth-child(2)"
+          ],
+          [
+            "tr:nth-child(4) > td:nth-child(3)"
+          ],
+          [
+            "tr:nth-child(5) > td:nth-child(1)"
+          ],
+          [
+            "tr:nth-child(5) > td:nth-child(2)"
+          ],
+          [
+            "tr:nth-child(5) > td:nth-child(3)"
+          ]
+        ]
+      }
+    ],
+    "incomplete": [
+      {
+        "id": "aria-allowed-attr",
+        "nodes": 1
+      },
+      {
+        "id": "color-contrast",
+        "nodes": 2
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "theme": "dark",
+    "state": "create-dialog",
+    "passes": 22,
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-hidden-focus",
+        "nodes": 3
+      },
+      {
+        "id": "color-contrast",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "width": 1280,
+    "theme": "light",
+    "state": "list",
+    "passes": 30,
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          [
+            "strong"
+          ],
+          [
+            ".h-8"
+          ]
+        ]
+      }
+    ],
+    "incomplete": [
+      {
+        "id": "aria-allowed-attr",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "width": 1280,
+    "theme": "light",
+    "state": "create-dialog",
+    "passes": 23,
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-hidden-focus",
+        "nodes": 3
+      },
+      {
+        "id": "color-contrast",
+        "nodes": 3
+      }
+    ]
+  },
+  {
+    "width": 1280,
+    "theme": "dark",
+    "state": "list",
+    "passes": 30,
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          [
+            "#client-filters-status"
+          ],
+          [
+            "button[aria-label=\"Ordenar por Nombre\"]"
+          ],
+          [
+            "button[aria-label=\"Ordenar por Correo\"]"
+          ],
+          [
+            "tr:nth-child(1) > td:nth-child(1)"
+          ],
+          [
+            "tr:nth-child(1) > td:nth-child(2)"
+          ],
+          [
+            "tr:nth-child(1) > td:nth-child(3)"
+          ],
+          [
+            "button[aria-label=\"Acciones de Ana\"]"
+          ],
+          [
+            "tr:nth-child(2) > td:nth-child(1)"
+          ],
+          [
+            "tr:nth-child(2) > td:nth-child(2)"
+          ],
+          [
+            "tr:nth-child(2) > td:nth-child(3)"
+          ],
+          [
+            "button[aria-label=\"Acciones de Bruno\"]"
+          ],
+          [
+            "tr:nth-child(3) > td:nth-child(1)"
+          ],
+          [
+            "tr:nth-child(3) > td:nth-child(2)"
+          ],
+          [
+            "tr:nth-child(3) > td:nth-child(3)"
+          ],
+          [
+            "button[aria-label=\"Acciones de Camila\"]"
+          ],
+          [
+            "tr:nth-child(4) > td:nth-child(1)"
+          ],
+          [
+            "tr:nth-child(4) > td:nth-child(2)"
+          ],
+          [
+            "tr:nth-child(4) > td:nth-child(3)"
+          ],
+          [
+            "button[aria-label=\"Acciones de Diego\"]"
+          ],
+          [
+            "tr:nth-child(5) > td:nth-child(1)"
+          ],
+          [
+            "tr:nth-child(5) > td:nth-child(2)"
+          ],
+          [
+            "tr:nth-child(5) > td:nth-child(3)"
+          ],
+          [
+            "button[aria-label=\"Acciones de Elena\"]"
+          ]
+        ]
+      }
+    ],
+    "incomplete": [
+      {
+        "id": "aria-allowed-attr",
+        "nodes": 1
+      },
+      {
+        "id": "color-contrast",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "width": 1280,
+    "theme": "dark",
+    "state": "create-dialog",
+    "passes": 23,
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-hidden-focus",
+        "nodes": 3
+      },
+      {
+        "id": "color-contrast",
+        "nodes": 3
+      }
+    ]
+  }
+]

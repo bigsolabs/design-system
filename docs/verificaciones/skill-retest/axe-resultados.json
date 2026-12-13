@@ -1,0 +1,756 @@
+[
+  {
+    "width": 375,
+    "theme": "light",
+    "state": "lista",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              "th:nth-child(4)"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+          },
+          {
+            "target": [
+              "button[aria-label=\"Acciones de Cliente 01\"]"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+          },
+          {
+            "target": [
+              "button[aria-label=\"Acciones de Cliente 02\"]"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+          },
+          {
+            "target": [
+              "button[aria-label=\"Acciones de Cliente 03\"]"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+          },
+          {
+            "target": [
+              "button[aria-label=\"Acciones de Cliente 04\"]"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+          },
+          {
+            "target": [
+              "button[aria-label=\"Acciones de Cliente 05\"]"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "width": 375,
+    "theme": "light",
+    "state": "id",
+    "antes": "1",
+    "despues": "1",
+    "pass": true
+  },
+  {
+    "width": 375,
+    "theme": "light",
+    "state": "formulario-invalido",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-hidden-focus",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              "starter-admin"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          },
+          {
+            "target": [
+              ".cdk-visually-hidden.cdk-focus-trap-anchor[aria-hidden=\"true\"]:nth-child(1)"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          },
+          {
+            "target": [
+              ".cdk-visually-hidden.cdk-focus-trap-anchor[aria-hidden=\"true\"]:nth-child(3)"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              "tr:nth-child(1) > td:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+          },
+          {
+            "target": [
+              "tr:nth-child(2) > td:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+          },
+          {
+            "target": [
+              "tr:nth-child(3) > td:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+          },
+          {
+            "target": [
+              "tr:nth-child(4) > td:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+          },
+          {
+            "target": [
+              "tr:nth-child(5) > td:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "width": 375,
+    "theme": "light",
+    "state": "confirmacion",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-hidden-focus",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              "starter-admin"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          },
+          {
+            "target": [
+              ".cdk-visually-hidden.cdk-focus-trap-anchor[aria-hidden=\"true\"]:nth-child(1)"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          },
+          {
+            "target": [
+              ".cdk-visually-hidden.cdk-focus-trap-anchor[aria-hidden=\"true\"]:nth-child(3)"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              "tr:nth-child(1) > td:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+          },
+          {
+            "target": [
+              "tr:nth-child(2) > td:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+          },
+          {
+            "target": [
+              "tr:nth-child(3) > td:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+          },
+          {
+            "target": [
+              "tr:nth-child(4) > td:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+          },
+          {
+            "target": [
+              "tr:nth-child(5) > td:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "width": 375,
+    "theme": "light",
+    "state": "sin-resultados",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "width": 375,
+    "theme": "light",
+    "state": "carga",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "width": 375,
+    "theme": "light",
+    "state": "error",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "width": 375,
+    "theme": "light",
+    "state": "vacio",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "width": 375,
+    "theme": "dark",
+    "state": "lista",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              "th:nth-child(4)"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+          },
+          {
+            "target": [
+              "button[aria-label=\"Acciones de Cliente 01\"]"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+          },
+          {
+            "target": [
+              "button[aria-label=\"Acciones de Cliente 02\"]"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+          },
+          {
+            "target": [
+              "button[aria-label=\"Acciones de Cliente 03\"]"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+          },
+          {
+            "target": [
+              "button[aria-label=\"Acciones de Cliente 04\"]"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+          },
+          {
+            "target": [
+              "button[aria-label=\"Acciones de Cliente 05\"]"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "width": 375,
+    "theme": "dark",
+    "state": "id",
+    "antes": "1",
+    "despues": "1",
+    "pass": true
+  },
+  {
+    "width": 375,
+    "theme": "dark",
+    "state": "formulario-invalido",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-hidden-focus",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              "starter-admin"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          },
+          {
+            "target": [
+              ".cdk-visually-hidden.cdk-focus-trap-anchor[aria-hidden=\"true\"]:nth-child(1)"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          },
+          {
+            "target": [
+              ".cdk-visually-hidden.cdk-focus-trap-anchor[aria-hidden=\"true\"]:nth-child(3)"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              "tr:nth-child(1) > td:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+          },
+          {
+            "target": [
+              "tr:nth-child(2) > td:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+          },
+          {
+            "target": [
+              "tr:nth-child(3) > td:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+          },
+          {
+            "target": [
+              "tr:nth-child(4) > td:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+          },
+          {
+            "target": [
+              "tr:nth-child(5) > td:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "width": 375,
+    "theme": "dark",
+    "state": "confirmacion",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-hidden-focus",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              "starter-admin"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          },
+          {
+            "target": [
+              ".cdk-visually-hidden.cdk-focus-trap-anchor[aria-hidden=\"true\"]:nth-child(1)"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          },
+          {
+            "target": [
+              ".cdk-visually-hidden.cdk-focus-trap-anchor[aria-hidden=\"true\"]:nth-child(3)"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              "tr:nth-child(1) > td:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+          },
+          {
+            "target": [
+              "tr:nth-child(2) > td:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+          },
+          {
+            "target": [
+              "tr:nth-child(3) > td:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+          },
+          {
+            "target": [
+              "tr:nth-child(4) > td:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+          },
+          {
+            "target": [
+              "tr:nth-child(5) > td:nth-child(1)"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "width": 375,
+    "theme": "dark",
+    "state": "sin-resultados",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "width": 375,
+    "theme": "dark",
+    "state": "carga",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "width": 375,
+    "theme": "dark",
+    "state": "error",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "width": 375,
+    "theme": "dark",
+    "state": "vacio",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "width": 1440,
+    "theme": "light",
+    "state": "lista",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "width": 1440,
+    "theme": "light",
+    "state": "id",
+    "antes": "1",
+    "despues": "1",
+    "pass": true
+  },
+  {
+    "width": 1440,
+    "theme": "light",
+    "state": "formulario-invalido",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-hidden-focus",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              "starter-admin"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          },
+          {
+            "target": [
+              ".cdk-visually-hidden.cdk-focus-trap-anchor[aria-hidden=\"true\"]:nth-child(1)"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          },
+          {
+            "target": [
+              ".cdk-visually-hidden.cdk-focus-trap-anchor[aria-hidden=\"true\"]:nth-child(3)"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              "span[bigsoadminbrand=\"\"]"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          },
+          {
+            "target": [
+              ".h-8"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          },
+          {
+            "target": [
+              "a > span"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "theme": "light",
+    "state": "confirmacion",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-hidden-focus",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              "starter-admin"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          },
+          {
+            "target": [
+              ".cdk-visually-hidden.cdk-focus-trap-anchor[aria-hidden=\"true\"]:nth-child(1)"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          },
+          {
+            "target": [
+              ".cdk-visually-hidden.cdk-focus-trap-anchor[aria-hidden=\"true\"]:nth-child(3)"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              "span[bigsoadminbrand=\"\"]"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          },
+          {
+            "target": [
+              ".h-8"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          },
+          {
+            "target": [
+              "a > span"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "theme": "light",
+    "state": "sin-resultados",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "width": 1440,
+    "theme": "light",
+    "state": "carga",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "width": 1440,
+    "theme": "light",
+    "state": "error",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "width": 1440,
+    "theme": "light",
+    "state": "vacio",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "width": 1440,
+    "theme": "dark",
+    "state": "lista",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "width": 1440,
+    "theme": "dark",
+    "state": "id",
+    "antes": "1",
+    "despues": "1",
+    "pass": true
+  },
+  {
+    "width": 1440,
+    "theme": "dark",
+    "state": "formulario-invalido",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-hidden-focus",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              "starter-admin"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          },
+          {
+            "target": [
+              ".cdk-visually-hidden.cdk-focus-trap-anchor[aria-hidden=\"true\"]:nth-child(1)"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          },
+          {
+            "target": [
+              ".cdk-visually-hidden.cdk-focus-trap-anchor[aria-hidden=\"true\"]:nth-child(3)"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              "span[bigsoadminbrand=\"\"]"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          },
+          {
+            "target": [
+              ".h-8"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          },
+          {
+            "target": [
+              "a > span"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "theme": "dark",
+    "state": "confirmacion",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-hidden-focus",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              "starter-admin"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          },
+          {
+            "target": [
+              ".cdk-visually-hidden.cdk-focus-trap-anchor[aria-hidden=\"true\"]:nth-child(1)"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          },
+          {
+            "target": [
+              ".cdk-visually-hidden.cdk-focus-trap-anchor[aria-hidden=\"true\"]:nth-child(3)"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              "span[bigsoadminbrand=\"\"]"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          },
+          {
+            "target": [
+              ".h-8"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          },
+          {
+            "target": [
+              "a > span"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "width": 1440,
+    "theme": "dark",
+    "state": "sin-resultados",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "width": 1440,
+    "theme": "dark",
+    "state": "carga",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "width": 1440,
+    "theme": "dark",
+    "state": "error",
+    "violations": [],
+    "incomplete": []
+  },
+  {
+    "width": 1440,
+    "theme": "dark",
+    "state": "vacio",
+    "violations": [],
+    "incomplete": []
+  }
+]

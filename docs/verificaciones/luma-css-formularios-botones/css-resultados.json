@@ -1,0 +1,49 @@
+{
+  "buildWarnings": 0,
+  "cases": [
+    {
+      "dir": "ltr",
+      "theme": "light",
+      "tooltipKeyboard": true,
+      "escape": true,
+      "style": {
+        "background": "rgb(15, 23, 42)",
+        "animationName": "enter"
+      },
+      "errors": []
+    },
+    {
+      "dir": "ltr",
+      "theme": "dark",
+      "tooltipKeyboard": true,
+      "escape": true,
+      "style": {
+        "background": "rgb(248, 250, 252)",
+        "animationName": "enter"
+      },
+      "errors": []
+    },
+    {
+      "dir": "rtl",
+      "theme": "light",
+      "tooltipKeyboard": true,
+      "escape": true,
+      "style": {
+        "background": "rgb(15, 23, 42)",
+        "animationName": "enter"
+      },
+      "errors": []
+    },
+    {
+      "dir": "rtl",
+      "theme": "dark",
+      "tooltipKeyboard": true,
+      "escape": true,
+      "style": {
+        "background": "rgb(248, 250, 252)",
+        "animationName": "enter"
+      },
+      "errors": []
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+
+> ensayo-agente-p0@0.0.0 build
+> ng build
+
+❯ Building...
+✔ Building...
+Initial chunk files   | Names         |  Raw size | Estimated transfer size
+main-GA6PLDAS.js      | main          | 590.01 kB |               143.56 kB
+styles-TU2DNLW3.css   | styles        | 106.14 kB |                14.64 kB
+polyfills-5CFQRCPP.js | polyfills     |  34.59 kB |                11.33 kB
+
+                      | Initial total | 730.73 kB |               169.54 kB
+
+Application bundle generation complete. [1.811 seconds] - 2026-12-12T04:27:37.927Z
+
+Output location: /private/tmp/bigso-skill-retest/dist/admin-starter
+

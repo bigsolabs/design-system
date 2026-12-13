@@ -1,0 +1,45 @@
+
+> bigso-ui-luma-p0-consumer@0.0.0 build
+> ng build
+
+❯ Building...
+✔ Building...
+Initial chunk files   | Names         |  Raw size | Estimated transfer size
+main-FCZEORGB.js      | main          | 607.25 kB |               145.16 kB
+styles-7LZSVGVL.css   | styles        | 105.20 kB |                14.48 kB
+polyfills-5CFQRCPP.js | polyfills     |  34.59 kB |                11.33 kB
+
+                      | Initial total | 747.04 kB |               170.98 kB
+
+Application bundle generation complete. [3.232 seconds] - 2026-12-11T23:54:45.234Z
+
+▲ [WARNING] Unexpected "*" [css-syntax-error]
+
+    src/styles.css:1956:101:
+      1956 │ ...[data-side="left"]:where(:dir(ltr), [dir="ltr"], [dir="ltr"]*) {
+           ╵                                                                ^
+
+
+▲ [WARNING] Unexpected "*" [css-syntax-error]
+
+    src/styles.css:1959:101:
+      1959 │ ...[data-side="left"]:where(:dir(rtl), [dir="rtl"], [dir="rtl"]*) {
+           ╵                                                                ^
+
+
+▲ [WARNING] Unexpected "*" [css-syntax-error]
+
+    src/styles.css:1984:105:
+      1984 │ ...data-side="right"]:where(:dir(ltr), [dir="ltr"], [dir="ltr"]*) {
+           ╵                                                                ^
+
+
+▲ [WARNING] Unexpected "*" [css-syntax-error]
+
+    src/styles.css:1987:105:
+      1987 │ ...data-side="right"]:where(:dir(rtl), [dir="rtl"], [dir="rtl"]*) {
+           ╵                                                                ^
+
+
+Output location: /private/tmp/bigso-luma-p0-completo/consumidor/dist/admin-starter
+

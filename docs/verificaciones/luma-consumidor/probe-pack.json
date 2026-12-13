@@ -1,0 +1,41 @@
+[
+  {
+    "id": "@bigso/luma-probe@0.0.0-probe",
+    "name": "@bigso/luma-probe",
+    "version": "0.0.0-probe",
+    "size": 16039,
+    "unpackedSize": 83162,
+    "shasum": "7d0a1d7824bca98a52e6b3668ca8fa3a57c73088",
+    "integrity": "sha512-a+dnL91v/Z5AA3pcbkuvNwtGxian01Fl0NFXb9uhralbHr4fwuj1O0oafU5D9u7I7v2+hP1nwHEM5+Yjda2NuA==",
+    "filename": "bigso-luma-probe-0.0.0-probe.tgz",
+    "files": [
+      {
+        "path": "LICENSE.md",
+        "size": 1078,
+        "mode": 420
+      },
+      {
+        "path": "fesm2022/bigso-luma-probe.mjs",
+        "size": 32618,
+        "mode": 420
+      },
+      {
+        "path": "fesm2022/bigso-luma-probe.mjs.map",
+        "size": 38392,
+        "mode": 420
+      },
+      {
+        "path": "package.json",
+        "size": 784,
+        "mode": 420
+      },
+      {
+        "path": "types/bigso-luma-probe.d.ts",
+        "size": 10290,
+        "mode": 420
+      }
+    ],
+    "entryCount": 5,
+    "bundled": []
+  }
+]

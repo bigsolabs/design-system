@@ -1,0 +1,36 @@
+[
+  {
+    "id": "@bigso/tokens@0.0.0-local",
+    "name": "@bigso/tokens",
+    "version": "0.0.0-local",
+    "size": 4018,
+    "unpackedSize": 19247,
+    "shasum": "157ec3855f51cd97fba7aa8664cce93561540a6c",
+    "integrity": "sha512-CWWSubSYQ5Lk1JNl+ffCvpfDDnYkXJXkHayyQcBSklCxcW5PQ19jdn3MmWj1uE7eOzNzcFAL1V7uaCqEioeThg==",
+    "filename": "bigso-tokens-0.0.0-local.tgz",
+    "files": [
+      {
+        "path": "CHANGELOG.md",
+        "size": 399,
+        "mode": 420
+      },
+      {
+        "path": "README.md",
+        "size": 1010,
+        "mode": 420
+      },
+      {
+        "path": "dist/tokens.css",
+        "size": 17246,
+        "mode": 420
+      },
+      {
+        "path": "package.json",
+        "size": 592,
+        "mode": 420
+      }
+    ],
+    "entryCount": 4,
+    "bundled": []
+  }
+]

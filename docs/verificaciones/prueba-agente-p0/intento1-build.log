@@ -1,0 +1,17 @@
+
+> ensayo-agente-p0@0.0.0 build
+> ng build
+
+❯ Building...
+✔ Building...
+Initial chunk files   | Names         |  Raw size | Estimated transfer size
+main-LZNXO2PG.js      | main          | 577.62 kB |               141.46 kB
+styles-TU2DNLW3.css   | styles        | 106.14 kB |                14.64 kB
+polyfills-5CFQRCPP.js | polyfills     |  34.59 kB |                11.33 kB
+
+                      | Initial total | 718.34 kB |               167.44 kB
+
+Application bundle generation complete. [2.266 seconds] - 2026-12-12T04:15:22.348Z
+
+Output location: /private/tmp/bigso-prueba-agente/dist/admin-starter
+

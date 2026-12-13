@@ -18,11 +18,15 @@ El componente propio elegido para la prueba es el **sidebar de navegación del p
 
 El usuario aceptó el MVP y eligió el sidebar el 2026-12-06.
 
+### Addendum: excepción posterior del piloto
+
+ADR-0020, aceptado el 2026-12-06, modifica parcialmente el criterio del sidebar propio para `mi-bigso-frontend`: el sidebar y el encabezado se trasladan a `@bigso/ui` como componentes **Piloto**. El objetivo del MVP de demostrar la composición del producto con fundamentos compartidos se conserva; páginas, rutas, permisos, datos y composición de pantallas siguen perteneciendo al piloto. La opción general de componentes propios continúa vigente para los demás productos.
+
 ## Criterios de aceptación
 
 - Los tokens y temas generados corresponden al contrato normativo de `brand`; los tokens y componentes de `@bigso/ui` funcionan en claro y oscuro (ADR-0013). No se exige que el piloto ni otro producto implemente selector, persistencia o adopción global de dark mode.
 - La integración permite que el piloto use componentes compartidos y mantenga componentes propios según las reglas de ownership.
-- El sidebar de navegación del portal se mantiene como componente propio del piloto, usa los fundamentos acordados y puede evolucionar sin esperar un release de Bigso UI.
+- Criterio original, modificado para el piloto por ADR-0020: el sidebar de navegación usa los fundamentos acordados. En `mi-bigso-frontend` se consume desde `@bigso/ui`; en otros productos puede permanecer propio.
 - El menú de perfil conserva su comportamiento observable requerido en el piloto, incluidos los flujos de tenant pendiente y alcance de logout.
 - El import de `mi-bigso-frontend` apunta a la nueva biblioteca. Los demás consumidores permanecen sin cambios en este incremento.
 - Se documentan instalación/uso, ownership y límites conocidos del piloto.
@@ -30,4 +34,4 @@ El usuario aceptó el MVP y eligió el sidebar el 2026-12-06.
 
 ## Decisiones ejecutivas pendientes
 
-ADR-0004 resuelve la identidad para la prueba local: `@bigso/ui` como nombre candidato y consumo desde un tarball local. La publicación y la reserva del nombre siguen pendientes de verificación y autorización ejecutiva específica, según ADR-0004.
+ADR-0004 resuelve la identidad para la prueba local: `@bigso/ui` como nombre candidato y consumo desde un tarball local. `npm view @bigso/ui name version --json` devolvió `E404 Not Found` en el registro público el 2026-12-06; esto no reserva el nombre. Publicación y deprecación requieren autorización ejecutiva específica.

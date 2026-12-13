@@ -1,0 +1,137 @@
+[WebServer] (node:37370) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] Prebundling has been configured but will not be used because scripts optimization is enabled.
+[WebServer] Hot Module Replacement (HMR) is disabled because the 'outputHashing' option is set to 'all'. HMR is incompatible with this setting.
+[WebServer] (node:37370) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 21 tests using 2 workers
+
+(node:37399) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:37400) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   2 tests-e2e/portal.spec.ts:32:1 › renders only navigation authorized by effective permissions (382ms)
+  ✓   3 tests-e2e/portal.spec.ts:40:1 › empty module state exposes its live status region (196ms)
+  ✘   4 tests-e2e/portal.spec.ts:53:1 › status, panel and card use semantic states and theme tokens (201ms)
+(node:37420) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 tests-e2e/referencia-acceso.spec.ts:3:2 › cuatro vistas de acceso en 1440 (1.3s)
+  ✓   5 tests-e2e/portal.spec.ts:111:1 › notice exposes API failures as assertive alerts (202ms)
+  ✓   7 tests-e2e/portal.spec.ts:124:1 › badge for a protected role remains a passive label (188ms)
+  ✓   6 tests-e2e/referencia-acceso.spec.ts:3:2 › cuatro vistas de acceso en 375 (981ms)
+  ✓   8 tests-e2e/portal.spec.ts:143:1 › sidebar drawer traps focus and restores it when closed with Escape (1.1s)
+  ✓   9 tests-e2e/referencia-tablas.spec.ts:3:3 › tablas seleccionan, ordenan y paginan en 1440 (496ms)
+  ✓  11 tests-e2e/referencia-tablas.spec.ts:3:3 › tablas seleccionan, ordenan y paginan en 375 (484ms)
+  ✘  10 tests-e2e/portal.spec.ts:169:1 › profile menu trigger name includes its visible avatar initials (5.1s)
+(node:37434) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✘  12 tests-e2e/portal.spec.ts:178:1 › sends only a tenant selected from authenticated context (30.0s)
+(node:37483) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  13 tests-e2e/portal.spec.ts:188:1 › application launcher uses canonical v1 metadata and tenant hint (284ms)
+  ✘  14 tests-e2e/portal.spec.ts:212:1 › refreshes the active application inventory after another app changes tenant (25.9s)
+
+
+  1) tests-e2e/portal.spec.ts:53:1 › status, panel and card use semantic states and theme tokens ───
+
+    Error: expect(received).toBe(expected) // Object.is equality
+
+    Expected: "16px"
+    Received: "41.6px"
+
+       99 |   expect(light.panelBackground).toBe(light.surface);
+      100 |   expect(light.cardBackground).toBe(light.surface);
+    > 101 |   expect(light.panelRadius).toBe(light.maiaCardRadius);
+          |                             ^
+      102 |   expect(light.cardBlockPadding).toBe('24px');
+      103 |
+      104 |   await page.evaluate(() => document.documentElement.classList.add('dark'));
+        at /private/tmp/bigso-compatibilidad-p0/mi-bigso-frontend/tests-e2e/portal.spec.ts:101:29
+
+    Error Context: test-results/portal-status-panel-and-ca-15ff2-tic-states-and-theme-tokens/error-context.md
+
+  2) tests-e2e/portal.spec.ts:169:1 › profile menu trigger name includes its visible avatar initials 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByRole('button', { name: 'Abrir menú de perfil de Ada Admin, AA' })
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByRole('button', { name: 'Abrir menú de perfil de Ada Admin, AA' }) with timeout 5000ms
+      - waiting for getByRole('button', { name: 'Abrir menú de perfil de Ada Admin, AA' })
+
+
+      170 |   await page.goto('/portal');
+      171 |   const trigger = page.getByRole('button', { name: 'Abrir menú de perfil de Ada Admin, AA' });
+    > 172 |   await expect(trigger).toBeVisible();
+          |                         ^
+      173 |   await expect(trigger).toContainText('AA');
+      174 |   await trigger.click();
+      175 |   await expect(page.getByRole('button', { name: 'Cerrar menú de perfil de Ada Admin, AA' })).toBeVisible();
+        at /private/tmp/bigso-compatibilidad-p0/mi-bigso-frontend/tests-e2e/portal.spec.ts:172:25
+
+    Error Context: test-results/portal-profile-menu-trigge-e3624-its-visible-avatar-initials/error-context.md
+
+  3) tests-e2e/portal.spec.ts:178:1 › sends only a tenant selected from authenticated context ──────
+
+    Test timeout of 30000ms exceeded.
+
+    Error: page.waitForRequest: Test timeout of 30000ms exceeded.
+
+      177 |
+      178 | test('sends only a tenant selected from authenticated context', async ({ page }) => {
+    > 179 |   const switched = page.waitForRequest((request) => request.url().endsWith('/api/auth/tenant-context') && request.method() === 'POST');
+          |                         ^
+      180 |   await page.route('**/api/auth/tenant-context', (route) => route.fulfill({ json: { success: true } }));
+      181 |   await page.goto('/portal');
+      182 |   await page.getByRole('button', { name: 'Abrir menú de perfil de Ada Admin, AA' }).click();
+        at /private/tmp/bigso-compatibilidad-p0/mi-bigso-frontend/tests-e2e/portal.spec.ts:179:25
+
+    Error: locator.click: Test timeout of 30000ms exceeded.
+    Call log:
+      - waiting for getByRole('button', { name: 'Abrir menú de perfil de Ada Admin, AA' })
+
+
+      180 |   await page.route('**/api/auth/tenant-context', (route) => route.fulfill({ json: { success: true } }));
+      181 |   await page.goto('/portal');
+    > 182 |   await page.getByRole('button', { name: 'Abrir menú de perfil de Ada Admin, AA' }).click();
+          |                                                                                     ^
+      183 |   await page.getByRole('button', { name: /Tenant A/ }).click();
+      184 |   await page.getByRole('button', { name: /Tenant B/ }).click();
+      185 |   expect((await switched).postDataJSON()).toEqual({ tenantId: '7615ba1e-73ee-4c6c-a689-2a8359253988' });
+        at /private/tmp/bigso-compatibilidad-p0/mi-bigso-frontend/tests-e2e/portal.spec.ts:182:85
+
+    Error Context: test-results/portal-sends-only-a-tenant-aa5c7--from-authenticated-context/error-context.md
+
+  4) tests-e2e/portal.spec.ts:212:1 › refreshes the active application inventory after another app changes tenant 
+
+    Test was interrupted.
+
+    Error: locator.click: Test ended.
+    Call log:
+      - waiting for getByRole('button', { name: 'Abrir menú de perfil de Ada Admin, AA' })
+
+
+      229 |
+      230 |   await page.goto('/portal');
+    > 231 |   await page.getByRole('button', { name: 'Abrir menú de perfil de Ada Admin, AA' }).click();
+          |                                                                                     ^
+      232 |   await expect(page.getByText('Conectado en 2 aplicaciones')).toBeVisible();
+      233 |
+      234 |   activeApplications = [
+        at /private/tmp/bigso-compatibilidad-p0/mi-bigso-frontend/tests-e2e/portal.spec.ts:231:85
+
+    Error Context: test-results/portal-refreshes-the-activ-d1e01--another-app-changes-tenant/error-context.md
+
+  3 failed
+    tests-e2e/portal.spec.ts:53:1 › status, panel and card use semantic states and theme tokens ────
+    tests-e2e/portal.spec.ts:169:1 › profile menu trigger name includes its visible avatar initials 
+    tests-e2e/portal.spec.ts:178:1 › sends only a tenant selected from authenticated context ───────
+  1 interrupted
+    tests-e2e/portal.spec.ts:212:1 › refreshes the active application inventory after another app changes tenant 
+  7 did not run
+  10 passed (1.2m)

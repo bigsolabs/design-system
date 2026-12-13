@@ -1,0 +1,130 @@
+[
+  {
+    "width": 390,
+    "theme": "light",
+    "state": "list",
+    "passes": 29,
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-allowed-attr",
+        "nodes": 1
+      },
+      {
+        "id": "color-contrast",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "theme": "light",
+    "state": "create-dialog",
+    "passes": 22,
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-hidden-focus",
+        "nodes": 3
+      },
+      {
+        "id": "color-contrast",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "theme": "dark",
+    "state": "list",
+    "passes": 29,
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-allowed-attr",
+        "nodes": 1
+      },
+      {
+        "id": "color-contrast",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "theme": "dark",
+    "state": "create-dialog",
+    "passes": 22,
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-hidden-focus",
+        "nodes": 3
+      },
+      {
+        "id": "color-contrast",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "width": 1280,
+    "theme": "light",
+    "state": "list",
+    "passes": 30,
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-allowed-attr",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "width": 1280,
+    "theme": "light",
+    "state": "create-dialog",
+    "passes": 23,
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-hidden-focus",
+        "nodes": 3
+      },
+      {
+        "id": "color-contrast",
+        "nodes": 3
+      }
+    ]
+  },
+  {
+    "width": 1280,
+    "theme": "dark",
+    "state": "list",
+    "passes": 30,
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-allowed-attr",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "width": 1280,
+    "theme": "dark",
+    "state": "create-dialog",
+    "passes": 23,
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-hidden-focus",
+        "nodes": 3
+      },
+      {
+        "id": "color-contrast",
+        "nodes": 3
+      }
+    ]
+  }
+]

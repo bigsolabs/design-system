@@ -1,0 +1,37 @@
+@import "tailwindcss";
+@import "@spartan-ng/brain/hlm-tailwind-preset.css";
+@import "@bigso/tokens/tokens.css";
+@source "../node_modules/@bigso/ui/dist/fesm2022";
+
+@theme inline {
+  --color-background: var(--color-surface-canvas);
+  --color-foreground: var(--color-ink);
+  --color-card: var(--color-surface);
+  --color-card-foreground: var(--color-ink);
+  --color-popover: var(--color-surface);
+  --color-popover-foreground: var(--color-ink);
+  --color-primary: var(--color-brand);
+  --color-primary-foreground: var(--color-brand-action-foreground);
+  --color-secondary: var(--color-badge-default-surface);
+  --color-secondary-foreground: var(--color-badge-default-text);
+  --color-muted: var(--color-surface-canvas);
+  --color-muted-foreground: var(--color-body);
+  --color-accent: var(--color-brand-surface);
+  --color-accent-foreground: var(--color-badge-brand-text);
+  --color-destructive: var(--color-feedback-error-text);
+  --color-destructive-foreground: var(--color-brand-action-foreground);
+  --color-input: var(--color-border-hover);
+  --color-ring: var(--color-brand-ring);
+  --color-sidebar: var(--color-sidebar-surface);
+  --color-sidebar-primary: var(--color-sidebar-active-surface);
+  --color-sidebar-primary-foreground: var(--color-sidebar-foreground);
+  --color-sidebar-accent: var(--color-sidebar-active-surface);
+  --color-sidebar-accent-foreground: var(--color-sidebar-foreground);
+  --color-sidebar-border: var(--color-sidebar-separator);
+  --color-sidebar-ring: var(--color-sidebar-focus);
+}
+
+body { background: var(--color-surface-canvas); color: var(--color-ink); }
+.collection { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-md); min-inline-size: 0; }
+.scenario-actions { display: flex; flex-wrap: wrap; gap: var(--space-xs); }
+summary { min-block-size: var(--target-min-size, var(--space-12)); cursor: pointer; }

@@ -1,0 +1,48 @@
+npm warn ERESOLVE overriding peer dependency
+npm warn While resolving: @bigso/ui@0.0.0-local
+npm warn Found: @bigso/tokens@undefined
+npm warn node_modules/@bigso/tokens
+npm warn   peer @bigso/tokens@"0.0.0-local" from the root project
+npm warn
+npm warn Could not resolve dependency:
+npm warn peer @bigso/tokens@"0.0.0-local" from the root project
+npm error code ERESOLVE
+npm error ERESOLVE could not resolve
+npm error
+npm error While resolving: @angular/cdk@22.3.0
+npm error Found: @angular/core@22.3.0
+npm error node_modules/@angular/core
+npm error   dev @angular/core@"22.3.0" from the root project
+npm error   peer @angular/core@"^22.0.0 || ^23.0.0" from @angular/cdk@22.3.0
+npm error   node_modules/@angular/cdk
+npm error     dev @angular/cdk@"22.3.0" from the root project
+npm error     peer @angular/cdk@">=21.0.0 <23.0.0" from @spartan-ng/brain@1.11.2
+npm error     node_modules/@spartan-ng/brain
+npm error       dev @spartan-ng/brain@"1.11.2" from the root project
+npm error   8 more (@angular/common, @angular/forms, @angular/router, ...)
+npm error
+npm error Could not resolve dependency:
+npm error peer @angular/platform-browser@"^22.0.0 || ^23.0.0" from @angular/cdk@22.3.0
+npm error node_modules/@angular/cdk
+npm error   dev @angular/cdk@"22.3.0" from the root project
+npm error   peer @angular/cdk@">=21.0.0 <23.0.0" from @spartan-ng/brain@1.11.2
+npm error   node_modules/@spartan-ng/brain
+npm error     dev @spartan-ng/brain@"1.11.2" from the root project
+npm error
+npm error Conflicting peer dependency: @angular/core@22.3.3
+npm error node_modules/@angular/core
+npm error   peer @angular/core@"22.3.3" from @angular/platform-browser@22.3.3
+npm error   node_modules/@angular/platform-browser
+npm error     peer @angular/platform-browser@"^22.0.0 || ^23.0.0" from @angular/cdk@22.3.0
+npm error     node_modules/@angular/cdk
+npm error       dev @angular/cdk@"22.3.0" from the root project
+npm error       1 more (@spartan-ng/brain)
+npm error
+npm error Fix the upstream dependency conflict, or retry
+npm error this command with --force or --legacy-peer-deps
+npm error to accept an incorrect (and potentially broken) dependency resolution.
+npm error
+npm error
+npm error For a full report see:
+npm error /tmp/bigso-pilot-npm-cache/_logs/2026-12-12T04_38_00_787Z-eresolve-report.txt
+npm error A complete log of this run can be found in: /tmp/bigso-pilot-npm-cache/_logs/2026-12-12T04_38_00_787Z-debug-0.log

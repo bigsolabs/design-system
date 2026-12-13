@@ -1,0 +1,90 @@
+[
+  {
+    "file": "forms-resultados.json",
+    "sha256": "ef4fffea4e4a735be51b89b3eef77b0784b9c26e8118961d5b40a4955c588c51"
+  },
+  {
+    "file": "css.spec.cjs",
+    "sha256": "6f2993104671e57607545887f7e56cd71f6585dc8d998463bff3a46c2f490eeb"
+  },
+  {
+    "file": "forms-final-1440-light.png",
+    "sha256": "3664a185760c526d499279670398f0014a523b3dcfd6e42bccd53039fdecfbc9"
+  },
+  {
+    "file": "buttons-resultados.json",
+    "sha256": "2d096a926090b6d4bd47e8b5714a5115b8ecda4efee05ba1264d183474f070d1"
+  },
+  {
+    "file": "forms.spec.cjs",
+    "sha256": "0664ee96253b911811820ae7aab9fe1f9edb799caca441185fa24a7bb64c0a75"
+  },
+  {
+    "file": "css-resultados.json",
+    "sha256": "e4e0f29d9d482e7f3b3620df63b3b3482311da1105eca15ba70338b9813bb415"
+  },
+  {
+    "file": "buttons.spec.cjs",
+    "sha256": "e8dbac8d2e01657baa3fd45affca758f9d1cce74938496be4dc9acde9b645bdb"
+  },
+  {
+    "file": "forms-error-375-dark.png",
+    "sha256": "897e2b30b9dc3d1a8e82baf638d8ae74bcff1654802b09824e529ac6923ae5c3"
+  },
+  {
+    "file": "buttons-1440-light.png",
+    "sha256": "5095185d968fc6f994d96b85ba3eb0ec3b0462770ac661ef85d7df7137dd0faf"
+  },
+  {
+    "file": "forms-tests.log",
+    "sha256": "bbf1824db7548e821f9d9313d257e65d647176c5b2b37928c719f460d3c3da62"
+  },
+  {
+    "file": "tooltip-ltr-light.png",
+    "sha256": "c81a0ede8d17d95a5620a19a899c5139d2820438da6ecedc9f8d8268541f20c7"
+  },
+  {
+    "file": "ci-buttons.log",
+    "sha256": "c9f51eec18257efbd7686167f480f3f933e6ecd547443205a9baf39095823907"
+  },
+  {
+    "file": "buttons-375-dark.png",
+    "sha256": "77d30f4432a3a393518e59bfd65f8d762bb3140f114eb9f45bc833fcf6971fa1"
+  },
+  {
+    "file": "consumer-build-buttons.log",
+    "sha256": "2b60dcf54614f99dd38017f458c00f85359232c7e91ba124f988b6150cf85351"
+  },
+  {
+    "file": "candidato-fuentes-y-tarball.tar.gz",
+    "sha256": "1a5cf268a823308aacee9c43ef092e49681803628d937b05140bd4d4fc01c91a"
+  },
+  {
+    "file": "build-buttons.log",
+    "sha256": "01b431937726d6311b7de9be10a50857dc384d67496ad133be52218afaa29f11"
+  },
+  {
+    "file": "consumer-build-con-advertencias.log",
+    "sha256": "fa092aebede7d625f30c72349f798f389b9211d91d1c945ca796fa5589635f3c"
+  },
+  {
+    "file": "tests-buttons.log",
+    "sha256": "135e52adc0af23cf48bc9464823cda7597fe412fd69d36fcc5a07aa90be8c31e"
+  },
+  {
+    "file": "pack-buttons.json",
+    "sha256": "6031d2df01bc2215bc254d25be126ca423ecb8ce0fc7ceeff6616fe5f9d53ccc"
+  },
+  {
+    "file": "regresion-buttons.log",
+    "sha256": "67d7c5fb5a093e4a01d256c832890f44a4f0cae739267768dd1dda052a7a4b72"
+  },
+  {
+    "file": "consumer-build-forms-cierre.log",
+    "sha256": "83b995dda428bf8386772a4d206b247950e6d05205a12fe999c35ce932666c95"
+  },
+  {
+    "file": "tooltip-rtl-dark.png",
+    "sha256": "bb452a1cb812e15fbf0ea22686fd791ba4eac3ec7de6bd8eacfea5e699ee160d"
+  }
+]

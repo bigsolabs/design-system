@@ -1,0 +1,16 @@
+[
+  {
+    "selector": "strong",
+    "name": "BIGSO",
+    "foreground": "rgb(255, 255, 255)",
+    "background": "rgb(23, 23, 45)",
+    "ratio": 17.545582496552917
+  },
+  {
+    "selector": ".h-8",
+    "name": "Administración",
+    "foreground": "rgb(175, 179, 202)",
+    "background": "rgb(23, 23, 45)",
+    "ratio": 8.458378951409903
+  }
+]

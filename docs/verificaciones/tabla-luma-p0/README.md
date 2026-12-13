@@ -1,0 +1,13 @@
+# Verificación de tabla y perfil P0
+
+12 de diciembre de 2026. El [detalle de fuentes y decisiones](../trazabilidad-tabla-p0.md) distingue la receta Luma y su composición. El [patch aplicado](cambios.patch) y [hashes](hashes.json) identifican los seis archivos de UI modificados sobre la integración anterior. El piloto no se modificó.
+
+El artefacto `bigso-ui-p0-luma-accesible.tgz`, producido en copia aislada del contenido integrado, pasó 43 pruebas de biblioteca, build, `npm ci` estricto del ejemplo y build del ejemplo. El CRUD pasó ocho recorridos con los cuatro anchos 375/768/1024/1440 en ambos temas; el script cubre operaciones CRUD, estados, teclado, navegación y overflow global. La UI de la tabla se revisó con [captura escritorio claro](escritorio-claro.png) y [captura móvil oscuro](movil-oscuro.png); Carlos aprobó la revisión visual y VoiceOver de este ejemplo; no informó el detalle por paso ni el entorno.
+
+La prueba específica de orden valida icono neutro, ascendente y descendente y un solo `aria-sort` activo en claro/oscuro a 375 y 1440 px.
+
+El perfil conserva el nombre accesible y el orden visual anteriores: se cambia el orden semántico del texto y se mantiene el avatar delante mediante CSS. Se verificó el nombre exacto y la posición visual a 375 y 1440 px, claro y oscuro. El artefacto final pasó 32 escaneos axe sobre ocho estados de CRUD en ambos anchos y temas, sin violaciones graves/críticas. El resultado deja 36 instancias `aria-hidden-focus` y 28 de `color-contrast` como indeterminadas, repetidas entre estados: no constituyen automáticamente ni fallos ni pases.
+
+La revisión automatizada de foco recorrió seis Tab y seis Shift+Tab dentro de cada diálogo de formulario y confirmación por ancho/tema; el foco permaneció dentro, Escape cerró y devolvió foco. Las anclas CDK señaladas son anclas de trampa y no acciones finales. Para contraste, se midieron los controles de búsqueda, select, botón y título en ambos temas y anchos, y marca, grupo lateral y enlaces visibles en escritorio; el menor valor calculado fue 6.29:1 (grupo lateral: 8.46:1). Los valores se calcularon sobre fondos CSS compuestos y están en `bigso-final-manual-resultados.json`. Se midieron fuera del overlay los elementos que axe indicó como superpuestos. La revisión no cubre exhaustivamente todos los estados de interacción y no sustituye VoiceOver ni la revisión visual humana.
+
+Las capturas y el CRUD fueron hechos con el build final; el paquete no se publicó. La auditoría de accesibilidad no certifica por sí sola WCAG en todos los navegadores. Los logs y JSON de esta carpeta delimitan cada evidencia.

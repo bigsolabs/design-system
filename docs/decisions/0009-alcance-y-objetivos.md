@@ -20,4 +20,4 @@ El usuario aceptó este alcance el 2026-12-06. El paquete y su identidad de dist
 
 - El catálogo puede crecer por incrementos sin limitar el alcance final a los componentes del MVP.
 - Cada integración debe mostrar cuándo conviene consumir un componente compartido y cuándo mantenerlo en el producto.
-- La identidad del paquete y el mecanismo de distribución siguen pendientes de ADR-0004.
+- ADR-0004 acepta `@bigso/ui` como nombre candidato para el consumo local del piloto. El registro y la publicación permanecen pendientes de los gates de ADR-0016.

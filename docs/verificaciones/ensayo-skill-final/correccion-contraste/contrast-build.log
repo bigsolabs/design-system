@@ -1,0 +1,17 @@
+
+> ensayo-bigso-ui-independiente@0.0.0 build
+> ng build
+
+❯ Building...
+✔ Building...
+Initial chunk files   | Names         |  Raw size | Estimated transfer size
+main-R44UAGFL.js      | main          | 597.64 kB |               145.15 kB
+styles-V5V4NXTO.css   | styles        | 109.52 kB |                14.94 kB
+polyfills-5CFQRCPP.js | polyfills     |  34.59 kB |                11.33 kB
+
+                      | Initial total | 741.75 kB |               171.42 kB
+
+Application bundle generation complete. [1.820 seconds] - 2026-12-12T06:17:34.355Z
+
+Output location: /private/tmp/ensayo-skill-p0-final/dist/admin-starter
+

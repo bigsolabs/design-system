@@ -1,0 +1,32 @@
+[
+  {
+    "path": "projects/ui-angular/src/lib/p0/collection.ts",
+    "antes": "8d0c2b696976d6acd623ef8a6b38c4a23e935fa4a57be83c2646d9dc70623c9a",
+    "despues": "2b41e542e19c6299f158b2bd5af4145bb34b0cee4b5b8985e8784558254e86cf"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/profile-menu.component.html",
+    "antes": "ab5fc1cd2cb871ad9e10835f01f798dd57fbecd9214ba5143b157f8cbc2bfc05",
+    "despues": "f17b8e2e04271b38e612825ef600c82a50833bdf71db8e48e93eaa29c169e997"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/profile-menu.component.css",
+    "antes": "a240f27c3cb4207c271a4a82e6746139a63ddd6892690981d693a13357642f83",
+    "despues": "b08e0d90889d3f1876acc8ebc5d3c09a0e9c3faf7ac533142d16ccae74b448dc"
+  },
+  {
+    "path": "scripts/preparar-artefactos-p0.mjs",
+    "antes": "79c7d9add30a5ee28a704cfdd94b490f7a82d59e7389e971f2ef3c6a8944dbd0",
+    "despues": "c66a578b2a03a28fcd3eb12d01604e7139b062d65167ec1fc4201fd75ab46bc6"
+  },
+  {
+    "path": "apps/p0-demo/package.json",
+    "antes": "d8de9ec41064e90b276463c6bf51052cd1891f7bfcdeaa0193aa6ae27e4154fb",
+    "despues": "c98dc9fe638022a2372bab7a28ae1f76009d8be2c0038247af07c518185559c8"
+  },
+  {
+    "path": "apps/p0-demo/package-lock.json",
+    "antes": "d03efba6b982ddaf082dfea504b86cda6e3a958220c6067c68130c627b9b05ec",
+    "despues": "12a65330ab0901614bcb152212b8db971efecdf15ca6fc204d76b241738f5771"
+  }
+]

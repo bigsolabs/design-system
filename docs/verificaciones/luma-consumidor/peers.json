@@ -1,0 +1,151 @@
+{
+  "version": "0.0.0",
+  "name": "bigso-luma-consumer",
+  "dependencies": {
+    "@angular/build": {
+      "version": "22.3.0",
+      "resolved": "https://registry.npmjs.org/@angular/build/-/build-22.3.0.tgz",
+      "overridden": false,
+      "dependencies": {
+        "@angular/core": {
+          "version": "22.3.0"
+        }
+      }
+    },
+    "@angular/cdk": {
+      "version": "22.3.0",
+      "resolved": "https://registry.npmjs.org/@angular/cdk/-/cdk-22.3.0.tgz",
+      "overridden": false,
+      "dependencies": {
+        "@angular/core": {
+          "version": "22.3.0"
+        }
+      }
+    },
+    "@angular/common": {
+      "version": "22.3.0",
+      "resolved": "https://registry.npmjs.org/@angular/common/-/common-22.3.0.tgz",
+      "overridden": false,
+      "dependencies": {
+        "@angular/core": {
+          "version": "22.3.0"
+        }
+      }
+    },
+    "@angular/core": {
+      "version": "22.3.0",
+      "resolved": "https://registry.npmjs.org/@angular/core/-/core-22.3.0.tgz",
+      "overridden": false
+    },
+    "@angular/forms": {
+      "version": "22.3.0",
+      "resolved": "https://registry.npmjs.org/@angular/forms/-/forms-22.3.0.tgz",
+      "overridden": false,
+      "dependencies": {
+        "@angular/core": {
+          "version": "22.3.0"
+        }
+      }
+    },
+    "@angular/platform-browser": {
+      "version": "22.3.0",
+      "resolved": "https://registry.npmjs.org/@angular/platform-browser/-/platform-browser-22.3.0.tgz",
+      "overridden": false,
+      "dependencies": {
+        "@angular/core": {
+          "version": "22.3.0"
+        }
+      }
+    },
+    "@angular/router": {
+      "version": "22.3.0",
+      "resolved": "https://registry.npmjs.org/@angular/router/-/router-22.3.0.tgz",
+      "overridden": false,
+      "dependencies": {
+        "@angular/core": {
+          "version": "22.3.0"
+        }
+      }
+    },
+    "@bigso/luma-probe": {
+      "version": "0.0.0-probe",
+      "resolved": "file:/private/tmp/bigso-luma-viabilidad/biblioteca/dist/bigso-luma-probe-0.0.0-probe.tgz",
+      "overridden": false,
+      "dependencies": {
+        "@angular/cdk": {
+          "version": "22.3.0"
+        },
+        "@angular/core": {
+          "version": "22.3.0"
+        },
+        "@ng-icons/core": {
+          "version": "32.0.0"
+        },
+        "@ng-icons/lucide": {
+          "version": "32.0.0"
+        },
+        "@spartan-ng/brain": {
+          "version": "1.11.2"
+        }
+      }
+    },
+    "@ng-icons/core": {
+      "version": "32.0.0",
+      "resolved": "https://registry.npmjs.org/@ng-icons/core/-/core-32.0.0.tgz",
+      "overridden": false,
+      "dependencies": {
+        "@angular/core": {
+          "version": "22.3.0"
+        }
+      }
+    },
+    "@ng-icons/lucide": {
+      "version": "32.0.0",
+      "resolved": "https://registry.npmjs.org/@ng-icons/lucide/-/lucide-32.0.0.tgz",
+      "overridden": false
+    },
+    "@spartan-ng/brain": {
+      "version": "1.11.2",
+      "resolved": "https://registry.npmjs.org/@spartan-ng/brain/-/brain-1.11.2.tgz",
+      "overridden": false,
+      "dependencies": {
+        "@angular/cdk": {
+          "version": "22.3.0"
+        },
+        "@angular/core": {
+          "version": "22.3.0"
+        }
+      }
+    },
+    "@tanstack/angular-charts": {
+      "version": "0.16.0",
+      "resolved": "https://registry.npmjs.org/@tanstack/angular-charts/-/angular-charts-0.16.0.tgz",
+      "overridden": false,
+      "dependencies": {
+        "@angular/core": {
+          "version": "22.3.0"
+        }
+      }
+    },
+    "@tanstack/charts": {
+      "version": "0.16.0",
+      "resolved": "https://registry.npmjs.org/@tanstack/charts/-/charts-0.16.0.tgz",
+      "overridden": false,
+      "dependencies": {
+        "@angular/core": {
+          "version": "22.3.0"
+        }
+      }
+    },
+    "embla-carousel-angular": {
+      "version": "22.0.0",
+      "resolved": "https://registry.npmjs.org/embla-carousel-angular/-/embla-carousel-angular-22.0.0.tgz",
+      "overridden": false,
+      "dependencies": {
+        "@angular/core": {
+          "version": "22.3.0"
+        }
+      }
+    }
+  }
+}

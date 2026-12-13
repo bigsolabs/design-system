@@ -1,0 +1,56 @@
+[
+  {
+    "id": "@bigso/ui@0.0.0-local",
+    "name": "@bigso/ui",
+    "version": "0.0.0-local",
+    "size": 162711,
+    "unpackedSize": 1092205,
+    "shasum": "be4acc05b849e417ad67dd27014e8d20d444563d",
+    "integrity": "sha512-d4pwMFKCP4evFIFwzj2dxvYBszftH0B0BlH+aeSzrXCMcBHenWkc8P/rwdP7T7rZk4O3Rc/AlWqAml/gsmQQ8g==",
+    "filename": "bigso-ui-0.0.0-local.tgz",
+    "files": [
+      {
+        "path": "README.md",
+        "size": 5431,
+        "mode": 420
+      },
+      {
+        "path": "dist/fesm2022/bigso-ui.mjs",
+        "size": 510790,
+        "mode": 420
+      },
+      {
+        "path": "dist/fesm2022/bigso-ui.mjs.map",
+        "size": 460648,
+        "mode": 420
+      },
+      {
+        "path": "dist/package.json",
+        "size": 1438,
+        "mode": 420
+      },
+      {
+        "path": "dist/README.md",
+        "size": 5431,
+        "mode": 420
+      },
+      {
+        "path": "dist/spartan/LICENSE.md",
+        "size": 1078,
+        "mode": 420
+      },
+      {
+        "path": "dist/types/bigso-ui.d.ts",
+        "size": 104791,
+        "mode": 420
+      },
+      {
+        "path": "package.json",
+        "size": 2598,
+        "mode": 420
+      }
+    ],
+    "entryCount": 8,
+    "bundled": []
+  }
+]

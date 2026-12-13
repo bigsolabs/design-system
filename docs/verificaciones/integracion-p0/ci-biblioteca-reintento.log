@@ -1,0 +1,11 @@
+npm warn ERESOLVE overriding peer dependency
+npm warn While resolving: @bigso/ui@0.0.0-local
+npm warn Found: @bigso/tokens@undefined
+npm warn node_modules/@bigso/tokens
+npm warn   peer @bigso/tokens@"0.0.0-local" from the root project
+npm warn
+npm warn Could not resolve dependency:
+npm warn peer @bigso/tokens@"0.0.0-local" from the root project
+npm error code ENOTCACHED
+npm error request to https://registry.npmjs.org/@bigso%2ftokens failed: cache mode is 'only-if-cached' but no cached response is available.
+npm error A complete log of this run can be found in: /tmp/bigso-pilot-npm-cache/_logs/2026-12-12T04_38_16_690Z-debug-0.log

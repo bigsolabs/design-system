@@ -1,0 +1,107 @@
+
+> mi-bigso-frontend@1.18.0 check
+> npm run check:architecture && npm run lint && npm run typecheck && npm test && npm run build
+
+
+> mi-bigso-frontend@1.18.0 check:architecture
+> node scripts/check-architecture.mjs
+
+Arquitectura BES-015 válida.
+
+> mi-bigso-frontend@1.18.0 lint
+> ng lint
+
+
+Linting "mi-bigso-frontend"...
+
+All files pass linting.
+
+
+> mi-bigso-frontend@1.18.0 typecheck
+> tsc --noEmit -p tsconfig.app.json
+
+
+> mi-bigso-frontend@1.18.0 test
+> tsx --test src/**/*.spec.ts
+
+TAP version 13
+# Subtest: navigation permissions require an exact resource and action
+ok 1 - navigation permissions require an exact resource and action
+  ---
+  duration_ms: 0.264625
+  type: 'test'
+  ...
+# Subtest: tenant switch only accepts a tenant supplied by authenticated context
+ok 2 - tenant switch only accepts a tenant supplied by authenticated context
+  ---
+  duration_ms: 0.0765
+  type: 'test'
+  ...
+# Subtest: Mi BIGSO builds an S256 top-level request without exposing the verifier
+ok 3 - Mi BIGSO builds an S256 top-level request without exposing the verifier
+  ---
+  duration_ms: 2.550875
+  type: 'test'
+  ...
+# Subtest: Mi BIGSO consumes a matching transaction only once
+ok 4 - Mi BIGSO consumes a matching transaction only once
+  ---
+  duration_ms: 0.702542
+  type: 'test'
+  ...
+# Subtest: Mi BIGSO rejects an expired transaction
+ok 5 - Mi BIGSO rejects an expired transaction
+  ---
+  duration_ms: 0.408291
+  type: 'test'
+  ...
+# Subtest: Mi BIGSO cancels the pending transaction when navigation returns from Auth
+ok 6 - Mi BIGSO cancels the pending transaction when navigation returns from Auth
+  ---
+  duration_ms: 0.315041
+  type: 'test'
+  ...
+1..6
+# tests 6
+# suites 0
+# pass 6
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 65.203792
+
+> mi-bigso-frontend@1.18.0 build
+> ng build --configuration production
+
+❯ Building...
+✔ Building...
+Initial chunk files   | Names                             |  Raw size | Estimated transfer size
+main-CQTX4AZA.js      | main                              | 302.93 kB |                81.77 kB
+styles-VGBMLP4X.css   | styles                            | 201.99 kB |                28.54 kB
+polyfills-5CFQRCPP.js | polyfills                         |  34.59 kB |                11.33 kB
+
+                      | Initial total                     | 539.50 kB |               121.64 kB
+
+Lazy chunk files      | Names                             |  Raw size | Estimated transfer size
+chunk-BqPyDDsq.js     | -                                 | 531.85 kB |               126.50 kB
+chunk-DBTQ40Gn.js     | design-system-component           |  50.29 kB |                13.40 kB
+chunk-D-LyZX5U.js     | iam-pages-component               |  22.86 kB |                 5.69 kB
+chunk-BP0g1KX9.js     | landing-component                 |  14.65 kB |                 3.99 kB
+chunk-FUSSaRVe.js     | -                                 |  14.46 kB |                 4.61 kB
+chunk-DFPx-cFa.js     | reference-commerce-list-component |  12.08 kB |                 3.63 kB
+chunk-CK_V9Q7o.js     | reference-commerce-form-component |  10.43 kB |                 3.00 kB
+chunk-CLY_sstf.js     | reference-dashboards-component    |  10.36 kB |                 3.36 kB
+chunk-jxMy9_F4.js     | design-system-reference-component |   8.77 kB |                 2.81 kB
+chunk-DpywFPcv.js     | reference-empty-states-component  |   8.27 kB |                 2.75 kB
+chunk-OqxAzueC.js     | reference-auth-component          |   6.65 kB |                 2.20 kB
+chunk-B_rNaCZJ.js     | product-pages-component           |   5.94 kB |                 1.83 kB
+chunk-CAYsuv-m.js     | portal-shell-component            |   5.42 kB |                 1.95 kB
+chunk-Dgh43_Q5.js     | reference-routes                  |   5.24 kB |                 1.77 kB
+chunk-BUOxv5cI.js     | dashboard-component               |   5.09 kB |                 1.96 kB
+...and 21 more lazy chunks files. Use "--verbose" to show all the files.
+
+Application bundle generation complete. [2.488 seconds] - 2026-12-12T04:52:27.412Z
+
+Output location: /private/tmp/bigso-compatibilidad-p0/mi-bigso-frontend/dist/mi-bigso-frontend
+

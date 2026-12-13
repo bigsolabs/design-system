@@ -30,7 +30,7 @@ Mantiene el path de paquete, pero no es posible renombrar un paquete publicado e
 
 ### Migrar el import del piloto y preservar el paquete anterior para sus demás consumidores
 
-Cumple la dirección del usuario sin modificar a los consumidores que aún usan el paquete anterior. El nombre del nuevo paquete, su registro y publicación quedan por decidir en ADR-0004.
+Cumple la dirección del usuario sin modificar a los consumidores que aún usan el paquete anterior. ADR-0004 acepta `@bigso/ui` para el consumo local del piloto; el registro y la publicación quedan sujetos a ADR-0016 y a autorización ejecutiva específica.
 
 ## Decisión
 

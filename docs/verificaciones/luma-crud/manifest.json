@@ -1,0 +1,74 @@
+[
+  {
+    "file": "crud-tests.log",
+    "sha256": "6106f1d55d5cc196b96b1bd3541cadee99e02a0b8a2e45946254b561c9f219df"
+  },
+  {
+    "file": "a11y-tests.log",
+    "sha256": "cef82bc58fde7b1b63bc9ca90b992b0aa6bc57edfb4be19d760702fb1e5633f7"
+  },
+  {
+    "file": "demo-build.log",
+    "sha256": "16640e528fa5f225c24dbbdc4a5d85bb1cee91e13c9aa557dce833d0e32b9df3"
+  },
+  {
+    "file": "crud-final-1440-light.png",
+    "sha256": "72a2c7007c6a41d267bd90f08eeed50f815b39627c50519983af7aab842e13bf"
+  },
+  {
+    "file": "crud-resultados.json",
+    "sha256": "1a5d5c33f478664c9ca16d6904cdb36ad55c1b4531e1c1d7f999a2eb4ff9c7fa"
+  },
+  {
+    "file": "build-crud-a11y-final.log",
+    "sha256": "8b66f721a979eff0b3941b0b5b2bb101e266b815e249cc0d710d0fb7dc41f2ed"
+  },
+  {
+    "file": "demo-install.log",
+    "sha256": "fc4d711b1c2e13970113e9585d930ad95460933b32b56eafe0a733d447369c6b"
+  },
+  {
+    "file": "a11y-resultados.json",
+    "sha256": "fa88d8a8c2e6ccb2afcab9b3b0ec152f958e904a6b838dc97c46d7fad3f43c67"
+  },
+  {
+    "file": "crud.spec.cjs",
+    "sha256": "254817f4bac76b6fc2bc61a4aecbe574101446c68d8c227e8440a4ac375002b8"
+  },
+  {
+    "file": "pack-crud-aceptacion.json",
+    "sha256": "1715713f0e020c4a75e359fa7267f519281f31bd13bda6a20edf8128c01c6b8e"
+  },
+  {
+    "file": "consumer-build-crud-aceptacion.log",
+    "sha256": "daaebb6a1da4ccddb707fe7059e4faead131b5de16b805dcd77bb38be9df23d9"
+  },
+  {
+    "file": "a11y-bloqueos.json",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "file": "tests-crud-a11y-final.log",
+    "sha256": "41c0e6fb0ecaf6a8830a79f50fd92a1b8b450b208e7cbd7cff1df4d9752ad6f0"
+  },
+  {
+    "file": "crud-final-375-dark.png",
+    "sha256": "bcae455b0258094f693bcb91caf3c9c384ed26d79dd7e8a6991d7a0f21b20970"
+  },
+  {
+    "file": "a11y-antes.json",
+    "sha256": "531a953d4d354d23b0ea9b91c3e34bbf75c0b44d565bd3efc22c982d505a919d"
+  },
+  {
+    "file": "a11y.spec.cjs",
+    "sha256": "643906d4fd61d93de1da9b449ccd05c66ba6d99a4ad044f070027e5a3da49a7d"
+  },
+  {
+    "file": "candidato-y-demo.tar.gz",
+    "sha256": "7de3a0f0599f5fd219f4f3c72e95d5bf3c80eacc2dab7a10e8166a57820de07c"
+  },
+  {
+    "file": "crud-form-375-dark.png",
+    "sha256": "5ac97377e445eb8079a0b6db0c7ca9ac1a687aa688e3c099763da84859cc4049"
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "width": 375,
+    "theme": "light",
+    "styles": {
+      "radius": "26px",
+      "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.207918 -0.00296434 -0.0397924 / 0.05) 0px 0px 0px 1px, rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.1) 0px 2px 4px -2px",
+      "background": "rgb(255, 255, 255)"
+    },
+    "overlayColor": "rgb(255, 255, 255)",
+    "popoverToken": "hsl(0 0% 100%)",
+    "focus": true,
+    "escape": true,
+    "returnFocus": true,
+    "noHorizontalOverflow": true,
+    "errors": []
+  },
+  {
+    "width": 375,
+    "theme": "dark",
+    "styles": {
+      "radius": "26px",
+      "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.983828 -0.00126734 -0.00320476 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.1) 0px 2px 4px -2px",
+      "background": "rgb(2, 6, 23)"
+    },
+    "overlayColor": "rgb(2, 6, 23)",
+    "popoverToken": "hsl(228.6 84% 4.9%)",
+    "focus": true,
+    "escape": true,
+    "returnFocus": true,
+    "noHorizontalOverflow": true,
+    "errors": []
+  },
+  {
+    "width": 768,
+    "theme": "light",
+    "styles": {
+      "radius": "26px",
+      "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.207918 -0.00296434 -0.0397924 / 0.05) 0px 0px 0px 1px, rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.1) 0px 2px 4px -2px",
+      "background": "rgb(255, 255, 255)"
+    },
+    "overlayColor": "rgb(255, 255, 255)",
+    "popoverToken": "hsl(0 0% 100%)",
+    "focus": true,
+    "escape": true,
+    "returnFocus": true,
+    "noHorizontalOverflow": true,
+    "errors": []
+  },
+  {
+    "width": 768,
+    "theme": "dark",
+    "styles": {
+      "radius": "26px",
+      "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.983828 -0.00126734 -0.00320476 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.1) 0px 2px 4px -2px",
+      "background": "rgb(2, 6, 23)"
+    },
+    "overlayColor": "rgb(2, 6, 23)",
+    "popoverToken": "hsl(228.6 84% 4.9%)",
+    "focus": true,
+    "escape": true,
+    "returnFocus": true,
+    "noHorizontalOverflow": true,
+    "errors": []
+  },
+  {
+    "width": 1024,
+    "theme": "light",
+    "styles": {
+      "radius": "26px",
+      "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.207918 -0.00296434 -0.0397924 / 0.05) 0px 0px 0px 1px, rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.1) 0px 2px 4px -2px",
+      "background": "rgb(255, 255, 255)"
+    },
+    "overlayColor": "rgb(255, 255, 255)",
+    "popoverToken": "hsl(0 0% 100%)",
+    "focus": true,
+    "escape": true,
+    "returnFocus": true,
+    "noHorizontalOverflow": true,
+    "errors": []
+  },
+  {
+    "width": 1024,
+    "theme": "dark",
+    "styles": {
+      "radius": "26px",
+      "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.983828 -0.00126734 -0.00320476 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.1) 0px 2px 4px -2px",
+      "background": "rgb(2, 6, 23)"
+    },
+    "overlayColor": "rgb(2, 6, 23)",
+    "popoverToken": "hsl(228.6 84% 4.9%)",
+    "focus": true,
+    "escape": true,
+    "returnFocus": true,
+    "noHorizontalOverflow": true,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "theme": "light",
+    "styles": {
+      "radius": "26px",
+      "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.207918 -0.00296434 -0.0397924 / 0.05) 0px 0px 0px 1px, rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.1) 0px 2px 4px -2px",
+      "background": "rgb(255, 255, 255)"
+    },
+    "overlayColor": "rgb(255, 255, 255)",
+    "popoverToken": "hsl(0 0% 100%)",
+    "focus": true,
+    "escape": true,
+    "returnFocus": true,
+    "noHorizontalOverflow": true,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "theme": "dark",
+    "styles": {
+      "radius": "26px",
+      "shadow": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, oklab(0.983828 -0.00126734 -0.00320476 / 0.1) 0px 0px 0px 1px, rgba(0, 0, 0, 0.1) 0px 4px 6px -1px, rgba(0, 0, 0, 0.1) 0px 2px 4px -2px",
+      "background": "rgb(2, 6, 23)"
+    },
+    "overlayColor": "rgb(2, 6, 23)",
+    "popoverToken": "hsl(228.6 84% 4.9%)",
+    "focus": true,
+    "escape": true,
+    "returnFocus": true,
+    "noHorizontalOverflow": true,
+    "errors": []
+  }
+]

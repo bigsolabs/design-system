@@ -1,0 +1,17 @@
+
+> bigso-ui-luma-p0-consumer@0.0.0 build
+> ng build
+
+❯ Building...
+✔ Building...
+Initial chunk files   | Names         |  Raw size | Estimated transfer size
+main-GG22NGGY.js      | main          | 616.11 kB |               147.34 kB
+styles-W4B2RQ7K.css   | styles        | 104.85 kB |                14.49 kB
+polyfills-5CFQRCPP.js | polyfills     |  34.59 kB |                11.33 kB
+
+                      | Initial total | 755.54 kB |               173.16 kB
+
+Application bundle generation complete. [4.020 seconds] - 2026-12-12T00:17:50.593Z
+
+Output location: /private/tmp/bigso-luma-p0-completo/consumidor/dist/admin-starter
+

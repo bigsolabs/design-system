@@ -1,0 +1,149 @@
+[
+  {
+    "width": 390,
+    "theme": "light",
+    "state": "list",
+    "passes": 29,
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-allowed-attr",
+        "nodes": 1
+      },
+      {
+        "id": "color-contrast",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "theme": "light",
+    "state": "create-dialog",
+    "passes": 22,
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-hidden-focus",
+        "nodes": 3
+      },
+      {
+        "id": "color-contrast",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "theme": "dark",
+    "state": "list",
+    "passes": 29,
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-allowed-attr",
+        "nodes": 1
+      },
+      {
+        "id": "color-contrast",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "width": 390,
+    "theme": "dark",
+    "state": "create-dialog",
+    "passes": 22,
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-hidden-focus",
+        "nodes": 3
+      },
+      {
+        "id": "color-contrast",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "width": 1280,
+    "theme": "light",
+    "state": "list",
+    "passes": 30,
+    "violations": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          {
+            "target": [
+              "strong"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.01 (foreground color: #0f172a, background color: #17172d, font size: 12.0pt (16px), font weight: bold). Expected contrast ratio of 4.5:1"
+          },
+          {
+            "target": [
+              ".h-8"
+            ],
+            "summary": "Fix any of the following:\n  Element has insufficient color contrast of 1.01 (foreground color: #0f172a, background color: #17172d, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+          }
+        ]
+      }
+    ],
+    "incomplete": [
+      {
+        "id": "aria-allowed-attr",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "width": 1280,
+    "theme": "light",
+    "state": "create-dialog",
+    "passes": 23,
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-hidden-focus",
+        "nodes": 3
+      },
+      {
+        "id": "color-contrast",
+        "nodes": 3
+      }
+    ]
+  },
+  {
+    "width": 1280,
+    "theme": "dark",
+    "state": "list",
+    "passes": 30,
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-allowed-attr",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "width": 1280,
+    "theme": "dark",
+    "state": "create-dialog",
+    "passes": 23,
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-hidden-focus",
+        "nodes": 3
+      },
+      {
+        "id": "color-contrast",
+        "nodes": 3
+      }
+    ]
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "archivos_analizados": [
+    "intento2.ts",
+    "styles.css",
+    "spartan-theme.css"
+  ],
+  "reglas_busqueda": {
+    "color_literal": "#[0-9a-fA-F]{3,8}\\b|\\b(?:rgb|rgba|hsl|hsla|oklch)\\s*\\(",
+    "estilo_inline": "\\bstyle\\s*=|\\[style(?:\\.[^\\]]+)?\\]\\s*=",
+    "radio_literal": "--radius\\s*:\\s*[^;]+"
+  },
+  "coincidencias": {
+    "color_literal": [],
+    "estilo_inline": [],
+    "radio_literal": [
+      "--radius: 0.625rem"
+    ]
+  },
+  "sha256": {
+    "intento2.ts": "eff7a4677f69d2605b2f6293447c747120e2be023704650e085475d5c8d307d6",
+    "styles.css": "0dc40395d471a6a03a7963d031cc9e0a57cb0453aaeff77bf85c1914a667fd40",
+    "spartan-theme.css": "48ae07da5b0858b9f91e4bb1793df8b608a61480a3bfbf8e2b2c7fe52cd2b8ad"
+  }
+}

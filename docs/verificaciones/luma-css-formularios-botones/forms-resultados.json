@@ -1,0 +1,218 @@
+[
+  {
+    "width": 375,
+    "theme": "light",
+    "contrast": 6.285164560662439,
+    "colors": {
+      "text": "rgb(190, 18, 60)",
+      "bg": "rgb(255, 255, 255)"
+    },
+    "fieldDescriptions": [
+      "Nombre del cliente ficticio.",
+      "El nombre es obligatorio."
+    ],
+    "required": true,
+    "trim": true,
+    "emailValidation": true,
+    "focus": true,
+    "readonly": true,
+    "disabled": true,
+    "reactiveForms": true,
+    "nativeSelectKeyboard": true,
+    "mixedCheckbox": true,
+    "uniqueIds": true,
+    "resize": true,
+    "targets": true,
+    "noHorizontalOverflow": true,
+    "errors": []
+  },
+  {
+    "width": 375,
+    "theme": "dark",
+    "contrast": 7.4051725930259025,
+    "colors": {
+      "text": "rgb(251, 111, 132)",
+      "bg": "rgb(2, 6, 23)"
+    },
+    "fieldDescriptions": [
+      "Nombre del cliente ficticio.",
+      "El nombre es obligatorio."
+    ],
+    "required": true,
+    "trim": true,
+    "emailValidation": true,
+    "focus": true,
+    "readonly": true,
+    "disabled": true,
+    "reactiveForms": true,
+    "nativeSelectKeyboard": true,
+    "mixedCheckbox": true,
+    "uniqueIds": true,
+    "resize": true,
+    "targets": true,
+    "noHorizontalOverflow": true,
+    "errors": []
+  },
+  {
+    "width": 768,
+    "theme": "light",
+    "contrast": 6.285164560662439,
+    "colors": {
+      "text": "rgb(190, 18, 60)",
+      "bg": "rgb(255, 255, 255)"
+    },
+    "fieldDescriptions": [
+      "Nombre del cliente ficticio.",
+      "El nombre es obligatorio."
+    ],
+    "required": true,
+    "trim": true,
+    "emailValidation": true,
+    "focus": true,
+    "readonly": true,
+    "disabled": true,
+    "reactiveForms": true,
+    "nativeSelectKeyboard": true,
+    "mixedCheckbox": true,
+    "uniqueIds": true,
+    "resize": true,
+    "targets": true,
+    "noHorizontalOverflow": true,
+    "errors": []
+  },
+  {
+    "width": 768,
+    "theme": "dark",
+    "contrast": 7.4051725930259025,
+    "colors": {
+      "text": "rgb(251, 111, 132)",
+      "bg": "rgb(2, 6, 23)"
+    },
+    "fieldDescriptions": [
+      "Nombre del cliente ficticio.",
+      "El nombre es obligatorio."
+    ],
+    "required": true,
+    "trim": true,
+    "emailValidation": true,
+    "focus": true,
+    "readonly": true,
+    "disabled": true,
+    "reactiveForms": true,
+    "nativeSelectKeyboard": true,
+    "mixedCheckbox": true,
+    "uniqueIds": true,
+    "resize": true,
+    "targets": true,
+    "noHorizontalOverflow": true,
+    "errors": []
+  },
+  {
+    "width": 1024,
+    "theme": "light",
+    "contrast": 6.285164560662439,
+    "colors": {
+      "text": "rgb(190, 18, 60)",
+      "bg": "rgb(255, 255, 255)"
+    },
+    "fieldDescriptions": [
+      "Nombre del cliente ficticio.",
+      "El nombre es obligatorio."
+    ],
+    "required": true,
+    "trim": true,
+    "emailValidation": true,
+    "focus": true,
+    "readonly": true,
+    "disabled": true,
+    "reactiveForms": true,
+    "nativeSelectKeyboard": true,
+    "mixedCheckbox": true,
+    "uniqueIds": true,
+    "resize": true,
+    "targets": true,
+    "noHorizontalOverflow": true,
+    "errors": []
+  },
+  {
+    "width": 1024,
+    "theme": "dark",
+    "contrast": 7.4051725930259025,
+    "colors": {
+      "text": "rgb(251, 111, 132)",
+      "bg": "rgb(2, 6, 23)"
+    },
+    "fieldDescriptions": [
+      "Nombre del cliente ficticio.",
+      "El nombre es obligatorio."
+    ],
+    "required": true,
+    "trim": true,
+    "emailValidation": true,
+    "focus": true,
+    "readonly": true,
+    "disabled": true,
+    "reactiveForms": true,
+    "nativeSelectKeyboard": true,
+    "mixedCheckbox": true,
+    "uniqueIds": true,
+    "resize": true,
+    "targets": true,
+    "noHorizontalOverflow": true,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "theme": "light",
+    "contrast": 6.285164560662439,
+    "colors": {
+      "text": "rgb(190, 18, 60)",
+      "bg": "rgb(255, 255, 255)"
+    },
+    "fieldDescriptions": [
+      "Nombre del cliente ficticio.",
+      "El nombre es obligatorio."
+    ],
+    "required": true,
+    "trim": true,
+    "emailValidation": true,
+    "focus": true,
+    "readonly": true,
+    "disabled": true,
+    "reactiveForms": true,
+    "nativeSelectKeyboard": true,
+    "mixedCheckbox": true,
+    "uniqueIds": true,
+    "resize": true,
+    "targets": true,
+    "noHorizontalOverflow": true,
+    "errors": []
+  },
+  {
+    "width": 1440,
+    "theme": "dark",
+    "contrast": 7.4051725930259025,
+    "colors": {
+      "text": "rgb(251, 111, 132)",
+      "bg": "rgb(2, 6, 23)"
+    },
+    "fieldDescriptions": [
+      "Nombre del cliente ficticio.",
+      "El nombre es obligatorio."
+    ],
+    "required": true,
+    "trim": true,
+    "emailValidation": true,
+    "focus": true,
+    "readonly": true,
+    "disabled": true,
+    "reactiveForms": true,
+    "nativeSelectKeyboard": true,
+    "mixedCheckbox": true,
+    "uniqueIds": true,
+    "resize": true,
+    "targets": true,
+    "noHorizontalOverflow": true,
+    "errors": []
+  }
+]

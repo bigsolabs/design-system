@@ -1,0 +1,192 @@
+[
+  [ 'TABLE', 'w-full caption-bottom text-sm', 511, 495, 495 ],
+  [ 'THEAD', '[&_tr]:border-b', 511, 495, 495 ],
+  [
+    'TR',
+    'hover:bg-muted/50 data-[state=selected]:bg-muted border-b transition-colors has-aria-expanded:bg-muted/50 border-border',
+    511,
+    495,
+    495
+  ],
+  [
+    'TH',
+    'text-foreground h-12 px-3 text-start align-middle font-medium whitespace-nowrap [&:has([role=checkbox])]:pe-0',
+    511,
+    110,
+    110
+  ],
+  [ 'TBODY', '[&_tr:last-child]:border-0', 511, 495, 495 ],
+  [
+    'TR',
+    'hover:bg-muted/50 data-[state=selected]:bg-muted border-b transition-colors has-aria-expanded:bg-muted/50 border-border motion-reduce:transition-none',
+    511,
+    495,
+    495
+  ],
+  [
+    'TD',
+    'p-3 align-middle whitespace-nowrap [&:has([role=checkbox])]:pe-0',
+    511,
+    110,
+    110
+  ],
+  [
+    'BUTTON',
+    "focus-visible:border-ring focus-visible:ring-ring/30 data-[matches-spartan-invalid=true]:ring-destructive/20 dark:data-[matches-spartan-invalid=true]:ring-destructive/40 data-[matches-spartan-invalid=true]:border-destructive dark:data-[matches-spartan-invalid=true]:border-destructive/50 rounded-4xl border border-transparent bg-clip-padding text-sm font-medium focus-visible:ring-3 active:not-aria-[haspopup]:translate-y-px data-[matches-spartan-invalid=true]:ring-3 [&_ng-icon:not([class*='text-'])]:text-[length:--spacing(4)] group/button inline-flex shrink-0 items-center justify-center whitespace-nowrap transition-all outline-none select-none data-disabled:pointer-events-none data-disabled:opacity-50 [&_ng-icon]:pointer-events-none [&_ng-icon]:shrink-0 hover:bg-muted hover:text-foreground dark:hover:bg-muted/50 aria-expanded:bg-muted aria-expanded:text-foreground h-9 gap-1.5 px-3 has-data-[icon=inline-end]:pe-2.5 has-data-[icon=inline-start]:ps-2.5 cdk-menu-trigger min-h-11",
+    499,
+    84,
+    84
+  ],
+  [
+    'TR',
+    'hover:bg-muted/50 data-[state=selected]:bg-muted border-b transition-colors has-aria-expanded:bg-muted/50 border-border motion-reduce:transition-none',
+    511,
+    495,
+    495
+  ],
+  [
+    'TD',
+    'p-3 align-middle whitespace-nowrap [&:has([role=checkbox])]:pe-0',
+    511,
+    110,
+    110
+  ],
+  [
+    'BUTTON',
+    "focus-visible:border-ring focus-visible:ring-ring/30 data-[matches-spartan-invalid=true]:ring-destructive/20 dark:data-[matches-spartan-invalid=true]:ring-destructive/40 data-[matches-spartan-invalid=true]:border-destructive dark:data-[matches-spartan-invalid=true]:border-destructive/50 rounded-4xl border border-transparent bg-clip-padding text-sm font-medium focus-visible:ring-3 active:not-aria-[haspopup]:translate-y-px data-[matches-spartan-invalid=true]:ring-3 [&_ng-icon:not([class*='text-'])]:text-[length:--spacing(4)] group/button inline-flex shrink-0 items-center justify-center whitespace-nowrap transition-all outline-none select-none data-disabled:pointer-events-none data-disabled:opacity-50 [&_ng-icon]:pointer-events-none [&_ng-icon]:shrink-0 hover:bg-muted hover:text-foreground dark:hover:bg-muted/50 aria-expanded:bg-muted aria-expanded:text-foreground h-9 gap-1.5 px-3 has-data-[icon=inline-end]:pe-2.5 has-data-[icon=inline-start]:ps-2.5 cdk-menu-trigger min-h-11",
+    499,
+    84,
+    84
+  ],
+  [
+    'TR',
+    'hover:bg-muted/50 data-[state=selected]:bg-muted border-b transition-colors has-aria-expanded:bg-muted/50 border-border motion-reduce:transition-none',
+    511,
+    495,
+    495
+  ],
+  [
+    'TD',
+    'p-3 align-middle whitespace-nowrap [&:has([role=checkbox])]:pe-0',
+    511,
+    110,
+    110
+  ],
+  [
+    'BUTTON',
+    "focus-visible:border-ring focus-visible:ring-ring/30 data-[matches-spartan-invalid=true]:ring-destructive/20 dark:data-[matches-spartan-invalid=true]:ring-destructive/40 data-[matches-spartan-invalid=true]:border-destructive dark:data-[matches-spartan-invalid=true]:border-destructive/50 rounded-4xl border border-transparent bg-clip-padding text-sm font-medium focus-visible:ring-3 active:not-aria-[haspopup]:translate-y-px data-[matches-spartan-invalid=true]:ring-3 [&_ng-icon:not([class*='text-'])]:text-[length:--spacing(4)] group/button inline-flex shrink-0 items-center justify-center whitespace-nowrap transition-all outline-none select-none data-disabled:pointer-events-none data-disabled:opacity-50 [&_ng-icon]:pointer-events-none [&_ng-icon]:shrink-0 hover:bg-muted hover:text-foreground dark:hover:bg-muted/50 aria-expanded:bg-muted aria-expanded:text-foreground h-9 gap-1.5 px-3 has-data-[icon=inline-end]:pe-2.5 has-data-[icon=inline-start]:ps-2.5 cdk-menu-trigger min-h-11",
+    499,
+    84,
+    84
+  ],
+  [
+    'TR',
+    'hover:bg-muted/50 data-[state=selected]:bg-muted border-b transition-colors has-aria-expanded:bg-muted/50 border-border motion-reduce:transition-none',
+    511,
+    495,
+    495
+  ],
+  [
+    'TD',
+    'p-3 align-middle whitespace-nowrap [&:has([role=checkbox])]:pe-0',
+    511,
+    110,
+    110
+  ],
+  [
+    'BUTTON',
+    "focus-visible:border-ring focus-visible:ring-ring/30 data-[matches-spartan-invalid=true]:ring-destructive/20 dark:data-[matches-spartan-invalid=true]:ring-destructive/40 data-[matches-spartan-invalid=true]:border-destructive dark:data-[matches-spartan-invalid=true]:border-destructive/50 rounded-4xl border border-transparent bg-clip-padding text-sm font-medium focus-visible:ring-3 active:not-aria-[haspopup]:translate-y-px data-[matches-spartan-invalid=true]:ring-3 [&_ng-icon:not([class*='text-'])]:text-[length:--spacing(4)] group/button inline-flex shrink-0 items-center justify-center whitespace-nowrap transition-all outline-none select-none data-disabled:pointer-events-none data-disabled:opacity-50 [&_ng-icon]:pointer-events-none [&_ng-icon]:shrink-0 hover:bg-muted hover:text-foreground dark:hover:bg-muted/50 aria-expanded:bg-muted aria-expanded:text-foreground h-9 gap-1.5 px-3 has-data-[icon=inline-end]:pe-2.5 has-data-[icon=inline-start]:ps-2.5 cdk-menu-trigger min-h-11",
+    499,
+    84,
+    84
+  ],
+  [
+    'TR',
+    'hover:bg-muted/50 data-[state=selected]:bg-muted border-b transition-colors has-aria-expanded:bg-muted/50 border-border motion-reduce:transition-none',
+    511,
+    495,
+    495
+  ],
+  [
+    'TD',
+    'p-3 align-middle whitespace-nowrap [&:has([role=checkbox])]:pe-0',
+    511,
+    110,
+    110
+  ],
+  [
+    'BUTTON',
+    "focus-visible:border-ring focus-visible:ring-ring/30 data-[matches-spartan-invalid=true]:ring-destructive/20 dark:data-[matches-spartan-invalid=true]:ring-destructive/40 data-[matches-spartan-invalid=true]:border-destructive dark:data-[matches-spartan-invalid=true]:border-destructive/50 rounded-4xl border border-transparent bg-clip-padding text-sm font-medium focus-visible:ring-3 active:not-aria-[haspopup]:translate-y-px data-[matches-spartan-invalid=true]:ring-3 [&_ng-icon:not([class*='text-'])]:text-[length:--spacing(4)] group/button inline-flex shrink-0 items-center justify-center whitespace-nowrap transition-all outline-none select-none data-disabled:pointer-events-none data-disabled:opacity-50 [&_ng-icon]:pointer-events-none [&_ng-icon]:shrink-0 hover:bg-muted hover:text-foreground dark:hover:bg-muted/50 aria-expanded:bg-muted aria-expanded:text-foreground h-9 gap-1.5 px-3 has-data-[icon=inline-end]:pe-2.5 has-data-[icon=inline-start]:ps-2.5 cdk-menu-trigger min-h-11",
+    499,
+    84,
+    84
+  ]
+]
+- main:
+  - region "Gestión de clientes":
+    - heading "Clientes" [level=1]
+    - paragraph: Consulta y administra los registros locales.
+    - button "Crear cliente"
+    - form "Filtros de colección":
+      - text: Buscar por nombre o correo
+      - searchbox "Buscar por nombre o correo"
+      - text: Estado
+      - combobox "Estado":
+        - option "Todos" [selected]
+        - option "Activo"
+        - option "Inactivo"
+      - button "Buscar"
+      - button "Limpiar filtros"
+    - status: 18 resultados.
+    - region "Listado de clientes — estado de la colección":
+      - region "Listado de clientes":
+        - table "Listado de clientes":
+          - caption: Listado de clientes
+          - rowgroup:
+            - row "Ordenar por Nombre Ordenar por Correo Estado Acciones":
+              - columnheader "Ordenar por Nombre":
+                - button "Ordenar por Nombre": Nombre
+              - columnheader "Ordenar por Correo":
+                - button "Ordenar por Correo": Correo
+              - columnheader "Estado"
+              - columnheader "Acciones"
+          - rowgroup:
+            - row "Ana contacto1@example.test Activo Acciones de Ana":
+              - cell "Ana"
+              - cell "contacto1@example.test"
+              - cell "Activo"
+              - cell "Acciones de Ana":
+                - button "Acciones de Ana": Acciones
+            - row "Bruno contacto2@example.test Inactivo Acciones de Bruno":
+              - cell "Bruno"
+              - cell "contacto2@example.test"
+              - cell "Inactivo"
+              - cell "Acciones de Bruno":
+                - button "Acciones de Bruno": Acciones
+            - row "Camila contacto3@example.test Activo Acciones de Camila":
+              - cell "Camila"
+              - cell "contacto3@example.test"
+              - cell "Activo"
+              - cell "Acciones de Camila":
+                - button "Acciones de Camila": Acciones
+            - row "Diego contacto4@example.test Inactivo Acciones de Diego":
+              - cell "Diego"
+              - cell "contacto4@example.test"
+              - cell "Inactivo"
+              - cell "Acciones de Diego":
+                - button "Acciones de Diego": Acciones
+            - row "Elena contacto5@example.test Activo Acciones de Elena":
+              - cell "Elena"
+              - cell "contacto5@example.test"
+              - cell "Activo"
+              - cell "Acciones de Elena":
+                - button "Acciones de Elena": Acciones
+      - navigation "Páginas de la colección":
+        - list:
+          - listitem:
+            - button "Anterior" [disabled]
+          - listitem: Página 1 de 4
+          - listitem:
+            - button "Siguiente"
+    - status
+    - group: Escenarios del ensayo

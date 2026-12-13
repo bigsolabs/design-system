@@ -1,0 +1,647 @@
+{
+  "artefacto": "bigso-ui-p0-luma-accesible.tgz",
+  "elementos": [
+    {
+      "id": "C01",
+      "nombre": "Button — primary, secondary, ghost, destructive, sm/md/lg, disabled, loading",
+      "categoria": "componente",
+      "estado": "piloto",
+      "exports": [
+        "BigsoButtonComponent",
+        "HlmButtonImports"
+      ],
+      "paquete": "@bigso/ui",
+      "documentacion": "docs/catalogo-p0.md",
+      "ejemplo": "apps/p0-demo/src/main.ts",
+      "pruebas": "docs/verificaciones/luma-css-formularios-botones.md",
+      "advertencia": "Integrado en UI como candidato local; la evidencia enlazada cubre la sección, no acredita todas las variantes ni estabilidad por ID."
+    },
+    {
+      "id": "C02",
+      "nombre": "IconButton — acción y navegación auxiliar",
+      "categoria": "componente",
+      "estado": "piloto",
+      "exports": [
+        "BigsoButtonComponent",
+        "BigsoIconComponent"
+      ],
+      "paquete": "@bigso/ui",
+      "documentacion": "docs/catalogo-p0.md",
+      "ejemplo": "apps/p0-demo/src/main.ts",
+      "pruebas": "docs/verificaciones/luma-css-formularios-botones.md",
+      "advertencia": "Integrado en UI como candidato local; la evidencia enlazada cubre la sección, no acredita todas las variantes ni estabilidad por ID."
+    },
+    {
+      "id": "C03",
+      "nombre": "Input — text/email/search, readonly, required, disabled, error",
+      "categoria": "componente",
+      "estado": "piloto",
+      "exports": [
+        "HlmInputImports",
+        "BigsoTextFieldComponent"
+      ],
+      "paquete": "@bigso/ui",
+      "documentacion": "docs/catalogo-p0.md",
+      "ejemplo": "apps/p0-demo/src/clients.ts",
+      "pruebas": "docs/verificaciones/luma-css-formularios-botones.md",
+      "advertencia": "Integrado en UI como candidato local; la evidencia enlazada cubre la sección, no acredita todas las variantes ni estabilidad por ID."
+    },
+    {
+      "id": "C04",
+      "nombre": "Field/Label — etiqueta, ayuda, error",
+      "categoria": "componente",
+      "estado": "piloto",
+      "exports": [
+        "HlmFieldImports",
+        "HlmLabelImports"
+      ],
+      "paquete": "@bigso/ui",
+      "documentacion": "docs/catalogo-p0.md",
+      "ejemplo": "apps/p0-demo/src/clients.ts",
+      "pruebas": "docs/verificaciones/luma-css-formularios-botones.md",
+      "advertencia": "Integrado en UI como candidato local; la evidencia enlazada cubre la sección, no acredita todas las variantes ni estabilidad por ID."
+    },
+    {
+      "id": "C05",
+      "nombre": "NativeSelect — selección simple",
+      "categoria": "componente",
+      "estado": "piloto",
+      "exports": [
+        "HlmNativeSelectImports"
+      ],
+      "paquete": "@bigso/ui",
+      "documentacion": "docs/catalogo-p0.md",
+      "ejemplo": "apps/p0-demo/src/clients.ts",
+      "pruebas": "docs/verificaciones/luma-css-formularios-botones.md",
+      "advertencia": "Integrado en UI como candidato local; la evidencia enlazada cubre la sección, no acredita todas las variantes ni estabilidad por ID."
+    },
+    {
+      "id": "C06",
+      "nombre": "Textarea — nota opcional del cliente",
+      "categoria": "componente",
+      "estado": "piloto",
+      "exports": [
+        "HlmTextareaImports"
+      ],
+      "paquete": "@bigso/ui",
+      "documentacion": "docs/catalogo-p0.md",
+      "ejemplo": "apps/p0-demo/src/clients.ts",
+      "pruebas": "docs/verificaciones/luma-css-formularios-botones.md",
+      "advertencia": "Integrado en UI como candidato local; la evidencia enlazada cubre la sección, no acredita todas las variantes ni estabilidad por ID."
+    },
+    {
+      "id": "C07",
+      "nombre": "Checkbox — binario y mixto",
+      "categoria": "componente",
+      "estado": "piloto",
+      "exports": [
+        "HlmCheckboxImports",
+        "BigsoCheckboxComponent"
+      ],
+      "paquete": "@bigso/ui",
+      "documentacion": "docs/catalogo-p0.md",
+      "ejemplo": "apps/p0-demo/src/main.ts",
+      "pruebas": "docs/verificaciones/luma-css-formularios-botones.md",
+      "advertencia": "Integrado en UI como candidato local; la evidencia enlazada cubre la sección, no acredita todas las variantes ni estabilidad por ID."
+    },
+    {
+      "id": "C13",
+      "nombre": "Card — header/body/footer opcionales",
+      "categoria": "componente",
+      "estado": "piloto",
+      "exports": [
+        "HlmCardImports"
+      ],
+      "paquete": "@bigso/ui",
+      "documentacion": "docs/catalogo-p0.md",
+      "ejemplo": "apps/p0-demo/src/surfaces.ts",
+      "pruebas": "docs/verificaciones/luma-superficies.md",
+      "advertencia": "Integrado en UI como candidato local; la evidencia enlazada cubre la sección, no acredita todas las variantes ni estabilidad por ID."
+    },
+    {
+      "id": "C14",
+      "nombre": "Badge — neutral, éxito, advertencia, error",
+      "categoria": "componente",
+      "estado": "piloto",
+      "exports": [
+        "BigsoBadgeComponent"
+      ],
+      "paquete": "@bigso/ui",
+      "documentacion": "docs/catalogo-p0.md",
+      "ejemplo": "apps/p0-demo/src/surfaces.ts",
+      "pruebas": "docs/verificaciones/luma-superficies.md",
+      "advertencia": "Integrado en UI como candidato local; la evidencia enlazada cubre la sección, no acredita todas las variantes ni estabilidad por ID."
+    },
+    {
+      "id": "C17",
+      "nombre": "Dialog/AlertDialog — formulario, detalle y confirmación destructiva",
+      "categoria": "componente",
+      "estado": "piloto",
+      "exports": [
+        "HlmDialogImports"
+      ],
+      "paquete": "@bigso/ui",
+      "documentacion": "docs/catalogo-p0.md",
+      "ejemplo": "apps/p0-demo/src/clients.ts",
+      "pruebas": "docs/verificaciones/luma-crud.md",
+      "advertencia": "Integrado en UI como candidato local; la evidencia enlazada cubre la sección, no acredita todas las variantes ni estabilidad por ID."
+    },
+    {
+      "id": "C19",
+      "nombre": "Dropdown/Menu — acciones de fila",
+      "categoria": "componente",
+      "estado": "piloto",
+      "exports": [
+        "HlmDropdownMenuImports"
+      ],
+      "paquete": "@bigso/ui",
+      "documentacion": "docs/catalogo-p0.md",
+      "ejemplo": "apps/p0-demo/src/main.ts",
+      "pruebas": "docs/verificaciones/luma-bloques.md",
+      "advertencia": "Integrado en UI como candidato local; la evidencia enlazada cubre la sección, no acredita todas las variantes ni estabilidad por ID."
+    },
+    {
+      "id": "C24",
+      "nombre": "Breadcrumb — jerarquía simple",
+      "categoria": "componente",
+      "estado": "piloto",
+      "exports": [
+        "HlmBreadcrumbImports",
+        "BigsoLinkComponent"
+      ],
+      "paquete": "@bigso/ui",
+      "documentacion": "docs/catalogo-p0.md",
+      "ejemplo": "apps/p0-demo/src/main.ts",
+      "pruebas": "docs/verificaciones/luma-bloques.md",
+      "advertencia": "Integrado en UI como candidato local; la evidencia enlazada cubre la sección, no acredita todas las variantes ni estabilidad por ID."
+    },
+    {
+      "id": "C25",
+      "nombre": "Pagination — anterior/siguiente, actual y total",
+      "categoria": "componente",
+      "estado": "piloto",
+      "exports": [
+        "BigsoPaginationComponent"
+      ],
+      "paquete": "@bigso/ui",
+      "documentacion": "docs/catalogo-p0.md",
+      "ejemplo": "apps/p0-demo/src/main.ts",
+      "pruebas": "docs/verificaciones/luma-bloques.md",
+      "advertencia": "Integrado en UI como candidato local; la evidencia enlazada cubre la sección, no acredita todas las variantes ni estabilidad por ID."
+    },
+    {
+      "id": "C26",
+      "nombre": "Table — columnas, caption y orden",
+      "categoria": "componente",
+      "estado": "piloto",
+      "exports": [
+        "HlmTableImports"
+      ],
+      "paquete": "@bigso/ui",
+      "documentacion": "docs/catalogo-p0.md",
+      "ejemplo": "apps/p0-demo/src/main.ts",
+      "pruebas": "docs/verificaciones/luma-bloques.md",
+      "advertencia": "Integrado en UI como candidato local; la evidencia enlazada cubre la sección, no acredita todas las variantes ni estabilidad por ID."
+    },
+    {
+      "id": "C27",
+      "nombre": "Alert — información, éxito, advertencia, error",
+      "categoria": "componente",
+      "estado": "piloto",
+      "exports": [
+        "BigsoNoticeComponent"
+      ],
+      "paquete": "@bigso/ui",
+      "documentacion": "docs/catalogo-p0.md",
+      "ejemplo": "apps/p0-demo/src/surfaces.ts",
+      "pruebas": "docs/verificaciones/luma-superficies.md",
+      "advertencia": "Integrado en UI como candidato local; la evidencia enlazada cubre la sección, no acredita todas las variantes ni estabilidad por ID."
+    },
+    {
+      "id": "C29",
+      "nombre": "Skeleton — filas y contenido de tarjeta",
+      "categoria": "componente",
+      "estado": "piloto",
+      "exports": [
+        "HlmSkeletonImports"
+      ],
+      "paquete": "@bigso/ui",
+      "documentacion": "docs/catalogo-p0.md",
+      "ejemplo": "apps/p0-demo/src/main.ts",
+      "pruebas": "docs/verificaciones/luma-bloques.md",
+      "advertencia": "Integrado en UI como candidato local; la evidencia enlazada cubre la sección, no acredita todas las variantes ni estabilidad por ID."
+    },
+    {
+      "id": "C31",
+      "nombre": "Sidebar primitives — contenedor, trigger, grupos e items",
+      "categoria": "componente",
+      "estado": "piloto",
+      "exports": [
+        "BigsoAdminLayoutComponent"
+      ],
+      "paquete": "@bigso/ui",
+      "documentacion": "docs/catalogo-p0.md",
+      "ejemplo": "apps/p0-demo/src/main.ts",
+      "pruebas": "docs/verificaciones/luma-crud.md",
+      "advertencia": "Integrado en UI como candidato local; la evidencia enlazada cubre la sección, no acredita todas las variantes ni estabilidad por ID."
+    },
+    {
+      "id": "C35",
+      "nombre": "Link — navegación interna, externa y fragmento",
+      "categoria": "componente",
+      "estado": "piloto",
+      "exports": [
+        "BigsoLinkComponent"
+      ],
+      "paquete": "@bigso/ui",
+      "documentacion": "docs/catalogo-p0.md",
+      "ejemplo": "apps/p0-demo/src/clients.ts",
+      "pruebas": "docs/verificaciones/luma-crud.md",
+      "advertencia": "Integrado en UI como candidato local; la evidencia enlazada cubre la sección, no acredita todas las variantes ni estabilidad por ID."
+    },
+    {
+      "id": "B01",
+      "nombre": "AppSidebar",
+      "categoria": "bloque",
+      "estado": "piloto",
+      "exports": [
+        "BigsoAdminLayoutComponent"
+      ],
+      "paquete": "@bigso/ui",
+      "documentacion": "docs/catalogo-p0.md",
+      "ejemplo": "apps/p0-demo/src/clients.ts",
+      "pruebas": "docs/verificaciones/luma-crud.md",
+      "advertencia": "Integrado en UI como candidato local; la evidencia enlazada cubre la sección, no acredita todas las variantes ni estabilidad por ID."
+    },
+    {
+      "id": "B02",
+      "nombre": "GlobalHeader",
+      "categoria": "bloque",
+      "estado": "piloto",
+      "exports": [
+        "BigsoAdminLayoutComponent",
+        "BigsoProfileMenuComponent"
+      ],
+      "paquete": "@bigso/ui",
+      "documentacion": "docs/catalogo-p0.md",
+      "ejemplo": "apps/p0-demo/src/clients.ts",
+      "pruebas": "docs/verificaciones/luma-crud.md",
+      "advertencia": "Integrado en UI como candidato local; la evidencia enlazada cubre la sección, no acredita todas las variantes ni estabilidad por ID."
+    },
+    {
+      "id": "B03",
+      "nombre": "PageHeader",
+      "categoria": "bloque",
+      "estado": "piloto",
+      "exports": [
+        "BigsoPageHeaderComponent"
+      ],
+      "paquete": "@bigso/ui",
+      "documentacion": "docs/catalogo-p0.md",
+      "ejemplo": "apps/p0-demo/src/clients.ts",
+      "pruebas": "docs/verificaciones/luma-bloques.md",
+      "advertencia": "Integrado en UI como candidato local; la evidencia enlazada cubre la sección, no acredita todas las variantes ni estabilidad por ID."
+    },
+    {
+      "id": "B04",
+      "nombre": "FilterToolbar",
+      "categoria": "bloque",
+      "estado": "piloto",
+      "exports": [
+        "BigsoFilterToolbarComponent"
+      ],
+      "paquete": "@bigso/ui",
+      "documentacion": "docs/catalogo-p0.md",
+      "ejemplo": "apps/p0-demo/src/clients.ts",
+      "pruebas": "docs/verificaciones/luma-bloques.md",
+      "advertencia": "Integrado en UI como candidato local; la evidencia enlazada cubre la sección, no acredita todas las variantes ni estabilidad por ID."
+    },
+    {
+      "id": "B05",
+      "nombre": "DataTable",
+      "categoria": "bloque",
+      "estado": "piloto",
+      "exports": [
+        "BigsoDataTableComponent"
+      ],
+      "paquete": "@bigso/ui",
+      "documentacion": "docs/catalogo-p0.md",
+      "ejemplo": "apps/p0-demo/src/clients.ts",
+      "pruebas": "docs/verificaciones/luma-bloques.md",
+      "advertencia": "Integrado en UI como candidato local; la evidencia enlazada cubre la sección, no acredita todas las variantes ni estabilidad por ID."
+    },
+    {
+      "id": "B06",
+      "nombre": "EmptyState",
+      "categoria": "bloque",
+      "estado": "piloto",
+      "exports": [
+        "BigsoCollectionEmptyComponent"
+      ],
+      "paquete": "@bigso/ui",
+      "documentacion": "docs/catalogo-p0.md",
+      "ejemplo": "apps/p0-demo/src/blocks.ts",
+      "pruebas": "docs/verificaciones/luma-bloques.md",
+      "advertencia": "Integrado en UI como candidato local; la evidencia enlazada cubre la sección, no acredita todas las variantes ni estabilidad por ID."
+    },
+    {
+      "id": "B07",
+      "nombre": "ErrorState",
+      "categoria": "bloque",
+      "estado": "piloto",
+      "exports": [
+        "BigsoCollectionErrorComponent"
+      ],
+      "paquete": "@bigso/ui",
+      "documentacion": "docs/catalogo-p0.md",
+      "ejemplo": "apps/p0-demo/src/blocks.ts",
+      "pruebas": "docs/verificaciones/luma-bloques.md",
+      "advertencia": "Integrado en UI como candidato local; la evidencia enlazada cubre la sección, no acredita todas las variantes ni estabilidad por ID."
+    },
+    {
+      "id": "B08",
+      "nombre": "LoadingState",
+      "categoria": "bloque",
+      "estado": "piloto",
+      "exports": [
+        "BigsoCollectionLoadingComponent"
+      ],
+      "paquete": "@bigso/ui",
+      "documentacion": "docs/catalogo-p0.md",
+      "ejemplo": "apps/p0-demo/src/blocks.ts",
+      "pruebas": "docs/verificaciones/luma-bloques.md",
+      "advertencia": "Integrado en UI como candidato local; la evidencia enlazada cubre la sección, no acredita todas las variantes ni estabilidad por ID."
+    },
+    {
+      "id": "L01",
+      "nombre": "Application Shell",
+      "categoria": "layout",
+      "estado": "piloto",
+      "exports": [
+        "BigsoAdminLayoutComponent"
+      ],
+      "paquete": "@bigso/ui",
+      "documentacion": "docs/catalogo-p0.md",
+      "ejemplo": "apps/p0-demo/src/clients.ts",
+      "pruebas": "docs/verificaciones/luma-crud.md",
+      "advertencia": "Integrado en UI como candidato local; la evidencia enlazada cubre la sección, no acredita todas las variantes ni estabilidad por ID."
+    },
+    {
+      "id": "L03",
+      "nombre": "Collection CRUD",
+      "categoria": "layout",
+      "estado": "piloto",
+      "exports": [
+        "BigsoPageHeaderComponent",
+        "BigsoFilterToolbarComponent",
+        "BigsoDataTableComponent",
+        "HlmDialogImports"
+      ],
+      "paquete": "@bigso/ui",
+      "documentacion": "docs/catalogo-p0.md",
+      "ejemplo": "apps/p0-demo/src/clients.ts",
+      "pruebas": "docs/verificaciones/luma-crud.md",
+      "advertencia": "Integrado en UI como candidato local; la evidencia enlazada cubre la sección, no acredita todas las variantes ni estabilidad por ID."
+    },
+    {
+      "id": "LP01",
+      "nombre": "Stack",
+      "categoria": "convenio",
+      "estado": "piloto",
+      "exports": [],
+      "documentacion": "docs/fichas-p0-convenios-patrones.md#lp01",
+      "ejemplo": "apps/p0-demo/src/clients.ts",
+      "pruebas": "docs/verificaciones/evidencia-catalogo-p0.md#lp01",
+      "alcance_verificacion": "docs/verificaciones/evidencia-catalogo-p0.md#lp01",
+      "advertencia": "Evidencia acotada al caso registrado."
+    },
+    {
+      "id": "LP02",
+      "nombre": "Split",
+      "categoria": "convenio",
+      "estado": "piloto",
+      "exports": [],
+      "documentacion": "docs/fichas-p0-convenios-patrones.md#lp02",
+      "ejemplo": "apps/p0-demo/src/clients.ts",
+      "pruebas": "docs/verificaciones/evidencia-catalogo-p0.md#lp02",
+      "alcance_verificacion": "docs/verificaciones/evidencia-catalogo-p0.md#lp02",
+      "advertencia": "Evidencia acotada al caso registrado."
+    },
+    {
+      "id": "LP03",
+      "nombre": "Grid",
+      "categoria": "convenio",
+      "estado": "piloto",
+      "exports": [],
+      "documentacion": "docs/fichas-p0-convenios-patrones.md#lp03",
+      "ejemplo": "apps/p0-demo/src/clients.ts",
+      "pruebas": "docs/verificaciones/evidencia-catalogo-p0.md#lp03",
+      "alcance_verificacion": "docs/verificaciones/evidencia-catalogo-p0.md#lp03",
+      "advertencia": "Evidencia acotada al caso registrado."
+    },
+    {
+      "id": "LP04",
+      "nombre": "Gallery",
+      "categoria": "convenio",
+      "estado": "piloto-documental",
+      "exports": [],
+      "documentacion": "docs/fichas-p0-convenios-patrones.md#lp04",
+      "ejemplo": "docs/fichas-p0-convenios-patrones.md#lp04",
+      "pruebas": null,
+      "alcance_verificacion": "docs/verificaciones/evidencia-catalogo-p0.md#lp04",
+      "advertencia": "Gallery está fuera de L03 y tiene ejemplo documental."
+    },
+    {
+      "id": "LP05",
+      "nombre": "Center",
+      "categoria": "convenio",
+      "estado": "piloto",
+      "exports": [],
+      "documentacion": "docs/fichas-p0-convenios-patrones.md#lp05",
+      "ejemplo": "apps/p0-demo/src/surfaces.ts",
+      "pruebas": "docs/verificaciones/evidencia-catalogo-p0.md#lp05",
+      "alcance_verificacion": "docs/verificaciones/evidencia-catalogo-p0.md#lp05",
+      "advertencia": "Evidencia acotada al caso registrado."
+    },
+    {
+      "id": "LP06",
+      "nombre": "Cluster",
+      "categoria": "convenio",
+      "estado": "piloto",
+      "exports": [],
+      "documentacion": "docs/fichas-p0-convenios-patrones.md#lp06",
+      "ejemplo": "apps/p0-demo/src/clients.ts",
+      "pruebas": "docs/verificaciones/evidencia-catalogo-p0.md#lp06",
+      "alcance_verificacion": "docs/verificaciones/evidencia-catalogo-p0.md#lp06",
+      "advertencia": "Evidencia acotada al caso registrado."
+    },
+    {
+      "id": "LP07",
+      "nombre": "Container",
+      "categoria": "convenio",
+      "estado": "piloto",
+      "exports": [],
+      "documentacion": "docs/fichas-p0-convenios-patrones.md#lp07",
+      "ejemplo": "apps/p0-demo/src/clients.ts",
+      "pruebas": "docs/verificaciones/evidencia-catalogo-p0.md#lp07",
+      "alcance_verificacion": "docs/verificaciones/evidencia-catalogo-p0.md#lp07",
+      "advertencia": "Evidencia acotada al caso registrado."
+    },
+    {
+      "id": "LP08",
+      "nombre": "Level",
+      "categoria": "convenio",
+      "estado": "piloto",
+      "exports": [],
+      "documentacion": "docs/fichas-p0-convenios-patrones.md#lp08",
+      "ejemplo": "apps/p0-demo/src/clients.ts",
+      "pruebas": "docs/verificaciones/evidencia-catalogo-p0.md#lp08",
+      "alcance_verificacion": "docs/verificaciones/evidencia-catalogo-p0.md#lp08",
+      "advertencia": "Evidencia acotada al caso registrado."
+    },
+    {
+      "id": "P01",
+      "nombre": "Navigation",
+      "categoria": "patrón",
+      "estado": "piloto",
+      "exports": [],
+      "documentacion": "docs/fichas-p0-convenios-patrones.md#p01",
+      "ejemplo": "apps/p0-demo/src/clients.ts",
+      "pruebas": "docs/verificaciones/evidencia-catalogo-p0.md#p01",
+      "alcance_verificacion": "docs/verificaciones/evidencia-catalogo-p0.md#p01",
+      "advertencia": "Evidencia acotada al caso registrado."
+    },
+    {
+      "id": "P02",
+      "nombre": "Filtering",
+      "categoria": "patrón",
+      "estado": "piloto",
+      "exports": [],
+      "documentacion": "docs/fichas-p0-convenios-patrones.md#p02",
+      "ejemplo": "apps/p0-demo/src/clients.ts",
+      "pruebas": "docs/verificaciones/evidencia-catalogo-p0.md#p02",
+      "alcance_verificacion": "docs/verificaciones/evidencia-catalogo-p0.md#p02",
+      "advertencia": "Evidencia acotada al caso registrado."
+    },
+    {
+      "id": "P03",
+      "nombre": "Search",
+      "categoria": "patrón",
+      "estado": "piloto",
+      "exports": [],
+      "documentacion": "docs/fichas-p0-convenios-patrones.md#p03",
+      "ejemplo": "apps/p0-demo/src/clients.ts",
+      "pruebas": "docs/verificaciones/evidencia-catalogo-p0.md#p03",
+      "alcance_verificacion": "docs/verificaciones/evidencia-catalogo-p0.md#p03",
+      "advertencia": "Evidencia acotada al caso registrado."
+    },
+    {
+      "id": "P04",
+      "nombre": "CRUD",
+      "categoria": "patrón",
+      "estado": "piloto",
+      "exports": [],
+      "documentacion": "docs/fichas-p0-convenios-patrones.md#p04",
+      "ejemplo": "apps/p0-demo/src/clients.ts",
+      "pruebas": "docs/verificaciones/evidencia-catalogo-p0.md#p04",
+      "alcance_verificacion": "docs/verificaciones/evidencia-catalogo-p0.md#p04",
+      "advertencia": "Evidencia acotada al caso registrado."
+    },
+    {
+      "id": "P05",
+      "nombre": "Forms",
+      "categoria": "patrón",
+      "estado": "piloto",
+      "exports": [],
+      "documentacion": "docs/fichas-p0-convenios-patrones.md#p05",
+      "ejemplo": "apps/p0-demo/src/clients.ts",
+      "pruebas": "docs/verificaciones/evidencia-catalogo-p0.md#p05",
+      "alcance_verificacion": "docs/verificaciones/evidencia-catalogo-p0.md#p05",
+      "advertencia": "Evidencia acotada al caso registrado."
+    },
+    {
+      "id": "P07",
+      "nombre": "Confirmation",
+      "categoria": "patrón",
+      "estado": "piloto",
+      "exports": [],
+      "documentacion": "docs/fichas-p0-convenios-patrones.md#p07",
+      "ejemplo": "apps/p0-demo/src/clients.ts",
+      "pruebas": "docs/verificaciones/evidencia-catalogo-p0.md#p07",
+      "alcance_verificacion": "docs/verificaciones/evidencia-catalogo-p0.md#p07",
+      "advertencia": "Evidencia acotada al caso registrado."
+    },
+    {
+      "id": "P08",
+      "nombre": "Feedback",
+      "categoria": "patrón",
+      "estado": "piloto",
+      "exports": [],
+      "documentacion": "docs/fichas-p0-convenios-patrones.md#p08",
+      "ejemplo": "apps/p0-demo/src/clients.ts",
+      "pruebas": "docs/verificaciones/evidencia-catalogo-p0.md#p08",
+      "alcance_verificacion": "docs/verificaciones/evidencia-catalogo-p0.md#p08",
+      "advertencia": "Evidencia acotada al caso registrado."
+    },
+    {
+      "id": "P10",
+      "nombre": "Responsive",
+      "categoria": "patrón",
+      "estado": "piloto",
+      "exports": [],
+      "documentacion": "docs/fichas-p0-convenios-patrones.md#p10",
+      "ejemplo": "apps/p0-demo/src/clients.ts",
+      "pruebas": "docs/verificaciones/evidencia-catalogo-p0.md#p10",
+      "alcance_verificacion": "docs/verificaciones/evidencia-catalogo-p0.md#p10",
+      "advertencia": "Evidencia acotada al caso registrado."
+    },
+    {
+      "id": "P13",
+      "nombre": "Data presentation",
+      "categoria": "patrón",
+      "estado": "piloto",
+      "exports": [],
+      "documentacion": "docs/fichas-p0-convenios-patrones.md#p13",
+      "ejemplo": "apps/p0-demo/src/clients.ts",
+      "pruebas": "docs/verificaciones/evidencia-catalogo-p0.md#p13",
+      "alcance_verificacion": "docs/verificaciones/evidencia-catalogo-p0.md#p13",
+      "advertencia": "Evidencia acotada al caso registrado."
+    },
+    {
+      "id": "P14",
+      "nombre": "Accessibility",
+      "categoria": "patrón",
+      "estado": "piloto",
+      "exports": [],
+      "documentacion": "docs/fichas-p0-convenios-patrones.md#p14",
+      "ejemplo": "apps/p0-demo/src/clients.ts",
+      "pruebas": "docs/verificaciones/evidencia-catalogo-p0.md#p14",
+      "alcance_verificacion": "docs/verificaciones/evidencia-catalogo-p0.md#p14",
+      "advertencia": "Evidencia acotada al caso registrado."
+    },
+    {
+      "id": "P15",
+      "nombre": "Overlays",
+      "categoria": "patrón",
+      "estado": "piloto",
+      "exports": [],
+      "documentacion": "docs/fichas-p0-convenios-patrones.md#p15",
+      "ejemplo": "apps/p0-demo/src/clients.ts",
+      "pruebas": "docs/verificaciones/evidencia-catalogo-p0.md#p15",
+      "alcance_verificacion": "docs/verificaciones/evidencia-catalogo-p0.md#p15",
+      "advertencia": "Evidencia acotada al caso registrado."
+    },
+    {
+      "id": "P16",
+      "nombre": "Theming",
+      "categoria": "patrón",
+      "estado": "piloto",
+      "exports": [],
+      "documentacion": "docs/fichas-p0-convenios-patrones.md#p16",
+      "ejemplo": "apps/p0-demo/src/clients.ts",
+      "pruebas": "docs/verificaciones/evidencia-catalogo-p0.md#p16",
+      "alcance_verificacion": "docs/verificaciones/evidencia-catalogo-p0.md#p16",
+      "advertencia": "Evidencia acotada al caso registrado."
+    }
+  ]
+}

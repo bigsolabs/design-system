@@ -1,0 +1,956 @@
+[
+  {
+    "width": 375,
+    "theme": "light",
+    "state": "lista",
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": [],
+    "passes": 31
+  },
+  {
+    "width": 375,
+    "theme": "light",
+    "state": "formulario-invalido",
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-hidden-focus",
+        "impact": "serious",
+        "description": "Ensure aria-hidden elements are not focusable nor contain focusable elements",
+        "nodes": [
+          {
+            "target": [
+              "starter-admin"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          },
+          {
+            "target": [
+              ".cdk-visually-hidden.cdk-focus-trap-anchor[aria-hidden=\"true\"]:nth-child(1)"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          },
+          {
+            "target": [
+              ".cdk-visually-hidden.cdk-focus-trap-anchor[aria-hidden=\"true\"]:nth-child(3)"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          }
+        ]
+      }
+    ],
+    "passes": 23
+  },
+  {
+    "width": 375,
+    "theme": "light",
+    "state": "detalle",
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-hidden-focus",
+        "impact": "serious",
+        "description": "Ensure aria-hidden elements are not focusable nor contain focusable elements",
+        "nodes": [
+          {
+            "target": [
+              "starter-admin"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          },
+          {
+            "target": [
+              ".cdk-visually-hidden.cdk-focus-trap-anchor[aria-hidden=\"true\"]:nth-child(1)"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          },
+          {
+            "target": [
+              ".cdk-visually-hidden.cdk-focus-trap-anchor[aria-hidden=\"true\"]:nth-child(3)"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          }
+        ]
+      }
+    ],
+    "passes": 22
+  },
+  {
+    "width": 375,
+    "theme": "light",
+    "state": "confirmacion",
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-hidden-focus",
+        "impact": "serious",
+        "description": "Ensure aria-hidden elements are not focusable nor contain focusable elements",
+        "nodes": [
+          {
+            "target": [
+              "starter-admin"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          },
+          {
+            "target": [
+              ".cdk-visually-hidden.cdk-focus-trap-anchor[aria-hidden=\"true\"]:nth-child(1)"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          },
+          {
+            "target": [
+              ".cdk-visually-hidden.cdk-focus-trap-anchor[aria-hidden=\"true\"]:nth-child(3)"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          }
+        ]
+      }
+    ],
+    "passes": 19
+  },
+  {
+    "width": 375,
+    "theme": "light",
+    "state": "sin-resultados",
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": [],
+    "passes": 28
+  },
+  {
+    "width": 375,
+    "theme": "light",
+    "state": "carga",
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "nodes": [
+          {
+            "target": [
+              "#clients-search"
+            ],
+            "summary": "Fix any of the following:\n  Element has no value; test color contrast with a value entered"
+          },
+          {
+            "target": [
+              "#clients-status"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          },
+          {
+            "target": [
+              "bigso-button[type=\"submit\"] > .bg-primary.text-primary-foreground.hover\\:bg-\\[var\\(--color-brand-hover\\)\\] > .button__content"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          }
+        ]
+      }
+    ],
+    "passes": 28
+  },
+  {
+    "width": 375,
+    "theme": "light",
+    "state": "error",
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "nodes": [
+          {
+            "target": [
+              "h1"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          }
+        ]
+      }
+    ],
+    "passes": 28
+  },
+  {
+    "width": 375,
+    "theme": "light",
+    "state": "vacio",
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "nodes": [
+          {
+            "target": [
+              "h1"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          }
+        ]
+      }
+    ],
+    "passes": 28
+  },
+  {
+    "width": 375,
+    "theme": "dark",
+    "state": "lista",
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": [],
+    "passes": 31
+  },
+  {
+    "width": 375,
+    "theme": "dark",
+    "state": "formulario-invalido",
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-hidden-focus",
+        "impact": "serious",
+        "description": "Ensure aria-hidden elements are not focusable nor contain focusable elements",
+        "nodes": [
+          {
+            "target": [
+              "starter-admin"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          },
+          {
+            "target": [
+              ".cdk-visually-hidden.cdk-focus-trap-anchor[aria-hidden=\"true\"]:nth-child(1)"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          },
+          {
+            "target": [
+              ".cdk-visually-hidden.cdk-focus-trap-anchor[aria-hidden=\"true\"]:nth-child(3)"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          }
+        ]
+      }
+    ],
+    "passes": 23
+  },
+  {
+    "width": 375,
+    "theme": "dark",
+    "state": "detalle",
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-hidden-focus",
+        "impact": "serious",
+        "description": "Ensure aria-hidden elements are not focusable nor contain focusable elements",
+        "nodes": [
+          {
+            "target": [
+              "starter-admin"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          },
+          {
+            "target": [
+              ".cdk-visually-hidden.cdk-focus-trap-anchor[aria-hidden=\"true\"]:nth-child(1)"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          },
+          {
+            "target": [
+              ".cdk-visually-hidden.cdk-focus-trap-anchor[aria-hidden=\"true\"]:nth-child(3)"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          }
+        ]
+      }
+    ],
+    "passes": 22
+  },
+  {
+    "width": 375,
+    "theme": "dark",
+    "state": "confirmacion",
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-hidden-focus",
+        "impact": "serious",
+        "description": "Ensure aria-hidden elements are not focusable nor contain focusable elements",
+        "nodes": [
+          {
+            "target": [
+              "starter-admin"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          },
+          {
+            "target": [
+              ".cdk-visually-hidden.cdk-focus-trap-anchor[aria-hidden=\"true\"]:nth-child(1)"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          },
+          {
+            "target": [
+              ".cdk-visually-hidden.cdk-focus-trap-anchor[aria-hidden=\"true\"]:nth-child(3)"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          }
+        ]
+      }
+    ],
+    "passes": 19
+  },
+  {
+    "width": 375,
+    "theme": "dark",
+    "state": "sin-resultados",
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": [],
+    "passes": 28
+  },
+  {
+    "width": 375,
+    "theme": "dark",
+    "state": "carga",
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "nodes": [
+          {
+            "target": [
+              "#clients-search"
+            ],
+            "summary": "Fix any of the following:\n  Element has no value; test color contrast with a value entered"
+          },
+          {
+            "target": [
+              "#clients-status"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          },
+          {
+            "target": [
+              "bigso-button[type=\"submit\"] > .bg-primary.text-primary-foreground.hover\\:bg-\\[var\\(--color-brand-hover\\)\\] > .button__content"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          }
+        ]
+      }
+    ],
+    "passes": 28
+  },
+  {
+    "width": 375,
+    "theme": "dark",
+    "state": "error",
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "nodes": [
+          {
+            "target": [
+              "h1"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          }
+        ]
+      }
+    ],
+    "passes": 28
+  },
+  {
+    "width": 375,
+    "theme": "dark",
+    "state": "vacio",
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "nodes": [
+          {
+            "target": [
+              "h1"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          }
+        ]
+      }
+    ],
+    "passes": 28
+  },
+  {
+    "width": 1440,
+    "theme": "light",
+    "state": "lista",
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": [],
+    "passes": 30
+  },
+  {
+    "width": 1440,
+    "theme": "light",
+    "state": "formulario-invalido",
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-hidden-focus",
+        "impact": "serious",
+        "description": "Ensure aria-hidden elements are not focusable nor contain focusable elements",
+        "nodes": [
+          {
+            "target": [
+              "starter-admin"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          },
+          {
+            "target": [
+              ".cdk-visually-hidden.cdk-focus-trap-anchor[aria-hidden=\"true\"]:nth-child(1)"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          },
+          {
+            "target": [
+              ".cdk-visually-hidden.cdk-focus-trap-anchor[aria-hidden=\"true\"]:nth-child(3)"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "nodes": [
+          {
+            "target": [
+              "span[bigsoadminbrand=\"\"]"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          },
+          {
+            "target": [
+              ".h-8"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          },
+          {
+            "target": [
+              ".active\\:bg-sidebar-accent > span"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          }
+        ]
+      }
+    ],
+    "passes": 23
+  },
+  {
+    "width": 1440,
+    "theme": "light",
+    "state": "detalle",
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-hidden-focus",
+        "impact": "serious",
+        "description": "Ensure aria-hidden elements are not focusable nor contain focusable elements",
+        "nodes": [
+          {
+            "target": [
+              "starter-admin"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          },
+          {
+            "target": [
+              ".cdk-visually-hidden.cdk-focus-trap-anchor[aria-hidden=\"true\"]:nth-child(1)"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          },
+          {
+            "target": [
+              ".cdk-visually-hidden.cdk-focus-trap-anchor[aria-hidden=\"true\"]:nth-child(3)"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "nodes": [
+          {
+            "target": [
+              "span[bigsoadminbrand=\"\"]"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          },
+          {
+            "target": [
+              ".h-8"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          },
+          {
+            "target": [
+              ".active\\:bg-sidebar-accent > span"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          }
+        ]
+      }
+    ],
+    "passes": 22
+  },
+  {
+    "width": 1440,
+    "theme": "light",
+    "state": "confirmacion",
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-hidden-focus",
+        "impact": "serious",
+        "description": "Ensure aria-hidden elements are not focusable nor contain focusable elements",
+        "nodes": [
+          {
+            "target": [
+              "starter-admin"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          },
+          {
+            "target": [
+              ".cdk-visually-hidden.cdk-focus-trap-anchor[aria-hidden=\"true\"]:nth-child(1)"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          },
+          {
+            "target": [
+              ".cdk-visually-hidden.cdk-focus-trap-anchor[aria-hidden=\"true\"]:nth-child(3)"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "nodes": [
+          {
+            "target": [
+              "span[bigsoadminbrand=\"\"]"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          },
+          {
+            "target": [
+              ".h-8"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          },
+          {
+            "target": [
+              ".active\\:bg-sidebar-accent > span"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          }
+        ]
+      }
+    ],
+    "passes": 19
+  },
+  {
+    "width": 1440,
+    "theme": "light",
+    "state": "sin-resultados",
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": [],
+    "passes": 28
+  },
+  {
+    "width": 1440,
+    "theme": "light",
+    "state": "carga",
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": [],
+    "passes": 28
+  },
+  {
+    "width": 1440,
+    "theme": "light",
+    "state": "error",
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": [],
+    "passes": 28
+  },
+  {
+    "width": 1440,
+    "theme": "light",
+    "state": "vacio",
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": [],
+    "passes": 28
+  },
+  {
+    "width": 1440,
+    "theme": "dark",
+    "state": "lista",
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": [],
+    "passes": 30
+  },
+  {
+    "width": 1440,
+    "theme": "dark",
+    "state": "formulario-invalido",
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-hidden-focus",
+        "impact": "serious",
+        "description": "Ensure aria-hidden elements are not focusable nor contain focusable elements",
+        "nodes": [
+          {
+            "target": [
+              "starter-admin"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          },
+          {
+            "target": [
+              ".cdk-visually-hidden.cdk-focus-trap-anchor[aria-hidden=\"true\"]:nth-child(1)"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          },
+          {
+            "target": [
+              ".cdk-visually-hidden.cdk-focus-trap-anchor[aria-hidden=\"true\"]:nth-child(3)"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "nodes": [
+          {
+            "target": [
+              "span[bigsoadminbrand=\"\"]"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          },
+          {
+            "target": [
+              ".h-8"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          },
+          {
+            "target": [
+              ".active\\:bg-sidebar-accent > span"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          }
+        ]
+      }
+    ],
+    "passes": 23
+  },
+  {
+    "width": 1440,
+    "theme": "dark",
+    "state": "detalle",
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-hidden-focus",
+        "impact": "serious",
+        "description": "Ensure aria-hidden elements are not focusable nor contain focusable elements",
+        "nodes": [
+          {
+            "target": [
+              "starter-admin"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          },
+          {
+            "target": [
+              ".cdk-visually-hidden.cdk-focus-trap-anchor[aria-hidden=\"true\"]:nth-child(1)"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          },
+          {
+            "target": [
+              ".cdk-visually-hidden.cdk-focus-trap-anchor[aria-hidden=\"true\"]:nth-child(3)"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "nodes": [
+          {
+            "target": [
+              "span[bigsoadminbrand=\"\"]"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          },
+          {
+            "target": [
+              ".h-8"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          },
+          {
+            "target": [
+              ".active\\:bg-sidebar-accent > span"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          }
+        ]
+      }
+    ],
+    "passes": 22
+  },
+  {
+    "width": 1440,
+    "theme": "dark",
+    "state": "confirmacion",
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "aria-hidden-focus",
+        "impact": "serious",
+        "description": "Ensure aria-hidden elements are not focusable nor contain focusable elements",
+        "nodes": [
+          {
+            "target": [
+              "starter-admin"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          },
+          {
+            "target": [
+              ".cdk-visually-hidden.cdk-focus-trap-anchor[aria-hidden=\"true\"]:nth-child(1)"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          },
+          {
+            "target": [
+              ".cdk-visually-hidden.cdk-focus-trap-anchor[aria-hidden=\"true\"]:nth-child(3)"
+            ],
+            "summary": "Fix all of the following:\n  Check that focusable elements are not tabbable in the current state"
+          }
+        ]
+      },
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+        "nodes": [
+          {
+            "target": [
+              "span[bigsoadminbrand=\"\"]"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          },
+          {
+            "target": [
+              ".h-8"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          },
+          {
+            "target": [
+              ".active\\:bg-sidebar-accent > span"
+            ],
+            "summary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+          }
+        ]
+      }
+    ],
+    "passes": 19
+  },
+  {
+    "width": 1440,
+    "theme": "dark",
+    "state": "sin-resultados",
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": [],
+    "passes": 28
+  },
+  {
+    "width": 1440,
+    "theme": "dark",
+    "state": "carga",
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": [],
+    "passes": 28
+  },
+  {
+    "width": 1440,
+    "theme": "dark",
+    "state": "error",
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": [],
+    "passes": 28
+  },
+  {
+    "width": 1440,
+    "theme": "dark",
+    "state": "vacio",
+    "engine": {
+      "name": "axe-core",
+      "version": "4.14.1"
+    },
+    "violations": [],
+    "incomplete": [],
+    "passes": 28
+  }
+]

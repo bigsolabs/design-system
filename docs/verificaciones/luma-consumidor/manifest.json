@@ -1,0 +1,70 @@
+[
+  {
+    "file": "prueba.cjs",
+    "sha256": "429ef96cc5c535298e312f21c423f1ed83aee1f9601ed1810253dda3b73a2af3"
+  },
+  {
+    "file": "preparar.py",
+    "sha256": "ccb61073cd072b74a359286df75b53bdffc9fa46c93a707693d4e7d8d43bf1c3"
+  },
+  {
+    "file": "luma-375-light.png",
+    "sha256": "ba05fe6a2d141c4c6ad1000a46c3319c4242878fa004d209b6a4a8eb581c02a0"
+  },
+  {
+    "file": "luma-768-dark.png",
+    "sha256": "ec3872437efbe7b09451b01414c44a126573ca8ee60f4e5cc50ca2109b7b7f62"
+  },
+  {
+    "file": "probe-pack.json",
+    "sha256": "e57fdbfa5b10c4771f6823ae8962c51885b7e3ea1171b951e8001fc3d06dfced"
+  },
+  {
+    "file": "luma-1024-light.png",
+    "sha256": "755237212aa1247f848d68bedb8318c716526a5f7266f82c74903b595975087e"
+  },
+  {
+    "file": "luma-768-light.png",
+    "sha256": "54e8b4dcb93112eb8301abcf3512f69531d58bb5400edf093886eb9bc1321813"
+  },
+  {
+    "file": "tokens-pack.json",
+    "sha256": "1d9556c91066b290f9aac481cad25b7e9f1eeaf815f7bfdd2a2280391eb4a449"
+  },
+  {
+    "file": "luma-1024-dark.png",
+    "sha256": "580a1ae9f10cd743bf8e11d775882f833633a1d08bb0c4d5863d7f8f5aa8b4b4"
+  },
+  {
+    "file": "generar.cjs",
+    "sha256": "337d94790c1294c2aee15bee028a5c3e786bd7f1c564d1fb5c2518d893542c75"
+  },
+  {
+    "file": "luma-1440-light.png",
+    "sha256": "603cba42d5a29f92341dfec75205c3b3503dd4c134fe5b3e578ee2222d33aa6d"
+  },
+  {
+    "file": "consumer-build.log",
+    "sha256": "226f1131a8a29c5882e7993b14b9057488957b21f5d69d7c177d3f3af0162276"
+  },
+  {
+    "file": "resultados.json",
+    "sha256": "67d604f138aee21107d1ac6732843c3dc99d85c7695ae0957e0007d9d809931a"
+  },
+  {
+    "file": "fuentes-prueba.tar.gz",
+    "sha256": "c1959fd262a57221345d7ce29bb09ec227ae7a78db4a85a5772d37c117438fa8"
+  },
+  {
+    "file": "luma-375-dark.png",
+    "sha256": "2b1c25ec74e38df02e920cc7e8c16fb85681adf1fd297505616e8f0620930937"
+  },
+  {
+    "file": "peers.json",
+    "sha256": "f38093bf3512165fe2e8a288792f9f6d3e486ebd6ccdb738cb96aa00648fb608"
+  },
+  {
+    "file": "luma-1440-dark.png",
+    "sha256": "4aaea1855ecece85b7b73479e899d6d7269770e1352571a628f0df2462a17c2d"
+  }
+]

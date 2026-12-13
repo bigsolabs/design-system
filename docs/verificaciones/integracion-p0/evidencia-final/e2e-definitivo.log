@@ -1,0 +1,16 @@
+[WebServer] (node:37783) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] Prebundling has been configured but will not be used because scripts optimization is enabled.
+[WebServer] Hot Module Replacement (HMR) is disabled because the 'outputHashing' option is set to 'all'. HMR is incompatible with this setting.
+[WebServer] (node:37783) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 3 tests using 1 worker
+
+(node:37799) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  1 tests-e2e/portal.spec.ts:169:1 › profile menu trigger name includes its visible avatar initials (416ms)
+  ✓  2 tests-e2e/portal.spec.ts:178:1 › sends only a tenant selected from authenticated context (296ms)
+  ✓  3 tests-e2e/portal.spec.ts:430:1 › existing role editor reads the current text field value (194ms)
+
+  3 passed (5.4s)

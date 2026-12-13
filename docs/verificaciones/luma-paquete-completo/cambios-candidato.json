@@ -1,0 +1,462 @@
+[
+  {
+    "path": "package.json",
+    "kind": "modified",
+    "sha256": "778eefb993e09a9adf63a2041804b383d5571050ec401fe434d3dfc5444efc0b"
+  },
+  {
+    "path": "projects/ui-angular/src/public-api.ts",
+    "kind": "modified",
+    "sha256": "bd5d195b8c18dbcb8a6abe33dca9d0aad1704f27060e7e3e5c009161b90f1fe6"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/form-controls.spec.ts",
+    "kind": "modified",
+    "sha256": "24a28fcba037a4eb6728698e67adbc6e49376de4e27041841ceb87494d4dce2e"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/checkbox/checkbox.component.ts",
+    "kind": "modified",
+    "sha256": "49205ade611a305b675757c03fd0e9c7e7c52c8ab7c0f29621bf13c14f004609"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/text-field/text-field.component.ts",
+    "kind": "modified",
+    "sha256": "75590822121ece3f12a3ed6795c58ea67657541fee8e4916350a0bd162d3f7e0"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/pagination/index.ts",
+    "kind": "added",
+    "sha256": "ca789dd64aa3fccd54dc04e21d4b1428302ce071f36ed140c8c737c7eaea8317"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/native-select/index.ts",
+    "kind": "added",
+    "sha256": "deb91f5b0caa0f845409e5fce8931d02b4feff75f8701f91bd7f38434b82f4ee"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/alert/index.ts",
+    "kind": "added",
+    "sha256": "7dd3cbfbd75f3a5e77256911bd51501651f3966008ee47a3c40083eaa149a0c8"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/checkbox/index.ts",
+    "kind": "added",
+    "sha256": "bd5c3fd3f7ebefe59ed2a8298e19a5f7fc742ca83a0d6253cc3bf8201e08aa85"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/label/index.ts",
+    "kind": "added",
+    "sha256": "28f6ab0d33fe58d32eb54c0c4333242544a460b1cf62bd4b14c5ec93dab07e14"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/dropdown-menu/index.ts",
+    "kind": "added",
+    "sha256": "db15f4ac3d08235d1324760667128a3ecc96c0071b05a5819e1ecc0fed3251cd"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/field/index.ts",
+    "kind": "added",
+    "sha256": "32e37ab334e8a0a83d27fba2231aad59679f89af3777806f5e9ae1f607011471"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/textarea/index.ts",
+    "kind": "added",
+    "sha256": "b311cc1f5fd5cd5bbb6e4d126c4b5ecd377080848cc86871ae0fcba7c709db97"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/breadcrumb/index.ts",
+    "kind": "added",
+    "sha256": "e359574ffda3ed65a99bedb2aa4fd63ea481e1f3a0b30e4a0a90282a89796228"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/badge/lib/hlm-badge.ts",
+    "kind": "modified",
+    "sha256": "e4512a26d200879e889638f14b6c2e4f0918dbadc176bdef543a0f91587708f2"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/sheet/lib/hlm-sheet-overlay.ts",
+    "kind": "modified",
+    "sha256": "048ac339c7f38231b7d77520265b07a6094a78dd9a5a037d619af56e82628998"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/sheet/lib/hlm-sheet-content.ts",
+    "kind": "modified",
+    "sha256": "f57e43409f6e747b843ab43c21e566950c9e07ab4cc7e3c525dbf7636bdc0a36"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/breadcrumb/lib/hlm-breadcrumb-ellipsis.ts",
+    "kind": "added",
+    "sha256": "d8ac706d727b7517045ee81e7d0a01483f57e0da53f1644229b9ce9d435fbef2"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/breadcrumb/lib/hlm-breadcrumb.ts",
+    "kind": "added",
+    "sha256": "7a0d40198dfdbe9e1787e5f08f1ce469de3a7c81cfc6a77f5e246d89ab6d1a20"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/breadcrumb/lib/hlm-breadcrumb-item.ts",
+    "kind": "added",
+    "sha256": "c408ecdfab8a6329bad8e410d52d80a26ccba6543625b4f55e1acedab8fea734"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/breadcrumb/lib/hlm-breadcrumb-separator.ts",
+    "kind": "added",
+    "sha256": "1b0dea666cea93c9d99e3153f39413a45a5f3f6485799e226580a3f0d9556085"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/breadcrumb/lib/hlm-breadcrumb-list.ts",
+    "kind": "added",
+    "sha256": "590928d53ed459250f3a4d9b7b17e0ed1fb3eaf349e8dba17a4aa39b517a4785"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/breadcrumb/lib/hlm-breadcrumb-link.ts",
+    "kind": "added",
+    "sha256": "ddccb106de85202144df37ce2119ac0d372f2baa055682b8e7871af331d39319"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/breadcrumb/lib/hlm-breadcrumb-page.ts",
+    "kind": "added",
+    "sha256": "81c1d46fbf019077f5e34fb1242a277e5ef3d2c80943759733947ca45d936d14"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/button/lib/hlm-button.ts",
+    "kind": "modified",
+    "sha256": "5cb72c009f1244c9d00e3b9ca5cbb4e6f575df1ba30cb80f3d7131cc5449cb1b"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/textarea/lib/hlm-textarea.ts",
+    "kind": "added",
+    "sha256": "0dda1f61b80ebb670505f32180db6e7b5a0bd931b543d3ee4a01cc369a258d02"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/dialog/lib/hlm-dialog-content.ts",
+    "kind": "modified",
+    "sha256": "6282da7a96fa0ae7defeead118d7eac895f35581458735186202880b67d02481"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/dialog/lib/hlm-dialog-overlay.ts",
+    "kind": "modified",
+    "sha256": "ccbfce74e898b37dfd8eadfbfecdffc07c7396894d70144e1699f1a363f501dd"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/dialog/lib/hlm-dialog-header.ts",
+    "kind": "modified",
+    "sha256": "f93708072b56aad02c0d56c8eee8f48bd3ba9e4ac76579b01fbd8dab2bacbb28"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/field/lib/hlm-field-error.ts",
+    "kind": "added",
+    "sha256": "d5661eec5e084f4b112cd7e1eeb7379ad2cfcafd44fb122d9b8dba23b7214ff3"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/field/lib/hlm-field-content.ts",
+    "kind": "added",
+    "sha256": "223b549625266ed7a62f8aac967d734c373870b5e2e34984e5862ad611555a37"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/field/lib/hlm-field-set.ts",
+    "kind": "added",
+    "sha256": "3d23eb751edb949c3675f60151d69448bc9bcc85df796941b134a2876dee4576"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/field/lib/hlm-field-legend.ts",
+    "kind": "added",
+    "sha256": "47b38bfb0adf7d2baf58ae3d55d7fcc36c4f04aacd435adfe77842ee0d744e02"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/field/lib/hlm-field-description.ts",
+    "kind": "added",
+    "sha256": "3aea5a8884745e6cbc9e04921b69256ed00cb6b88c7d4c5dbcba40bd4f78fbc9"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/field/lib/hlm-field-separator.ts",
+    "kind": "added",
+    "sha256": "49f5cfe54527197034a559382e1da86a81f20c996d889d4fb682e09124f801fe"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/field/lib/hlm-field-group.ts",
+    "kind": "added",
+    "sha256": "d156772248cfcb223d091a4552c136c0b7bd00c1f71f054c379597763208007e"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/field/lib/hlm-field-label.ts",
+    "kind": "added",
+    "sha256": "83be980b20424a5798dcab053ca01bf36e309d61a06346c202d145f27c6f98eb"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/field/lib/hlm-field-title.ts",
+    "kind": "added",
+    "sha256": "819902f4a55c1a4564a3bffd47bddf1dfdd54d6606b8d45f9434ffeee45ec64a"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/field/lib/hlm-field.ts",
+    "kind": "added",
+    "sha256": "8c283d9b7561ec260874e39a7adb3148664fe5139bba3b529882111d795c1f97"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/dropdown-menu/lib/hlm-dropdown-menu-checkbox.ts",
+    "kind": "added",
+    "sha256": "571a30ee50ce9ad79280eadbbd30e1958f0fe50f40f639d06455097628b9550e"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/dropdown-menu/lib/hlm-dropdown-menu-shortcut.ts",
+    "kind": "added",
+    "sha256": "d64217abe76228d221f5504aef1f2360b2ca6deb10db60d3fc66af7f13eddc24"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/dropdown-menu/lib/hlm-dropdown-menu-trigger.ts",
+    "kind": "added",
+    "sha256": "11e6cf2ebfc6a5c6b4dc4c1582e919a112d751c5d5cef54be49e6b30d44610b8"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/dropdown-menu/lib/hlm-dropdown-menu-token.ts",
+    "kind": "added",
+    "sha256": "aee4098e6d97569d8ecf9929f85f8a2fbd0095f172ee5ecc61374e572707e95f"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/dropdown-menu/lib/hlm-dropdown-menu-item.ts",
+    "kind": "added",
+    "sha256": "f27bd41396afea15875ef51e6c4604854bb53401e3a57717d9c65050b49b73c1"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/dropdown-menu/lib/hlm-dropdown-menu-radio-indicator.ts",
+    "kind": "added",
+    "sha256": "757a48abf50d4d11f7e0dbe24209b5b046bff514bd18360db9614a60ce456458"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/dropdown-menu/lib/hlm-dropdown-menu-sub-trigger.ts",
+    "kind": "added",
+    "sha256": "14d5cc88ff5c3da15652c4be37e6f00df4b80afea916cf53edb3ac2bc7342abb"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/dropdown-menu/lib/hlm-dropdown-menu-checkbox-indicator.ts",
+    "kind": "added",
+    "sha256": "5bfbd7e86037d52e485f7b970e8b6297a47fc365806731399aacf241e85feb8a"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/dropdown-menu/lib/hlm-dropdown-menu-separator.ts",
+    "kind": "added",
+    "sha256": "bdf3a040d8bf93cddce68031675f939847fadfed2cf550c4824fe641e210033e"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/dropdown-menu/lib/hlm-dropdown-menu.ts",
+    "kind": "added",
+    "sha256": "6e4ae42dc69fbb9341e75d46870b7783b239fff2e359f033d454d9676543b89b"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/dropdown-menu/lib/hlm-dropdown-menu-item-sub-indicator.ts",
+    "kind": "added",
+    "sha256": "1de6230b05deb44e4f36cd7b0958404f47291a1803474c958d9198b43014fc50"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/dropdown-menu/lib/hlm-dropdown-menu-label.ts",
+    "kind": "added",
+    "sha256": "4a3f580dbe8478529e9c3dc8ddfe2302df8606a6fe5345be9a59e8651b4ba895"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/dropdown-menu/lib/hlm-dropdown-menu-sub.ts",
+    "kind": "added",
+    "sha256": "44d2e628dc8bcb47f5808f529615becc47ed65c8e76e0714f9d527646c8aa291"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/dropdown-menu/lib/hlm-dropdown-menu-radio.ts",
+    "kind": "added",
+    "sha256": "f2b904ec9a7f27b908584d749781195a648fcf4d2e7248fee977ea2b946313e5"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/dropdown-menu/lib/hlm-dropdown-menu-group.ts",
+    "kind": "added",
+    "sha256": "f491701606784b907bc86995e0f3507caeac85cca8646b3fd4dd5cdb122b5ab5"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/dropdown-menu/lib/hlm-dropdown-menu-focus-on-hover.ts",
+    "kind": "added",
+    "sha256": "75179af65185fa8f788db41b9413e6a2418d5e8d38f7fd36c52bd7b7e62f1002"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/label/lib/hlm-label.ts",
+    "kind": "added",
+    "sha256": "7a67c1c579625de7fc406fdec22cf3ec1c7797497a4311bb93170bd7c7543896"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/checkbox/lib/hlm-checkbox.ts",
+    "kind": "added",
+    "sha256": "95f1636ac881c9db16fdde0d7bb54149ed01937ef6e317bd9cceb8ba8522055d"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/skeleton/lib/hlm-skeleton.ts",
+    "kind": "modified",
+    "sha256": "93d6b9a11d86d153d71b94f8a46e83c939b12f13edbd4196f4e7f153f8b05b16"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/alert/lib/hlm-alert.ts",
+    "kind": "added",
+    "sha256": "cb6dfda50f06e2e109772548a0841af7425d8b5231a01528f3f46bd34ccd6fd6"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/alert/lib/hlm-alert-title.ts",
+    "kind": "added",
+    "sha256": "afcbda071ce1540f270c820085b8e3a60572bf04c1055f505edafd349619ddc5"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/alert/lib/hlm-alert-description.ts",
+    "kind": "added",
+    "sha256": "9d6fa7d7657cd18e12500f97d7132156e0ec26750b145fc41f430eec31dfe040"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/alert/lib/hlm-alert-action.ts",
+    "kind": "added",
+    "sha256": "f650d79fd48b9fb1bd886a8f98244831d79bee238b64c66639717e6213ab3f4f"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/input/lib/hlm-input.ts",
+    "kind": "modified",
+    "sha256": "1573c70f623978b78decf5d5f6db313cf5af13ecd355f4b45acdddf397ca01f8"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/native-select/lib/hlm-native-select.ts",
+    "kind": "added",
+    "sha256": "1a93eca040a3dc6872e3b48f1acaa26a5eb3c36c145367dd9019be1337385f7d"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/native-select/lib/hlm-native-select-opt-group.ts",
+    "kind": "added",
+    "sha256": "9e50b9c200b3a8c48ab67699f6326cd9953ffa5a2d5b6534fc76e508a52aeafd"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/native-select/lib/hlm-native-select-option.ts",
+    "kind": "added",
+    "sha256": "45c67838fa01ba779873b7b306c98be72c5023ae6c11482bfc59e3e0da72ffba"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/card/lib/hlm-card.ts",
+    "kind": "modified",
+    "sha256": "773b0f53d29d260749a2a5859a1a487686dd3946b9a71ee7e63cf4e52b3b41c1"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/card/lib/hlm-card-header.ts",
+    "kind": "modified",
+    "sha256": "e015932100ff25bcf534d9e67167b294e551cd2914fe7f6583541c38e5f93944"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/card/lib/hlm-card-footer.ts",
+    "kind": "modified",
+    "sha256": "76c2c3f8a71f5836137f62ca40cae3e49fbe8cc9d2358877747b0c80d8f53091"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/tooltip/lib/hlm-tooltip.ts",
+    "kind": "modified",
+    "sha256": "e6cecf6fbcf064ee96ac5212f685ad1f6b83b27e3653559a54247932f8342930"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/pagination/lib/hlm-pagination-link.ts",
+    "kind": "added",
+    "sha256": "a848725a3a6278f1c62742cf06d1523ba51c77e99bb162815c4d3eede0c00450"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/pagination/lib/hlm-pagination.token.ts",
+    "kind": "added",
+    "sha256": "601b66922e82da939b3e07a09c9569a73ae748a1d34ce9c79d63bf9217d43050"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/pagination/lib/hlm-numbered-pagination-query-params.ts",
+    "kind": "added",
+    "sha256": "859eff603b5ac4d17b1f825119c747cb275d45ce4f4e33d8940c13dd269358a5"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/pagination/lib/hlm-pagination-previous.ts",
+    "kind": "added",
+    "sha256": "a560b5c214b9acd5e66ed4c3bcaf0c4c299fc3d676460d28af34d2f10750ca34"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/pagination/lib/hlm-pagination-content.ts",
+    "kind": "added",
+    "sha256": "a3474fdabe062c566db7bfc4fe0d74e645e9db71be96e35afd58f9e0274fffd8"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/pagination/lib/hlm-numbered-pagination.ts",
+    "kind": "added",
+    "sha256": "75423964fc3d2d34d652629f39571160524cc3f3d5df108b68964c7f88425e91"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/pagination/lib/hlm-pagination-ellipsis.ts",
+    "kind": "added",
+    "sha256": "7c0bdf1ef2f5c62d0f2a4b5aac4dfb9322d3f00366f7f8fb497a2df2d0a6678d"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/pagination/lib/hlm-pagination-item.ts",
+    "kind": "added",
+    "sha256": "df4cf70289c339f9b7644c167eb7b08e9e3828e0a3dfcba762d050ecce914e7c"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/pagination/lib/hlm-pagination-next.ts",
+    "kind": "added",
+    "sha256": "1b08d79005df6e3fb826a94467bbb6ab2e4d785dc533294fbeb6e7444d2f48e3"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/pagination/lib/hlm-pagination.ts",
+    "kind": "added",
+    "sha256": "2d5d20cd908f4daa785fac424491b1f10eff16000a58d8f7f9531028fc24b258"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/sidebar/lib/hlm-sidebar-menu-sub-button.ts",
+    "kind": "modified",
+    "sha256": "dda339ac8088f331be92548e4e200523e075acf5c1ff43476d05a483a527eeea"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/sidebar/lib/hlm-sidebar-menu.ts",
+    "kind": "modified",
+    "sha256": "253c5a0d68b7550ba9ab971fbf2fe217c59d4299db504d56badbf7ec7470e7d6"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/sidebar/lib/hlm-sidebar-menu-action.ts",
+    "kind": "modified",
+    "sha256": "50ab0db70ffcca390c0f433cdc1e3948602d7de8785a549afa8d5bb4d89befe9"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/sidebar/lib/hlm-sidebar.token.ts",
+    "kind": "modified",
+    "sha256": "1d630e60ff50616c32730268576a5c96804999dc9badb62e9deda0588772ae0d"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/sidebar/lib/hlm-sidebar-inset.ts",
+    "kind": "modified",
+    "sha256": "8cef13d87b4a7e6dc3c1ded989d470f7d3970c51fe97968430f61763b9c78896"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/sidebar/lib/hlm-sidebar-group-action.ts",
+    "kind": "modified",
+    "sha256": "0e81a693ce0b4ab09422c3139655377f3ed7e00d52f3a0007bff64037685657b"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/sidebar/lib/hlm-sidebar-input.ts",
+    "kind": "modified",
+    "sha256": "777b16413736e2b067cdcc3d303217cb6072f542297907d11feb5d0938dc3e48"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/sidebar/lib/hlm-sidebar.ts",
+    "kind": "modified",
+    "sha256": "16d8c7d603b12533614a379535222bb4fe9c946adce92285a17bf8fab1d5d7a3"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/sidebar/lib/hlm-sidebar-menu-button.ts",
+    "kind": "modified",
+    "sha256": "8914b6ccd14e47ae7e68351844adc8710e35aa7583e84ed3f7bfee3c0e35ee7e"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/sidebar/lib/hlm-sidebar-group-label.ts",
+    "kind": "modified",
+    "sha256": "29668654a1dadc596ca203dc81e363ca013eac4bafabea76d8591da6cedb3e63"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/sidebar/lib/hlm-sidebar-menu-skeleton.ts",
+    "kind": "modified",
+    "sha256": "d6c9d2f4729a14bbec6f92b46ccaa0e2bf8599f8c6d88c0ba4351f7d259e957c"
+  },
+  {
+    "path": "projects/ui-angular/src/lib/spartan/sidebar/lib/hlm-sidebar-menu-badge.ts",
+    "kind": "modified",
+    "sha256": "ee6fb95bc07cc89500deb7ffd0403afe5e663038a6f58a52c27e6450ace2457c"
+  }
+]

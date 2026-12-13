@@ -1,0 +1,190 @@
+{
+  "fecha": "2026-12-11",
+  "metodo": "Lectura estática de fuentes locales. Sin build, instalación ni generación.",
+  "fuentes": [
+    {
+      "path": "/Users/cmontes/BIGSO/@bigso/ui-angular/ng-package.json",
+      "sha256": "2bb52b86b43b64b1793b968a33fc3a1b610d036d31117af8e75c805845acb52e"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/@bigso/ui-angular/package.json",
+      "sha256": "e0d88c76a74e33be07a631c48591007cd25c1633d4c13f4420a556e4a81070b1"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/@bigso/ui-angular/projects/ui-angular/src/lib/admin-layout/admin-layout.component.ts",
+      "sha256": "d0a1f54feec8bcfde8728d86b99599dcaf17f6349e0eeec51c0bc48b6419f3b5"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/@bigso/ui-angular/projects/ui-angular/src/lib/badge/badge.component.ts",
+      "sha256": "dc096c02f94cded81183ff336d13b1150b9d5b536864477e0555ad3aa6389a10"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/@bigso/ui-angular/projects/ui-angular/src/lib/button/button.component.spec.ts",
+      "sha256": "7e0ed0c8fb6e4ea11a1dc4faf9d4df9106aa0f07ccf4abcb12e6adc7f3d64e8e"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/@bigso/ui-angular/projects/ui-angular/src/lib/button/button.component.ts",
+      "sha256": "afb4758f3e665090bc2ed91a6af3fb25c99b40428f4bf5d27334096ac4270d31"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/@bigso/ui-angular/projects/ui-angular/src/lib/card/card.component.ts",
+      "sha256": "7bb9e79444acf08e9ba38639901a74c079392633caa4062caaf4e1a159ead165"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/@bigso/ui-angular/projects/ui-angular/src/lib/checkbox/checkbox.component.ts",
+      "sha256": "ebbb69b93311b0d201ced51676addb0a37f117540bb1b0cc6eebdc9133f79a5c"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/@bigso/ui-angular/projects/ui-angular/src/lib/confirm-dialog/confirm-dialog.component.spec.ts",
+      "sha256": "45a560f3be1351ed0cc7222cf58ac7e34e26721f853d25db13e10b49e3bff5b8"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/@bigso/ui-angular/projects/ui-angular/src/lib/confirm-dialog/confirm-dialog.component.ts",
+      "sha256": "5508da440100ae1395b36fba5eacb5871c4596d5bf6056d5051950f6cb7d2681"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/@bigso/ui-angular/projects/ui-angular/src/lib/data-display/table.component.ts",
+      "sha256": "bc8d00cead1a3bd79cec31034c49f314849ed93e6444add8c72548bfbd55e404"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/@bigso/ui-angular/projects/ui-angular/src/lib/empty-state/empty-state.component.css",
+      "sha256": "c470ec84f1887915392b205cda9b214de8521c4895dbbba16aac65074f9ba382"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/@bigso/ui-angular/projects/ui-angular/src/lib/empty-state/empty-state.component.ts",
+      "sha256": "2eaa277e0a45999c15fc207d60e3e87eb19b958850005d393964f5e3c2db2244"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/@bigso/ui-angular/projects/ui-angular/src/lib/form-controls.spec.ts",
+      "sha256": "5d14c80482704555c4d604294cb6a95b36530c910935717e95822199e18cee18"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/@bigso/ui-angular/projects/ui-angular/src/lib/icon-tile/icon.component.ts",
+      "sha256": "5c83640393b9ffcb76adf332aa1f0cd9b9ca4b6cc2bdaf1fb50f206aaf768338"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/@bigso/ui-angular/projects/ui-angular/src/lib/link/link.component.spec.ts",
+      "sha256": "7e8ba30b9a000396188553527e3f4872686f166a24400fd16de08fa631c13f0b"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/@bigso/ui-angular/projects/ui-angular/src/lib/link/link.component.ts",
+      "sha256": "96ce95eb0434e25928a362712963a7222f72c6be676af9b59894a1b488c5ad52"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/@bigso/ui-angular/projects/ui-angular/src/lib/notice/notice.component.ts",
+      "sha256": "97623814b882ee8735418d818788dae33bd090bbb22e38a188716e053e76b16c"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/@bigso/ui-angular/projects/ui-angular/src/lib/presentational-contracts.spec.ts",
+      "sha256": "93ac287591939d72d8b4ae3f6a91e77e9aa185ebf601229c6f4b40810b3afef4"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/@bigso/ui-angular/projects/ui-angular/src/lib/profile-menu.component.html",
+      "sha256": "ab5fc1cd2cb871ad9e10835f01f798dd57fbecd9214ba5143b157f8cbc2bfc05"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/@bigso/ui-angular/projects/ui-angular/src/lib/profile-menu.component.ts",
+      "sha256": "1a616924200c478901e5229815e6d23d45c70e7a204442cb1b13550e34f565f1"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/@bigso/ui-angular/projects/ui-angular/src/lib/select/select.component.ts",
+      "sha256": "95c43ec36191bf88f6a2d4f650de0d6f091c3702f15c7e4d92ea51e72d762b2b"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/@bigso/ui-angular/projects/ui-angular/src/lib/sidebar/sidebar.component.ts",
+      "sha256": "216c29f3bf02febe79952e15c3c1811bbd564d620215623d716d7734b4035ca4"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/@bigso/ui-angular/projects/ui-angular/src/lib/site-header/site-header.component.ts",
+      "sha256": "a14a06a642edd0c0a84a235c05b484c6c5dbe9758dd79b2c7a4200364f78aca7"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/@bigso/ui-angular/projects/ui-angular/src/lib/spartan/LICENSE.md",
+      "sha256": "73811fad2f096badcedac9aa2b6130d78d83e7b350839067dd3aef49224b85af"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/@bigso/ui-angular/projects/ui-angular/src/lib/spartan/README.md",
+      "sha256": "0348c48e788ea2d2abb3af746c4c09e3a868dafaa4693e58b1f3f663d88f1baa"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/@bigso/ui-angular/projects/ui-angular/src/lib/spartan/badge/lib/hlm-badge.ts",
+      "sha256": "bfc7eb9d4e4dcec167fbaf70c027257014c55781f5761ac0946387d236bf5930"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/@bigso/ui-angular/projects/ui-angular/src/lib/spartan/button/lib/hlm-button.ts",
+      "sha256": "7690cdc2e546f0ae9a8e35df015654c487f366f9de9441304dba2797987e0a70"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/@bigso/ui-angular/projects/ui-angular/src/lib/spartan/card/index.ts",
+      "sha256": "ac7dd44f48b1b871c072166b007e33eb113f086f768dd15285c5a741fa8751e5"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/@bigso/ui-angular/projects/ui-angular/src/lib/spartan/card/lib/hlm-card.ts",
+      "sha256": "c7dfb385b620f992dbd9e7cf57cbc1c6006a47501c6165283f5e1c8a3b65d6a6"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/@bigso/ui-angular/projects/ui-angular/src/lib/spartan/dialog/index.ts",
+      "sha256": "7cafe111eb22bed55df5a25b6d3239bfbc1a4219e1922d26eff553d41d155c7e"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/@bigso/ui-angular/projects/ui-angular/src/lib/spartan/dialog/lib/hlm-dialog-content.ts",
+      "sha256": "cf18bce182329f73993684229b8e1229ef7b2ffb3809600c00f62d9797eb6000"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/@bigso/ui-angular/projects/ui-angular/src/lib/spartan/input/lib/hlm-input.ts",
+      "sha256": "32cf2e45e3b8554251d491726e2410282ad63be47ff61c2911fa42ebb806f15c"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/@bigso/ui-angular/projects/ui-angular/src/lib/spartan/sidebar/index.ts",
+      "sha256": "4bfb70804a4afcd496de5c917c752d987e5a367a6f1e8bc51ed65c28c37f564f"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/@bigso/ui-angular/projects/ui-angular/src/lib/spartan/sidebar/lib/hlm-sidebar.token.ts",
+      "sha256": "68e0f75491bda7847f24c4f0d9d5f66cfaea667aa1dd3ce3c017395e0fd1b910"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/@bigso/ui-angular/projects/ui-angular/src/lib/spartan/skeleton/lib/hlm-skeleton.ts",
+      "sha256": "cc94127536026af5707ab1eae5fe011b1c205ae39ed99071ac4fbe8dad00abff"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/@bigso/ui-angular/projects/ui-angular/src/lib/spartan/spinner/index.ts",
+      "sha256": "5ae67ca9cd9a91febee1e4891b8e7f719b18e029b59dc0c8d54d588137a05cf9"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/@bigso/ui-angular/projects/ui-angular/src/lib/spartan/table/index.ts",
+      "sha256": "35b5b6995ccad8e87d0946920410c61fee5fab060b6ae03aada1d1334e757c72"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/@bigso/ui-angular/projects/ui-angular/src/lib/text-field/text-field.component.ts",
+      "sha256": "d464ed5e7aa44917aaeeab113ad9571f2fee8a43e06463fa952918a6be428e1d"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/@bigso/ui-angular/projects/ui-angular/src/public-api.ts",
+      "sha256": "3c041ad9e0be1e90c0fb1f105886414ce6dbbecf94845d13a2e974aba4345df5"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/mi-bigso-frontend/components.json",
+      "sha256": "66825dabec0333e6eaedc748d5d831f4711f523156b53e0a5dca8220077dbb42"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/mi-bigso-frontend/node_modules/@spartan-ng/cli/package.json",
+      "sha256": "af0b6ac3ac4a93a4a78ad8560a4209065ba78e7b937fcad14b726ab430d6316b"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/mi-bigso-frontend/node_modules/@spartan-ng/cli/src/generators/ui/style-luma.css",
+      "sha256": "2cc9678044211773bc642afcbfa88c6e37efe7834cd179704f9734df23741662"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/mi-bigso-frontend/src/app/features/reference-tables.component.ts",
+      "sha256": "b004f6e28e63edd401f4ee28ff8dc06302fd9943c4410fc4c14d8eb650eefd1c"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/mi-bigso-frontend/src/assets/design-system/spartan-theme.css",
+      "sha256": "2e07d15ce2cada6f1d3de8eb57718469744981445df748cf4a2ab8259a418d5e"
+    },
+    {
+      "path": "/Users/cmontes/BIGSO/mi-bigso-frontend/templates/admin/README.md",
+      "sha256": "b0458a538e0ad59416bff0bdacde7eef5d0ac74b15efc9b916c497fbf20ca2c8"
+    }
+  ]
+}

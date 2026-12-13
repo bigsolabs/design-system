@@ -1,0 +1,28 @@
+
+> @bigso/tokens@0.0.0-local prepack
+> npm run build
+
+
+> @bigso/tokens@0.0.0-local build
+> node ../../tools/sync-baseline.mjs --check && node ../../tools/build-tokens.mjs --contract ../../inputs/baseline/bigso-corporate-design-system.contract.yaml --output dist/tokens.css
+
+OK: 10 archivos derivados coinciden con /Users/cmontes/BIGSO/brand
+Generados 291 tokens desde /Users/cmontes/BIGSO/brand/bigso-design-system/inputs/baseline/bigso-corporate-design-system.contract.yaml en /Users/cmontes/BIGSO/brand/bigso-design-system/packages/tokens/dist/tokens.css
+npm notice
+npm notice 📦  @bigso/tokens@0.0.0-local
+npm notice Tarball Contents
+npm notice 399B CHANGELOG.md
+npm notice 1.0kB README.md
+npm notice 17.2kB dist/tokens.css
+npm notice 592B package.json
+npm notice Tarball Details
+npm notice name: @bigso/tokens
+npm notice version: 0.0.0-local
+npm notice filename: bigso-tokens-0.0.0-local.tgz
+npm notice package size: 4.0 kB
+npm notice unpacked size: 19.2 kB
+npm notice shasum: 157ec3855f51cd97fba7aa8664cce93561540a6c
+npm notice integrity: sha512-CWWSubSYQ5Lk1[...]V7uaCqEioeThg==
+npm notice total files: 4
+npm notice
+bigso-tokens-0.0.0-local.tgz

@@ -1,0 +1,634 @@
+[
+  {
+    "width": 375,
+    "theme": "light",
+    "geometry": [
+      {
+        "label": "primary",
+        "width": 82.796875,
+        "height": 44
+      },
+      {
+        "label": "secondary",
+        "width": 101.265625,
+        "height": 44
+      },
+      {
+        "label": "ghost",
+        "width": 69.59375,
+        "height": 44
+      },
+      {
+        "label": "destructive",
+        "width": 106.671875,
+        "height": 44
+      },
+      {
+        "label": "Tamaño sm",
+        "width": 105.140625,
+        "height": 44
+      },
+      {
+        "label": "Tamaño md",
+        "width": 108.390625,
+        "height": 44
+      },
+      {
+        "label": "Tamaño lg",
+        "width": 107.578125,
+        "height": 44
+      },
+      {
+        "label": "Tamaño medium",
+        "width": 140.40625,
+        "height": 44
+      },
+      {
+        "label": "Tamaño large",
+        "width": 128.5625,
+        "height": 44
+      },
+      {
+        "label": "Agregar cliente",
+        "width": 48,
+        "height": 44
+      },
+      {
+        "label": "Acción de ancho completo",
+        "width": 295,
+        "height": 44
+      }
+    ],
+    "keyboard": true,
+    "icon": true,
+    "loadingName": true,
+    "duplicatePrevention": true,
+    "legacySizes": true,
+    "contrast": {
+      "ratio": 5.273938144551279,
+      "bg": [
+        248,
+        231,
+        235
+      ],
+      "fg": [
+        190,
+        18,
+        60
+      ]
+    }
+  },
+  {
+    "width": 375,
+    "theme": "dark",
+    "geometry": [
+      {
+        "label": "primary",
+        "width": 82.796875,
+        "height": 44
+      },
+      {
+        "label": "secondary",
+        "width": 101.265625,
+        "height": 44
+      },
+      {
+        "label": "ghost",
+        "width": 69.59375,
+        "height": 44
+      },
+      {
+        "label": "destructive",
+        "width": 106.671875,
+        "height": 44
+      },
+      {
+        "label": "Tamaño sm",
+        "width": 105.140625,
+        "height": 44
+      },
+      {
+        "label": "Tamaño md",
+        "width": 108.390625,
+        "height": 44
+      },
+      {
+        "label": "Tamaño lg",
+        "width": 107.578125,
+        "height": 44
+      },
+      {
+        "label": "Tamaño medium",
+        "width": 140.40625,
+        "height": 44
+      },
+      {
+        "label": "Tamaño large",
+        "width": 128.5625,
+        "height": 44
+      },
+      {
+        "label": "Agregar cliente",
+        "width": 48,
+        "height": 44
+      },
+      {
+        "label": "Acción de ancho completo",
+        "width": 295,
+        "height": 44
+      }
+    ],
+    "keyboard": true,
+    "icon": true,
+    "loadingName": true,
+    "duplicatePrevention": true,
+    "legacySizes": true,
+    "contrast": {
+      "ratio": 5.818457144212162,
+      "bg": [
+        51,
+        26,
+        44
+      ],
+      "fg": [
+        251,
+        111,
+        132
+      ]
+    }
+  },
+  {
+    "width": 768,
+    "theme": "light",
+    "geometry": [
+      {
+        "label": "primary",
+        "width": 82.796875,
+        "height": 44
+      },
+      {
+        "label": "secondary",
+        "width": 101.265625,
+        "height": 44
+      },
+      {
+        "label": "ghost",
+        "width": 69.59375,
+        "height": 44
+      },
+      {
+        "label": "destructive",
+        "width": 106.671875,
+        "height": 44
+      },
+      {
+        "label": "Tamaño sm",
+        "width": 105.140625,
+        "height": 44
+      },
+      {
+        "label": "Tamaño md",
+        "width": 108.390625,
+        "height": 44
+      },
+      {
+        "label": "Tamaño lg",
+        "width": 107.578125,
+        "height": 44
+      },
+      {
+        "label": "Tamaño medium",
+        "width": 140.40625,
+        "height": 44
+      },
+      {
+        "label": "Tamaño large",
+        "width": 128.5625,
+        "height": 44
+      },
+      {
+        "label": "Agregar cliente",
+        "width": 48,
+        "height": 44
+      },
+      {
+        "label": "Acción de ancho completo",
+        "width": 672,
+        "height": 44
+      }
+    ],
+    "keyboard": true,
+    "icon": true,
+    "loadingName": true,
+    "duplicatePrevention": true,
+    "legacySizes": true,
+    "contrast": {
+      "ratio": 5.273938144551279,
+      "bg": [
+        248,
+        231,
+        235
+      ],
+      "fg": [
+        190,
+        18,
+        60
+      ]
+    }
+  },
+  {
+    "width": 768,
+    "theme": "dark",
+    "geometry": [
+      {
+        "label": "primary",
+        "width": 82.796875,
+        "height": 44
+      },
+      {
+        "label": "secondary",
+        "width": 101.265625,
+        "height": 44
+      },
+      {
+        "label": "ghost",
+        "width": 69.59375,
+        "height": 44
+      },
+      {
+        "label": "destructive",
+        "width": 106.671875,
+        "height": 44
+      },
+      {
+        "label": "Tamaño sm",
+        "width": 105.140625,
+        "height": 44
+      },
+      {
+        "label": "Tamaño md",
+        "width": 108.390625,
+        "height": 44
+      },
+      {
+        "label": "Tamaño lg",
+        "width": 107.578125,
+        "height": 44
+      },
+      {
+        "label": "Tamaño medium",
+        "width": 140.40625,
+        "height": 44
+      },
+      {
+        "label": "Tamaño large",
+        "width": 128.5625,
+        "height": 44
+      },
+      {
+        "label": "Agregar cliente",
+        "width": 48,
+        "height": 44
+      },
+      {
+        "label": "Acción de ancho completo",
+        "width": 672,
+        "height": 44
+      }
+    ],
+    "keyboard": true,
+    "icon": true,
+    "loadingName": true,
+    "duplicatePrevention": true,
+    "legacySizes": true,
+    "contrast": {
+      "ratio": 5.818457144212162,
+      "bg": [
+        51,
+        26,
+        44
+      ],
+      "fg": [
+        251,
+        111,
+        132
+      ]
+    }
+  },
+  {
+    "width": 1024,
+    "theme": "light",
+    "geometry": [
+      {
+        "label": "primary",
+        "width": 82.796875,
+        "height": 44
+      },
+      {
+        "label": "secondary",
+        "width": 101.265625,
+        "height": 44
+      },
+      {
+        "label": "ghost",
+        "width": 69.59375,
+        "height": 44
+      },
+      {
+        "label": "destructive",
+        "width": 106.671875,
+        "height": 44
+      },
+      {
+        "label": "Tamaño sm",
+        "width": 105.140625,
+        "height": 44
+      },
+      {
+        "label": "Tamaño md",
+        "width": 108.390625,
+        "height": 44
+      },
+      {
+        "label": "Tamaño lg",
+        "width": 107.578125,
+        "height": 44
+      },
+      {
+        "label": "Tamaño medium",
+        "width": 140.40625,
+        "height": 44
+      },
+      {
+        "label": "Tamaño large",
+        "width": 128.5625,
+        "height": 44
+      },
+      {
+        "label": "Agregar cliente",
+        "width": 48,
+        "height": 44
+      },
+      {
+        "label": "Acción de ancho completo",
+        "width": 672,
+        "height": 44
+      }
+    ],
+    "keyboard": true,
+    "icon": true,
+    "loadingName": true,
+    "duplicatePrevention": true,
+    "legacySizes": true,
+    "contrast": {
+      "ratio": 5.273938144551279,
+      "bg": [
+        248,
+        231,
+        235
+      ],
+      "fg": [
+        190,
+        18,
+        60
+      ]
+    }
+  },
+  {
+    "width": 1024,
+    "theme": "dark",
+    "geometry": [
+      {
+        "label": "primary",
+        "width": 82.796875,
+        "height": 44
+      },
+      {
+        "label": "secondary",
+        "width": 101.265625,
+        "height": 44
+      },
+      {
+        "label": "ghost",
+        "width": 69.59375,
+        "height": 44
+      },
+      {
+        "label": "destructive",
+        "width": 106.671875,
+        "height": 44
+      },
+      {
+        "label": "Tamaño sm",
+        "width": 105.140625,
+        "height": 44
+      },
+      {
+        "label": "Tamaño md",
+        "width": 108.390625,
+        "height": 44
+      },
+      {
+        "label": "Tamaño lg",
+        "width": 107.578125,
+        "height": 44
+      },
+      {
+        "label": "Tamaño medium",
+        "width": 140.40625,
+        "height": 44
+      },
+      {
+        "label": "Tamaño large",
+        "width": 128.5625,
+        "height": 44
+      },
+      {
+        "label": "Agregar cliente",
+        "width": 48,
+        "height": 44
+      },
+      {
+        "label": "Acción de ancho completo",
+        "width": 672,
+        "height": 44
+      }
+    ],
+    "keyboard": true,
+    "icon": true,
+    "loadingName": true,
+    "duplicatePrevention": true,
+    "legacySizes": true,
+    "contrast": {
+      "ratio": 5.818457144212162,
+      "bg": [
+        51,
+        26,
+        44
+      ],
+      "fg": [
+        251,
+        111,
+        132
+      ]
+    }
+  },
+  {
+    "width": 1440,
+    "theme": "light",
+    "geometry": [
+      {
+        "label": "primary",
+        "width": 82.796875,
+        "height": 44
+      },
+      {
+        "label": "secondary",
+        "width": 101.265625,
+        "height": 44
+      },
+      {
+        "label": "ghost",
+        "width": 69.59375,
+        "height": 44
+      },
+      {
+        "label": "destructive",
+        "width": 106.671875,
+        "height": 44
+      },
+      {
+        "label": "Tamaño sm",
+        "width": 105.140625,
+        "height": 44
+      },
+      {
+        "label": "Tamaño md",
+        "width": 108.390625,
+        "height": 44
+      },
+      {
+        "label": "Tamaño lg",
+        "width": 107.578125,
+        "height": 44
+      },
+      {
+        "label": "Tamaño medium",
+        "width": 140.40625,
+        "height": 44
+      },
+      {
+        "label": "Tamaño large",
+        "width": 128.5625,
+        "height": 44
+      },
+      {
+        "label": "Agregar cliente",
+        "width": 48,
+        "height": 44
+      },
+      {
+        "label": "Acción de ancho completo",
+        "width": 1088,
+        "height": 44
+      }
+    ],
+    "keyboard": true,
+    "icon": true,
+    "loadingName": true,
+    "duplicatePrevention": true,
+    "legacySizes": true,
+    "contrast": {
+      "ratio": 5.273938144551279,
+      "bg": [
+        248,
+        231,
+        235
+      ],
+      "fg": [
+        190,
+        18,
+        60
+      ]
+    }
+  },
+  {
+    "width": 1440,
+    "theme": "dark",
+    "geometry": [
+      {
+        "label": "primary",
+        "width": 82.796875,
+        "height": 44
+      },
+      {
+        "label": "secondary",
+        "width": 101.265625,
+        "height": 44
+      },
+      {
+        "label": "ghost",
+        "width": 69.59375,
+        "height": 44
+      },
+      {
+        "label": "destructive",
+        "width": 106.671875,
+        "height": 44
+      },
+      {
+        "label": "Tamaño sm",
+        "width": 105.140625,
+        "height": 44
+      },
+      {
+        "label": "Tamaño md",
+        "width": 108.390625,
+        "height": 44
+      },
+      {
+        "label": "Tamaño lg",
+        "width": 107.578125,
+        "height": 44
+      },
+      {
+        "label": "Tamaño medium",
+        "width": 140.40625,
+        "height": 44
+      },
+      {
+        "label": "Tamaño large",
+        "width": 128.5625,
+        "height": 44
+      },
+      {
+        "label": "Agregar cliente",
+        "width": 48,
+        "height": 44
+      },
+      {
+        "label": "Acción de ancho completo",
+        "width": 1088,
+        "height": 44
+      }
+    ],
+    "keyboard": true,
+    "icon": true,
+    "loadingName": true,
+    "duplicatePrevention": true,
+    "legacySizes": true,
+    "contrast": {
+      "ratio": 5.818457144212162,
+      "bg": [
+        51,
+        26,
+        44
+      ],
+      "fg": [
+        251,
+        111,
+        132
+      ]
+    }
+  }
+]

@@ -1,0 +1,17 @@
+
+> bigso-ui-p0-demo@0.0.0 build
+> ng build
+
+❯ Building...
+✔ Building...
+Initial chunk files   | Names         |  Raw size | Estimated transfer size
+main-3G6VFALG.js      | main          | 649.83 kB |               154.24 kB
+styles-YBD44HCP.css   | styles        | 106.71 kB |                14.77 kB
+polyfills-5CFQRCPP.js | polyfills     |  34.59 kB |                11.33 kB
+
+                      | Initial total | 791.12 kB |               180.35 kB
+
+Application bundle generation complete. [2.371 seconds] - 2026-12-12T04:55:49.429Z
+
+Output location: /private/tmp/bigso-integrado-validacion/apps/p0-demo/dist/admin-starter
+

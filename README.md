@@ -1,28 +1,46 @@
 # Bigso Design System
 
-Repositorio para materializar los fundamentos de diseño de Bigso y habilitar su uso en productos. Según ADR-0004, `@bigso/ui` es el nombre candidato aceptado para la prueba local de la biblioteca Angular; sigue pendiente verificarlo antes de publicar y el ADR no autoriza una publicación.
+Repositorio único para las definiciones corporativas de Bigso, sus tokens, la biblioteca Angular/Spartan, bloques, layouts, runbook y evidencia.
 
-## Estado
+## Estructura
 
-El repositorio está en definición y prueba de arquitectura. Un ADR **Propuesto** no autoriza una implementación dependiente de esa decisión. Las decisiones aceptadas sí habilitan su implementación, dentro de los límites registrados.
+- `brand/`: fuentes normativas versionadas y logos.
+- `inputs/baseline/`: copias generadas/sincronizadas desde `brand/`; no se editan por separado.
+- `packages/tokens/`: paquete CSS `@bigso/tokens`.
+- `packages/ui-angular/`: paquete Angular `@bigso/ui` y componentes compartidos.
+- `docs/`: ADRs, catálogos, hoja de ruta, procedimientos y evidencia.
+- `packages/ui-angular/apps/p0-demo/`: solo en la rama `archive/p0-demo`; se excluye de `main`.
 
-## Alcance inicial
+Los productos consumidores, como `mi-bigso-frontend`, permanecen en repositorios separados y adoptan los paquetes mediante su flujo de integración. Esta consolidación no migra el piloto ni publica paquetes.
 
-- Convertir los fundamentos de diseño existentes en artefactos consumibles.
-- Evaluar componentes compartidos y componentes propios de cada producto.
-- Probar la distribución antes de publicar paquetes.
-- Separar los fundamentos corporativos de los temas visuales de productos hijos.
+## Objetivo y estado
 
-## Fuentes de partida
+El objetivo vigente, alcance y cierre están en [`docs/roadmap.md`](docs/roadmap.md). El P0 de componentes, Blocks y Layouts se encuentra implementado localmente; faltan la consolidación Git/remota y las decisiones futuras de versión/publicación. Los ADR aceptados son la fuente de decisiones; un ADR propuesto no autoriza implementación.
 
-La fuente normativa vigente es `brand`, según el ADR-0003. Los archivos de [`inputs/baseline`](inputs/baseline/) son copias derivadas; se actualizan con [`npm run sync:baseline`](docs/sincronizacion-de-fuentes.md) y no redefinen la fuente.
+## Comandos locales
 
-## Forma de trabajo
+Desde la raíz:
 
-1. Registrar las decisiones arquitectónicas en ADRs.
-2. Indicar estado, responsable, fecha y evidencia.
-3. Implementar solo decisiones aceptadas.
-4. Investigar y documentar la evidencia pendiente para las decisiones propuestas.
-5. Mantener sincronizados los ADRs, el código y la hoja de ruta.
+```sh
+npm run sync:baseline:check
+npm run tokens
+npm run tokens:check
+npm run build --prefix packages/tokens
+```
 
-Consulta [`docs/roadmap.md`](docs/roadmap.md), la [guía de propiedad de componentes](docs/component-ownership.md) y la [`plantilla de ADR`](docs/decisions/0000-template.md).
+Desde `packages/ui-angular`:
+
+```sh
+npm ci --legacy-peer-deps
+npm test
+npm run build
+```
+
+La matriz de compatibilidad documenta la única combinación probada. No se infiere compatibilidad por rangos declarados.
+
+## Gobierno y referencias
+
+- Decisión de repositorio único: [ADR-0041](docs/decisions/0041-repositorio-unico-design-system.md).
+- Componentes, Blocks y Layouts: [catálogos](docs/catalogo-de-componentes.md), [Blocks](docs/catalogo-blocks.md) y [Layouts](docs/catalogo-layouts.md).
+- Uso y ownership: [guía de uso](docs/guia-de-uso.md), [propiedad de componentes](docs/component-ownership.md).
+- Releases: preparar y publicar paquetes requiere gates y autorización específica; ver [checklist](docs/checklist-release.md).

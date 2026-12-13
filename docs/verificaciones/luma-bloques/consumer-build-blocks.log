@@ -1,0 +1,17 @@
+
+> bigso-ui-luma-p0-consumer@0.0.0 build
+> ng build
+
+❯ Building...
+✔ Building...
+Initial chunk files   | Names         |  Raw size | Estimated transfer size
+main-BT75MDM6.js      | main          | 633.48 kB |               151.15 kB
+styles-PWU5KJSD.css   | styles        | 106.64 kB |                14.65 kB
+polyfills-5CFQRCPP.js | polyfills     |  34.59 kB |                11.33 kB
+
+                      | Initial total | 774.70 kB |               177.14 kB
+
+Application bundle generation complete. [3.586 seconds] - 2026-12-12T00:23:42.080Z
+
+Output location: /private/tmp/bigso-luma-p0-completo/consumidor/dist/admin-starter
+

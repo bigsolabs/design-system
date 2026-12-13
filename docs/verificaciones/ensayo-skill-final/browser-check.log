@@ -1,0 +1,18 @@
+Primera comprobación de Chrome
+PASS shell, 5 filas, CSS calculado, ambos temas { background: 'rgb(248, 250, 252)', token: 'hsl(210 40% 98%)' } rgb(15, 23, 42)
+PASS validación, foco, creación, select Helm
+PASS cancelación Escape
+AssertionError: Expected values to be strictly equal: 511 !== 390 (ancho de documento original)
+
+Comprobación ampliada tras el ajuste CSS
+PASS shell, 5 filas, CSS calculado, ambos temas { background: 'rgb(248, 250, 252)', token: 'hsl(210 40% 98%)' } rgb(15, 23, 42)
+PASS validación, foco, creación, select Helm
+PASS cancelación Escape
+PASS detalle, edición y persistencia de ID
+PASS eliminar/cancelar, foco seguro y confirmación
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+false !== true
+    at /private/tmp/ensayo-skill-p0-final/browser-check.cjs:84:12
+    actual: false
+    expected: true
+    operator: strictEqual

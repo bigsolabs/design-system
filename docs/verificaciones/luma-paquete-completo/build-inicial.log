@@ -1,0 +1,48 @@
+
+> @bigso/ui@0.0.0-local build
+> ng-packagr -p ng-package.json
+
+Building Angular Package
+
+------------------------------------------------------------------------------
+Building entry point '@bigso/ui'
+------------------------------------------------------------------------------
+- Compiling with Angular sources in partial compilation mode.
+✖ Compiling with Angular sources in partial compilation mode.
+[96mprojects/ui-angular/src/lib/spartan/native-select/lib/hlm-native-select.ts[0m:[93m13[0m:[93m62[0m - [91merror[0m[90m TS2307: [0mCannot find module '@angular/forms' or its corresponding type declarations.
+
+[7m13[0m import { NG_VALUE_ACCESSOR, type ControlValueAccessor } from '@angular/forms';
+[7m  [0m [91m                                                             ~~~~~~~~~~~~~~~~[0m
+[96mprojects/ui-angular/src/lib/spartan/checkbox/lib/hlm-checkbox.ts[0m:[93m14[0m:[93m62[0m - [91merror[0m[90m TS2307: [0mCannot find module '@angular/forms' or its corresponding type declarations.
+
+[7m14[0m import { type ControlValueAccessor, NG_VALUE_ACCESSOR } from '@angular/forms';
+[7m  [0m [91m                                                             ~~~~~~~~~~~~~~~~[0m
+[96mprojects/ui-angular/src/lib/spartan/pagination/lib/hlm-numbered-pagination.ts[0m:[93m18[0m:[93m34[0m - [91merror[0m[90m TS2307: [0mCannot find module '../../select/index' or its corresponding type declarations.
+
+[7m18[0m import { HlmSelectImports } from '../../select/index';
+[7m  [0m [91m                                 ~~~~~~~~~~~~~~~~~~~~[0m
+[96mprojects/ui-angular/src/lib/spartan/pagination/lib/hlm-numbered-pagination.ts[0m:[93m41[0m:[93m3[0m - [91merror[0m[90m NG1010: [0m'imports' must be an array of components, directives, pipes, or NgModules.
+  Value could not be determined statically.
+
+[7m41[0m   HlmSelectImports,
+[7m  [0m [91m  ~~~~~~~~~~~~~~~~[0m
+
+  [96mprojects/ui-angular/src/lib/spartan/pagination/lib/hlm-numbered-pagination.ts[0m:[93m41[0m:[93m3[0m
+    [7m41[0m   HlmSelectImports,
+    [7m  [0m [96m  ~~~~~~~~~~~~~~~~[0m
+    Unknown reference.
+[96mprojects/ui-angular/src/lib/spartan/pagination/lib/hlm-numbered-pagination-query-params.ts[0m:[93m12[0m:[93m34[0m - [91merror[0m[90m TS2307: [0mCannot find module '../../select/index' or its corresponding type declarations.
+
+[7m12[0m import { HlmSelectImports } from '../../select/index';
+[7m  [0m [91m                                 ~~~~~~~~~~~~~~~~~~~~[0m
+[96mprojects/ui-angular/src/lib/spartan/pagination/lib/hlm-numbered-pagination-query-params.ts[0m:[93m37[0m:[93m3[0m - [91merror[0m[90m NG1010: [0m'imports' must be an array of components, directives, pipes, or NgModules.
+  Value could not be determined statically.
+
+[7m37[0m   HlmSelectImports,
+[7m  [0m [91m  ~~~~~~~~~~~~~~~~[0m
+
+  [96mprojects/ui-angular/src/lib/spartan/pagination/lib/hlm-numbered-pagination-query-params.ts[0m:[93m37[0m:[93m3[0m
+    [7m37[0m   HlmSelectImports,
+    [7m  [0m [96m  ~~~~~~~~~~~~~~~~[0m
+    Unknown reference.
+

@@ -1,0 +1,300 @@
+[
+  {
+    "w": 390,
+    "t": "light",
+    "s": "list",
+    "p": 29,
+    "v": [],
+    "i": [
+      {
+        "id": "aria-allowed-attr",
+        "nodes": 1
+      },
+      {
+        "id": "color-contrast",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "w": 390,
+    "t": "light",
+    "s": "create-dialog",
+    "p": 22,
+    "v": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          [
+            "#brn-label-4"
+          ],
+          [
+            "button[data-slot=\"dialog-close\"]"
+          ],
+          [
+            "hlm-dialog-footer > .bg-primary.text-primary-foreground.hover\\:bg-\\[var\\(--color-brand-hover\\)\\]"
+          ]
+        ]
+      }
+    ],
+    "i": [
+      {
+        "id": "aria-hidden-focus",
+        "nodes": 3
+      },
+      {
+        "id": "color-contrast",
+        "nodes": 10
+      }
+    ]
+  },
+  {
+    "w": 390,
+    "t": "dark",
+    "s": "list",
+    "p": 29,
+    "v": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          [
+            "#client-filters-status"
+          ],
+          [
+            "button[aria-label=\"Ordenar por Nombre\"]"
+          ],
+          [
+            "button[aria-label=\"Ordenar por Correo\"]"
+          ],
+          [
+            "tr:nth-child(1) > td:nth-child(1)"
+          ],
+          [
+            "tr:nth-child(1) > td:nth-child(2)"
+          ],
+          [
+            "tr:nth-child(1) > td:nth-child(3)"
+          ],
+          [
+            "tr:nth-child(2) > td:nth-child(1)"
+          ],
+          [
+            "tr:nth-child(2) > td:nth-child(2)"
+          ],
+          [
+            "tr:nth-child(2) > td:nth-child(3)"
+          ],
+          [
+            "tr:nth-child(3) > td:nth-child(1)"
+          ],
+          [
+            "tr:nth-child(3) > td:nth-child(2)"
+          ],
+          [
+            "tr:nth-child(3) > td:nth-child(3)"
+          ],
+          [
+            "tr:nth-child(4) > td:nth-child(1)"
+          ],
+          [
+            "tr:nth-child(4) > td:nth-child(2)"
+          ],
+          [
+            "tr:nth-child(4) > td:nth-child(3)"
+          ],
+          [
+            "tr:nth-child(5) > td:nth-child(1)"
+          ],
+          [
+            "tr:nth-child(5) > td:nth-child(2)"
+          ],
+          [
+            "tr:nth-child(5) > td:nth-child(3)"
+          ]
+        ]
+      }
+    ],
+    "i": [
+      {
+        "id": "aria-allowed-attr",
+        "nodes": 1
+      },
+      {
+        "id": "color-contrast",
+        "nodes": 2
+      }
+    ]
+  },
+  {
+    "w": 390,
+    "t": "dark",
+    "s": "create-dialog",
+    "p": 22,
+    "v": [],
+    "i": [
+      {
+        "id": "aria-hidden-focus",
+        "nodes": 3
+      },
+      {
+        "id": "color-contrast",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "w": 1280,
+    "t": "light",
+    "s": "list",
+    "p": 30,
+    "v": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          [
+            "strong"
+          ],
+          [
+            ".h-8"
+          ]
+        ]
+      }
+    ],
+    "i": [
+      {
+        "id": "aria-allowed-attr",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "w": 1280,
+    "t": "light",
+    "s": "create-dialog",
+    "p": 23,
+    "v": [],
+    "i": [
+      {
+        "id": "aria-hidden-focus",
+        "nodes": 3
+      },
+      {
+        "id": "color-contrast",
+        "nodes": 3
+      }
+    ]
+  },
+  {
+    "w": 1280,
+    "t": "dark",
+    "s": "list",
+    "p": 30,
+    "v": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": [
+          [
+            "#client-filters-status"
+          ],
+          [
+            "button[aria-label=\"Ordenar por Nombre\"]"
+          ],
+          [
+            "button[aria-label=\"Ordenar por Correo\"]"
+          ],
+          [
+            "tr:nth-child(1) > td:nth-child(1)"
+          ],
+          [
+            "tr:nth-child(1) > td:nth-child(2)"
+          ],
+          [
+            "tr:nth-child(1) > td:nth-child(3)"
+          ],
+          [
+            "button[aria-label=\"Acciones de Ana\"]"
+          ],
+          [
+            "tr:nth-child(2) > td:nth-child(1)"
+          ],
+          [
+            "tr:nth-child(2) > td:nth-child(2)"
+          ],
+          [
+            "tr:nth-child(2) > td:nth-child(3)"
+          ],
+          [
+            "button[aria-label=\"Acciones de Bruno\"]"
+          ],
+          [
+            "tr:nth-child(3) > td:nth-child(1)"
+          ],
+          [
+            "tr:nth-child(3) > td:nth-child(2)"
+          ],
+          [
+            "tr:nth-child(3) > td:nth-child(3)"
+          ],
+          [
+            "button[aria-label=\"Acciones de Camila\"]"
+          ],
+          [
+            "tr:nth-child(4) > td:nth-child(1)"
+          ],
+          [
+            "tr:nth-child(4) > td:nth-child(2)"
+          ],
+          [
+            "tr:nth-child(4) > td:nth-child(3)"
+          ],
+          [
+            "button[aria-label=\"Acciones de Diego\"]"
+          ],
+          [
+            "tr:nth-child(5) > td:nth-child(1)"
+          ],
+          [
+            "tr:nth-child(5) > td:nth-child(2)"
+          ],
+          [
+            "tr:nth-child(5) > td:nth-child(3)"
+          ],
+          [
+            "button[aria-label=\"Acciones de Elena\"]"
+          ]
+        ]
+      }
+    ],
+    "i": [
+      {
+        "id": "aria-allowed-attr",
+        "nodes": 1
+      },
+      {
+        "id": "color-contrast",
+        "nodes": 1
+      }
+    ]
+  },
+  {
+    "w": 1280,
+    "t": "dark",
+    "s": "create-dialog",
+    "p": 23,
+    "v": [],
+    "i": [
+      {
+        "id": "aria-hidden-focus",
+        "nodes": 3
+      },
+      {
+        "id": "color-contrast",
+        "nodes": 3
+      }
+    ]
+  }
+]
