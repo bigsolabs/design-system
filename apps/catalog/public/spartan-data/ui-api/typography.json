@@ -1,0 +1,102 @@
+{
+  "typography": {
+    "helm": {
+      "HlmBlockquote": {
+        "file": "libs/helm/typography/src/lib/hlm-blockquote.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmBlockquote]",
+        "exportAs": "hlmBlockquote"
+      },
+      "HlmCode": {
+        "file": "libs/helm/typography/src/lib/hlm-code.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmCode]",
+        "exportAs": "hlmCode"
+      },
+      "HlmH1": {
+        "file": "libs/helm/typography/src/lib/hlm-h1.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmH1]",
+        "exportAs": "hlmH1"
+      },
+      "HlmH2": {
+        "file": "libs/helm/typography/src/lib/hlm-h2.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmH2]",
+        "exportAs": "hlmH2"
+      },
+      "HlmH3": {
+        "file": "libs/helm/typography/src/lib/hlm-h3.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmH3]",
+        "exportAs": "hlmH3"
+      },
+      "HlmH4": {
+        "file": "libs/helm/typography/src/lib/hlm-h4.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmH4]",
+        "exportAs": "hlmH4"
+      },
+      "HlmLarge": {
+        "file": "libs/helm/typography/src/lib/hlm-large.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmLarge]",
+        "exportAs": "hlmLarge"
+      },
+      "HlmLead": {
+        "file": "libs/helm/typography/src/lib/hlm-lead.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmLead]",
+        "exportAs": "hlmLead"
+      },
+      "HlmMuted": {
+        "file": "libs/helm/typography/src/lib/hlm-muted.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmMuted]",
+        "exportAs": "hlmMuted"
+      },
+      "HlmP": {
+        "file": "libs/helm/typography/src/lib/hlm-p.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmP]",
+        "exportAs": "hlmP"
+      },
+      "HlmSmall": {
+        "file": "libs/helm/typography/src/lib/hlm-small.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmSmall]",
+        "exportAs": "hlmSmall"
+      },
+      "HlmUl": {
+        "file": "libs/helm/typography/src/lib/hlm-ul.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmUl]",
+        "exportAs": "hlmUl"
+      }
+    }
+  }
+}

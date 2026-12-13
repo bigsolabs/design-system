@@ -8,6 +8,7 @@ Repositorio único para las definiciones corporativas de Bigso, sus tokens, la b
 - `inputs/baseline/`: copias generadas/sincronizadas desde `brand/`; no se editan por separado.
 - `packages/tokens/`: paquete CSS `@bigso/tokens`.
 - `packages/ui-angular/`: paquete Angular `@bigso/ui` y componentes compartidos.
+- `apps/catalog/`: catálogo web de componentes, Blocks y Layouts; despliegue estático por GitHub Pages.
 - `docs/`: ADRs, catálogos, hoja de ruta, procedimientos y evidencia.
 - `packages/ui-angular/apps/p0-demo/`: solo en la rama `archive/p0-demo`; se excluye de `main`.
 
@@ -27,6 +28,14 @@ npm run tokens
 npm run tokens:check
 npm run build --prefix packages/tokens
 ```
+
+Para abrir el catálogo local, primero instala y compila los paquetes como indica [`apps/catalog/README.md`](apps/catalog/README.md), luego:
+
+```sh
+npm run catalog:start -- --port 44522
+```
+
+Abre `http://localhost:44522/`. GitHub Pages publica la versión estática en `https://bigsolabs.github.io/design-system/` cuando el workflow y la opción de Pages estén habilitados.
 
 Desde `packages/ui-angular`:
 

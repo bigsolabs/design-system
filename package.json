@@ -10,7 +10,10 @@
     "tokens": "node tools/build-tokens.mjs",
     "tokens:check": "node tools/build-tokens.mjs --check",
     "tokens:package": "npm run build --prefix packages/tokens",
-    "tokens:pack": "npm pack ./packages/tokens --pack-destination dist/adr-0019-body-muted"
+    "tokens:pack": "npm pack ./packages/tokens --pack-destination dist/adr-0019-body-muted",
+    "catalog:start": "npm start --prefix apps/catalog --",
+    "catalog:build": "npm run build --prefix apps/catalog",
+    "catalog:build:pages": "npm run build:pages --prefix apps/catalog"
   },
   "devDependencies": {
     "js-yaml": "^4.3.1"

@@ -1,0 +1,549 @@
+{
+  "alert-dialog": {
+    "brain": {
+      "BrnAlertDialogContent": {
+        "file": "libs/brain/alert-dialog/src/lib/brn-alert-dialog-content.ts",
+        "inputs": [
+          {
+            "name": "class",
+            "type": "string | null | undefined",
+            "description": "",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "context",
+            "type": "T | undefined",
+            "description": "",
+            "defaultValue": "undefined",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnAlertDialogContent]",
+        "exportAs": "brnAlertDialogContent"
+      },
+      "BrnAlertDialogDescription": {
+        "file": "libs/brain/alert-dialog/src/lib/brn-alert-dialog-description.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnAlertDialogDescription]",
+        "exportAs": "brnAlertDialogDescription"
+      },
+      "BrnAlertDialogOverlay": {
+        "file": "libs/brain/alert-dialog/src/lib/brn-alert-dialog-overlay.ts",
+        "inputs": [
+          {
+            "name": "class",
+            "type": "string | null | undefined",
+            "description": "",
+            "defaultValue": "undefined",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnAlertDialogOverlay],brn-alert-dialog-overlay",
+        "exportAs": "brnAlertDialogOverlay"
+      },
+      "BrnAlertDialogTitle": {
+        "file": "libs/brain/alert-dialog/src/lib/brn-alert-dialog-title.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnAlertDialogTitle]",
+        "exportAs": "brnAlertDialogTitle"
+      },
+      "BrnAlertDialogTrigger": {
+        "file": "libs/brain/alert-dialog/src/lib/brn-alert-dialog-trigger.ts",
+        "inputs": [
+          {
+            "name": "brnAlertDialogTriggerFor",
+            "type": "BrnAlertDialog | undefined",
+            "description": "",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "id",
+            "type": "string",
+            "description": "",
+            "defaultValue": "`brn-dialog-trigger-${++triggerIdSequence}`",
+            "required": false
+          },
+          {
+            "name": "type",
+            "type": "'button' | 'submit' | 'reset'",
+            "description": "",
+            "defaultValue": "'button'",
+            "required": false
+          },
+          {
+            "name": "brnDialogTriggerFor",
+            "type": "BrnDialog | undefined",
+            "description": "",
+            "defaultValue": "undefined",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "button[brnAlertDialogTrigger],button[brnAlertDialogTriggerFor]",
+        "exportAs": "brnAlertDialogTrigger"
+      },
+      "BrnAlertDialog": {
+        "file": "libs/brain/alert-dialog/src/lib/brn-alert-dialog.ts",
+        "inputs": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "",
+            "defaultValue": "nextBrnDialogId()",
+            "required": false
+          },
+          {
+            "name": "state",
+            "type": "BrnDialogState | null",
+            "description": "",
+            "defaultValue": "null",
+            "required": false
+          },
+          {
+            "name": "role",
+            "type": "BrnDialogOptions['role']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.role",
+            "required": false
+          },
+          {
+            "name": "hasBackdrop",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "this._defaultOptions.hasBackdrop",
+            "required": false
+          },
+          {
+            "name": "positionStrategy",
+            "type": "BrnDialogOptions['positionStrategy']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.positionStrategy",
+            "required": false
+          },
+          {
+            "name": "scrollStrategy",
+            "type": "BrnDialogOptions['scrollStrategy'] | 'close' | 'reposition' | null",
+            "description": "",
+            "defaultValue": "this._defaultOptions.scrollStrategy",
+            "required": false
+          },
+          {
+            "name": "restoreFocus",
+            "type": "BrnDialogOptions['restoreFocus']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.restoreFocus",
+            "required": false
+          },
+          {
+            "name": "closeOnOutsidePointerEvents",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "this._defaultOptions.closeOnOutsidePointerEvents",
+            "required": false
+          },
+          {
+            "name": "attachTo",
+            "type": "BrnDialogOptions['attachTo']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.attachTo",
+            "required": false
+          },
+          {
+            "name": "attachPositions",
+            "type": "BrnDialogOptions['attachPositions']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.attachPositions",
+            "required": false
+          },
+          {
+            "name": "autoFocus",
+            "type": "BrnDialogOptions['autoFocus']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.autoFocus",
+            "required": false
+          },
+          {
+            "name": "disableClose",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "this._defaultOptions.disableClose",
+            "required": false
+          },
+          {
+            "name": "aria-describedby",
+            "type": "BrnDialogOptions['ariaDescribedBy']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.ariaDescribedBy",
+            "required": false
+          },
+          {
+            "name": "aria-labelledby",
+            "type": "BrnDialogOptions['ariaLabelledBy']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.ariaLabelledBy",
+            "required": false
+          },
+          {
+            "name": "aria-label",
+            "type": "BrnDialogOptions['ariaLabel']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.ariaLabel",
+            "required": false
+          },
+          {
+            "name": "aria-modal",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "this._defaultOptions.ariaModal",
+            "required": false
+          }
+        ],
+        "outputs": [
+          {
+            "name": "closed",
+            "type": "TResult",
+            "description": ""
+          },
+          {
+            "name": "stateChanged",
+            "type": "BrnDialogState",
+            "description": ""
+          }
+        ],
+        "models": [],
+        "selector": "[brnAlertDialog],brn-alert-dialog",
+        "exportAs": "brnAlertDialog"
+      }
+    },
+    "helm": {
+      "HlmAlertDialogAction": {
+        "file": "libs/helm/alert-dialog/src/lib/hlm-alert-dialog-action.ts",
+        "inputs": [
+          {
+            "name": "type",
+            "type": "'button' | 'submit' | 'reset'",
+            "description": "",
+            "defaultValue": "'button'",
+            "required": false
+          },
+          {
+            "name": "variant",
+            "type": "ButtonVariants['variant']",
+            "description": "",
+            "defaultValue": "this._config.variant",
+            "required": false
+          },
+          {
+            "name": "size",
+            "type": "ButtonVariants['size']",
+            "description": "",
+            "defaultValue": "this._config.size",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "button[hlmAlertDialogAction]",
+        "exportAs": "hlmAlertDialogAction"
+      },
+      "HlmAlertDialogCancel": {
+        "file": "libs/helm/alert-dialog/src/lib/hlm-alert-dialog-cancel.ts",
+        "inputs": [
+          {
+            "name": "type",
+            "type": "'button' | 'submit' | 'reset'",
+            "description": "",
+            "defaultValue": "'button'",
+            "required": false
+          },
+          {
+            "name": "variant",
+            "type": "ButtonVariants['variant']",
+            "description": "",
+            "defaultValue": "this._config.variant",
+            "required": false
+          },
+          {
+            "name": "size",
+            "type": "ButtonVariants['size']",
+            "description": "",
+            "defaultValue": "this._config.size",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "button[hlmAlertDialogCancel]",
+        "exportAs": "hlmAlertDialogCancel"
+      },
+      "HlmAlertDialogContent": {
+        "file": "libs/helm/alert-dialog/src/lib/hlm-alert-dialog-content.ts",
+        "inputs": [
+          {
+            "name": "size",
+            "type": "'sm' | 'default'",
+            "description": "",
+            "defaultValue": "'default'",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmAlertDialogContent],hlm-alert-dialog-content",
+        "exportAs": "hlmAlertDialogContent"
+      },
+      "HlmAlertDialogDescription": {
+        "file": "libs/helm/alert-dialog/src/lib/hlm-alert-dialog-description.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmAlertDialogDescription]",
+        "exportAs": "hlmAlertDialogDescription"
+      },
+      "HlmAlertDialogFooter": {
+        "file": "libs/helm/alert-dialog/src/lib/hlm-alert-dialog-footer.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmAlertDialogFooter],hlm-alert-dialog-footer",
+        "exportAs": "hlmAlertDialogFooter"
+      },
+      "HlmAlertDialogHeader": {
+        "file": "libs/helm/alert-dialog/src/lib/hlm-alert-dialog-header.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmAlertDialogHeader],hlm-alert-dialog-header",
+        "exportAs": "hlmAlertDialogHeader"
+      },
+      "HlmAlertDialogMedia": {
+        "file": "libs/helm/alert-dialog/src/lib/hlm-alert-dialog-media.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmAlertDialogMedia],hlm-alert-dialog-media",
+        "exportAs": "hlmAlertDialogMedia"
+      },
+      "HlmAlertDialogOverlay": {
+        "file": "libs/helm/alert-dialog/src/lib/hlm-alert-dialog-overlay.ts",
+        "inputs": [
+          {
+            "name": "class",
+            "type": "ClassValue",
+            "description": "",
+            "defaultValue": "''",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmAlertDialogOverlay],hlm-alert-dialog-overlay",
+        "exportAs": "hlmAlertDialogOverlay"
+      },
+      "HlmAlertDialogPortal": {
+        "file": "libs/helm/alert-dialog/src/lib/hlm-alert-dialog-portal.ts",
+        "inputs": [
+          {
+            "name": "context",
+            "type": "T | undefined",
+            "description": "",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "class",
+            "type": "string | null | undefined",
+            "description": "",
+            "defaultValue": "undefined",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmAlertDialogPortal]",
+        "exportAs": "hlmAlertDialogPortal"
+      },
+      "HlmAlertDialogTitle": {
+        "file": "libs/helm/alert-dialog/src/lib/hlm-alert-dialog-title.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmAlertDialogTitle]",
+        "exportAs": "hlmAlertDialogTitle"
+      },
+      "HlmAlertDialogTrigger": {
+        "file": "libs/helm/alert-dialog/src/lib/hlm-alert-dialog-trigger.ts",
+        "inputs": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "",
+            "defaultValue": "`brn-dialog-trigger-${++triggerIdSequence}`",
+            "required": false
+          },
+          {
+            "name": "hlmAlertDialogTriggerFor",
+            "type": "BrnAlertDialog | undefined",
+            "description": "",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "type",
+            "type": "'button' | 'submit' | 'reset'",
+            "description": "",
+            "defaultValue": "'button'",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "button[hlmAlertDialogTrigger],button[hlmAlertDialogTriggerFor]",
+        "exportAs": "hlmAlertDialogTrigger"
+      },
+      "HlmAlertDialog": {
+        "file": "libs/helm/alert-dialog/src/lib/hlm-alert-dialog.ts",
+        "inputs": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "",
+            "defaultValue": "nextBrnDialogId()",
+            "required": false
+          },
+          {
+            "name": "state",
+            "type": "BrnDialogState | null",
+            "description": "",
+            "defaultValue": "null",
+            "required": false
+          },
+          {
+            "name": "role",
+            "type": "BrnDialogOptions['role']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.role",
+            "required": false
+          },
+          {
+            "name": "hasBackdrop",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "this._defaultOptions.hasBackdrop",
+            "required": false
+          },
+          {
+            "name": "positionStrategy",
+            "type": "BrnDialogOptions['positionStrategy']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.positionStrategy",
+            "required": false
+          },
+          {
+            "name": "scrollStrategy",
+            "type": "BrnDialogOptions['scrollStrategy'] | 'close' | 'reposition' | null",
+            "description": "",
+            "defaultValue": "this._defaultOptions.scrollStrategy",
+            "required": false
+          },
+          {
+            "name": "restoreFocus",
+            "type": "BrnDialogOptions['restoreFocus']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.restoreFocus",
+            "required": false
+          },
+          {
+            "name": "closeOnOutsidePointerEvents",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "this._defaultOptions.closeOnOutsidePointerEvents",
+            "required": false
+          },
+          {
+            "name": "attachTo",
+            "type": "BrnDialogOptions['attachTo']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.attachTo",
+            "required": false
+          },
+          {
+            "name": "attachPositions",
+            "type": "BrnDialogOptions['attachPositions']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.attachPositions",
+            "required": false
+          },
+          {
+            "name": "autoFocus",
+            "type": "BrnDialogOptions['autoFocus']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.autoFocus",
+            "required": false
+          },
+          {
+            "name": "disableClose",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "this._defaultOptions.disableClose",
+            "required": false
+          },
+          {
+            "name": "aria-describedby",
+            "type": "BrnDialogOptions['ariaDescribedBy']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.ariaDescribedBy",
+            "required": false
+          },
+          {
+            "name": "aria-labelledby",
+            "type": "BrnDialogOptions['ariaLabelledBy']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.ariaLabelledBy",
+            "required": false
+          },
+          {
+            "name": "aria-label",
+            "type": "BrnDialogOptions['ariaLabel']",
+            "description": "",
+            "defaultValue": "this._defaultOptions.ariaLabel",
+            "required": false
+          },
+          {
+            "name": "aria-modal",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "this._defaultOptions.ariaModal",
+            "required": false
+          }
+        ],
+        "outputs": [
+          {
+            "name": "closed",
+            "type": "TResult",
+            "description": ""
+          },
+          {
+            "name": "stateChanged",
+            "type": "BrnDialogState",
+            "description": ""
+          }
+        ],
+        "models": [],
+        "selector": "hlm-alert-dialog",
+        "exportAs": "hlmAlertDialog"
+      }
+    }
+  }
+}

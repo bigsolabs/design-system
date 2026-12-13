@@ -1,0 +1,12 @@
+@layer theme, base, spartan-themes, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/preflight.css" layer(base);
+@import "./spartan-tailwind-preset.css";
+@import "@bigso/ui/spartan/luma.css" layer(spartan-themes);
+@import "@bigso/tokens/spartan-bigso.css" layer(spartan-themes);
+@import "tailwindcss/utilities.css";
+@source "../node_modules/@bigso/ui/dist/fesm2022";
+@source "./";
+
+:root { font-family: var(--font-sans), Inter, system-ui, sans-serif; color: var(--foreground); background: var(--background); }
+.blocks-gallery > section { min-width: 0; grid-template-columns: minmax(0, 1fr); }

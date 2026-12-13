@@ -1,0 +1,38 @@
+{
+  "marker": {
+    "helm": {
+      "HlmMarkerContent": {
+        "file": "libs/helm/marker/src/lib/hlm-marker-content.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmMarkerContent],hlm-marker-content",
+        "exportAs": "hlmMarkerContent"
+      },
+      "HlmMarkerIcon": {
+        "file": "libs/helm/marker/src/lib/hlm-marker-icon.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmMarkerIcon],hlm-marker-icon",
+        "exportAs": "hlmMarkerIcon"
+      },
+      "HlmMarker": {
+        "file": "libs/helm/marker/src/lib/hlm-marker.ts",
+        "inputs": [
+          {
+            "name": "variant",
+            "type": "MarkerVariants['variant']",
+            "description": "",
+            "defaultValue": "'default'",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmMarker],hlm-marker",
+        "exportAs": "hlmMarker"
+      }
+    }
+  }
+}

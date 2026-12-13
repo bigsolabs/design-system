@@ -1,0 +1,158 @@
+{
+  "tooltip": {
+    "brain": {
+      "BrnTooltipContent": {
+        "file": "libs/brain/tooltip/src/lib/brn-tooltip-content.ts",
+        "inputs": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "",
+            "defaultValue": "`brn-tooltip-${++uniqueId}`",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": []
+      },
+      "BrnTooltipStringTemplateOutlet": {
+        "file": "libs/brain/tooltip/src/lib/brn-tooltip-string-template-outlet.ts",
+        "inputs": [
+          {
+            "name": "brnTooltipStringTemplateOutletContext",
+            "type": "BrnTemplateOutletContext | undefined",
+            "description": "",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "brnTooltipStringTemplateOutlet",
+            "type": "T | TemplateRef<void>",
+            "description": "",
+            "defaultValue": null,
+            "required": true
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnTooltipStringTemplateOutlet]",
+        "exportAs": "brnTooltipStringTemplateOutlet"
+      },
+      "BrnTooltip": {
+        "file": "libs/brain/tooltip/src/lib/brn-tooltip.ts",
+        "inputs": [
+          {
+            "name": "tooltipDisabled",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "position",
+            "type": "BrnTooltipPosition",
+            "description": "",
+            "defaultValue": "this._config.position ?? 'top'",
+            "required": false
+          },
+          {
+            "name": "brnTooltip",
+            "type": "BrnTooltipType",
+            "description": "",
+            "defaultValue": "null",
+            "required": false
+          },
+          {
+            "name": "showDelay",
+            "type": "number",
+            "description": "",
+            "defaultValue": "this._config.showDelay",
+            "required": false
+          },
+          {
+            "name": "hideDelay",
+            "type": "number",
+            "description": "",
+            "defaultValue": "this._config.hideDelay",
+            "required": false
+          },
+          {
+            "name": "sideOffset",
+            "type": "number",
+            "description": "",
+            "defaultValue": "this._config.sideOffset ?? 8",
+            "required": false
+          }
+        ],
+        "outputs": [
+          {
+            "name": "show",
+            "type": "void",
+            "description": ""
+          },
+          {
+            "name": "hide",
+            "type": "void",
+            "description": ""
+          }
+        ],
+        "models": [],
+        "selector": "[brnTooltip]",
+        "exportAs": "brnTooltip"
+      }
+    },
+    "helm": {
+      "HlmTooltip": {
+        "file": "libs/helm/tooltip/src/lib/hlm-tooltip.ts",
+        "inputs": [
+          {
+            "name": "hlmTooltip",
+            "type": "BrnTooltipType",
+            "description": "",
+            "defaultValue": "null",
+            "required": false
+          },
+          {
+            "name": "position",
+            "type": "BrnTooltipPosition",
+            "description": "",
+            "defaultValue": "this._config.position ?? 'top'",
+            "required": false
+          },
+          {
+            "name": "hideDelay",
+            "type": "number",
+            "description": "",
+            "defaultValue": "this._config.hideDelay",
+            "required": false
+          },
+          {
+            "name": "showDelay",
+            "type": "number",
+            "description": "",
+            "defaultValue": "this._config.showDelay",
+            "required": false
+          },
+          {
+            "name": "sideOffset",
+            "type": "number",
+            "description": "",
+            "defaultValue": "this._config.sideOffset ?? 8",
+            "required": false
+          },
+          {
+            "name": "tooltipDisabled",
+            "type": "boolean",
+            "description": "",
+            "defaultValue": "false",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmTooltip]",
+        "exportAs": "hlmTooltip"
+      }
+    }
+  }
+}

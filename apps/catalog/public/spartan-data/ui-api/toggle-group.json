@@ -1,0 +1,250 @@
+{
+  "toggle-group": {
+    "brain": {
+      "BrnToggleGroup": {
+        "file": "libs/brain/toggle-group/src/lib/brn-toggle-group.ts",
+        "inputs": [
+          {
+            "name": "type",
+            "type": "ToggleType",
+            "description": "The type of the toggle group.",
+            "defaultValue": "'single'",
+            "required": false
+          },
+          {
+            "name": "value",
+            "type": "ToggleValue<T>",
+            "description": "Value of the toggle group.",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "nullable",
+            "type": "boolean",
+            "description": "Whether no button toggles need to be selected.",
+            "defaultValue": "true",
+            "required": false
+          },
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "description": "Whether the button toggle group is disabled.",
+            "defaultValue": "false",
+            "required": false
+          }
+        ],
+        "outputs": [
+          {
+            "name": "valueChange",
+            "type": "ToggleValue<T>",
+            "description": "Emits when the value changes."
+          },
+          {
+            "name": "change",
+            "type": "BrnButtonToggleChange<T>",
+            "description": "Emit event when the group value changes."
+          }
+        ],
+        "models": [],
+        "selector": "[brnToggleGroup],brn-toggle-group",
+        "exportAs": "brnToggleGroup"
+      },
+      "BrnToggleGroupItem": {
+        "file": "libs/brain/toggle-group/src/lib/brn-toggle-item.ts",
+        "inputs": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "The id of the toggle.",
+            "defaultValue": "`brn-toggle-group-item-${++BrnToggleGroupItem._uniqueId}`",
+            "required": false
+          },
+          {
+            "name": "value",
+            "type": "T",
+            "description": "The value this toggle represents.",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "description": "Whether the toggle is disabled.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "type",
+            "type": "'button' | 'submit' | 'reset'",
+            "description": "The type of the button.",
+            "defaultValue": "'button'",
+            "required": false
+          },
+          {
+            "name": "aria-label",
+            "type": "string | null",
+            "description": "Accessibility label for screen readers.\nUse when no visible label exists.",
+            "defaultValue": "null",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [
+          {
+            "name": "state",
+            "type": "'on' | 'off'",
+            "description": "The current state of the toggle when not used in a group.",
+            "defaultValue": "'off'",
+            "required": false
+          }
+        ],
+        "selector": "button[brnToggleGroupItem]",
+        "exportAs": "brnToggleGroupItem"
+      }
+    },
+    "helm": {
+      "HlmToggleGroupItem": {
+        "file": "libs/helm/toggle-group/src/lib/hlm-toggle-group-item.ts",
+        "inputs": [
+          {
+            "name": "variant",
+            "type": "ToggleVariants['variant']",
+            "description": "",
+            "defaultValue": "'default'",
+            "required": false
+          },
+          {
+            "name": "size",
+            "type": "ToggleVariants['size']",
+            "description": "",
+            "defaultValue": "'default'",
+            "required": false
+          },
+          {
+            "name": "id",
+            "type": "string",
+            "description": "The id of the toggle.",
+            "defaultValue": "`brn-toggle-group-item-${++BrnToggleGroupItem._uniqueId}`",
+            "required": false
+          },
+          {
+            "name": "value",
+            "type": "T",
+            "description": "The value this toggle represents.",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "description": "Whether the toggle is disabled.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "state",
+            "type": "'on' | 'off'",
+            "description": "The current state of the toggle when not used in a group.",
+            "defaultValue": "'off'",
+            "required": false
+          },
+          {
+            "name": "aria-label",
+            "type": "string | null",
+            "description": "Accessibility label for screen readers.\nUse when no visible label exists.",
+            "defaultValue": "null",
+            "required": false
+          },
+          {
+            "name": "type",
+            "type": "'button' | 'submit' | 'reset'",
+            "description": "The type of the button.",
+            "defaultValue": "'button'",
+            "required": false
+          }
+        ],
+        "outputs": [
+          {
+            "name": "stateChange",
+            "type": "'on' | 'off'",
+            "description": "The current state of the toggle when not used in a group."
+          }
+        ],
+        "models": [],
+        "selector": "button[hlmToggleGroupItem]",
+        "exportAs": "hlmToggleGroupItem"
+      },
+      "HlmToggleGroup": {
+        "file": "libs/helm/toggle-group/src/lib/hlm-toggle-group.ts",
+        "inputs": [
+          {
+            "name": "variant",
+            "type": "ToggleVariants['variant']",
+            "description": "",
+            "defaultValue": "'default'",
+            "required": false
+          },
+          {
+            "name": "size",
+            "type": "ToggleVariants['size']",
+            "description": "",
+            "defaultValue": "'default'",
+            "required": false
+          },
+          {
+            "name": "spacing",
+            "type": "number",
+            "description": "",
+            "defaultValue": "0",
+            "required": false
+          },
+          {
+            "name": "orientation",
+            "type": "'horizontal' | 'vertical'",
+            "description": "",
+            "defaultValue": "'horizontal'",
+            "required": false
+          },
+          {
+            "name": "type",
+            "type": "ToggleType",
+            "description": "The type of the toggle group.",
+            "defaultValue": "'single'",
+            "required": false
+          },
+          {
+            "name": "value",
+            "type": "ToggleValue<T>",
+            "description": "Value of the toggle group.",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "nullable",
+            "type": "boolean",
+            "description": "Whether no button toggles need to be selected.",
+            "defaultValue": "true",
+            "required": false
+          },
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "description": "Whether the button toggle group is disabled.",
+            "defaultValue": "false",
+            "required": false
+          }
+        ],
+        "outputs": [
+          {
+            "name": "valueChange",
+            "type": "ToggleValue<T>",
+            "description": "Emits when the value changes."
+          }
+        ],
+        "models": [],
+        "selector": "[hlmToggleGroup],hlm-toggle-group",
+        "exportAs": "hlmToggleGroup"
+      }
+    }
+  }
+}

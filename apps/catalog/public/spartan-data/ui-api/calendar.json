@@ -1,0 +1,818 @@
+{
+  "calendar": {
+    "brain": {
+      "BrnCalendarCellButton": {
+        "file": "libs/brain/calendar/src/lib/brn-calendar-cell-button.ts",
+        "inputs": [
+          {
+            "name": "date",
+            "type": "T",
+            "description": "The date this cell represents",
+            "defaultValue": null,
+            "required": true
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "button[brnCalendarCellButton]",
+        "exportAs": "brnCalendarCellButton"
+      },
+      "BrnCalendarCell": {
+        "file": "libs/brain/calendar/src/lib/brn-calendar-cell.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnCalendarCell]",
+        "exportAs": "brnCalendarCell"
+      },
+      "BrnCalendarGrid": {
+        "file": "libs/brain/calendar/src/lib/brn-calendar-grid.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnCalendarGrid]",
+        "exportAs": "brnCalendarGrid"
+      },
+      "BrnCalendarHeader": {
+        "file": "libs/brain/calendar/src/lib/brn-calendar-header.ts",
+        "inputs": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "The unique id for the header",
+            "defaultValue": "`brn-calendar-header-${++uniqueId}`",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnCalendarHeader]",
+        "exportAs": "brnCalendarHeader"
+      },
+      "BrnCalendarMonthSelect": {
+        "file": "libs/brain/calendar/src/lib/brn-calendar-month-select.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "brnSelect[brnCalendarMonthSelect],hlm-select[brnCalendarMonthSelect]",
+        "exportAs": "brnCalendarMonthSelect"
+      },
+      "BrnCalendarMonth": {
+        "file": "libs/brain/calendar/src/lib/brn-calendar-month.ts",
+        "inputs": [
+          {
+            "name": "offset",
+            "type": "number",
+            "description": "The offset of this month relative to the first displayed month.",
+            "defaultValue": "0",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnCalendarMonth]",
+        "exportAs": "brnCalendarMonth"
+      },
+      "BrnCalendarNextButton": {
+        "file": "libs/brain/calendar/src/lib/brn-calendar-next-button.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "button[brnCalendarNextButton]",
+        "exportAs": "brnCalendarNextButton"
+      },
+      "BrnCalendarPreviousButton": {
+        "file": "libs/brain/calendar/src/lib/brn-calendar-previous-button.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "button[brnCalendarPreviousButton]",
+        "exportAs": "brnCalendarPreviousButton"
+      },
+      "BrnCalendarWeek": {
+        "file": "libs/brain/calendar/src/lib/brn-calendar-week.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnCalendarWeek]",
+        "exportAs": "brnCalendarWeek"
+      },
+      "BrnCalendarWeekday": {
+        "file": "libs/brain/calendar/src/lib/brn-calendar-weekday.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnCalendarWeekday]",
+        "exportAs": "brnCalendarWeekday"
+      },
+      "BrnCalendarYearSelect": {
+        "file": "libs/brain/calendar/src/lib/brn-calendar-year-select.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "brnSelect[brnCalendarYearSelect],hlm-select[brnCalendarYearSelect]",
+        "exportAs": "brnCalendarYearSelect"
+      },
+      "BrnCalendar": {
+        "file": "libs/brain/calendar/src/lib/brn-calendar.ts",
+        "inputs": [
+          {
+            "name": "highlightDays",
+            "type": "T[]",
+            "description": "The days to highlight.",
+            "defaultValue": "[]",
+            "required": false
+          },
+          {
+            "name": "min",
+            "type": "T",
+            "description": "The minimum date that can be selected.",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "max",
+            "type": "T",
+            "description": "The maximum date that can be selected.",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "description": "Determine if the date picker is disabled.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "dateDisabled",
+            "type": "(date: T) => boolean",
+            "description": "Whether a specific date is disabled.",
+            "defaultValue": "() => false",
+            "required": false
+          },
+          {
+            "name": "weekStartsOn",
+            "type": "Weekday",
+            "description": "The day the week starts on",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "defaultFocusedDate",
+            "type": "T",
+            "description": "The default focused date.",
+            "defaultValue": null,
+            "required": false
+          }
+        ],
+        "outputs": [
+          {
+            "name": "focusedDateChange",
+            "type": "T",
+            "description": "Emits whenever the focused date changes."
+          }
+        ],
+        "models": [
+          {
+            "name": "date",
+            "type": "T",
+            "description": "The selected value.",
+            "defaultValue": null,
+            "required": false
+          }
+        ],
+        "selector": "[brnCalendar]",
+        "exportAs": "brnCalendar"
+      },
+      "BrnCalendarMulti": {
+        "file": "libs/brain/calendar/src/lib/mode/brn-calendar-multiple.ts",
+        "inputs": [
+          {
+            "name": "highlightDays",
+            "type": "T[]",
+            "description": "The days to highlight.",
+            "defaultValue": "[]",
+            "required": false
+          },
+          {
+            "name": "min",
+            "type": "T",
+            "description": "The minimum date that can be selected.",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "max",
+            "type": "T",
+            "description": "The maximum date that can be selected.",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "minSelection",
+            "type": "number",
+            "description": "The minimum selectable dates.",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "maxSelection",
+            "type": "number",
+            "description": "The maximum selectable dates.",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "description": "Determine if the date picker is disabled.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "dateDisabled",
+            "type": "(date: T) => boolean",
+            "description": "Whether a specific date is disabled.",
+            "defaultValue": "() => false",
+            "required": false
+          },
+          {
+            "name": "weekStartsOn",
+            "type": "Weekday",
+            "description": "The day the week starts on",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "defaultFocusedDate",
+            "type": "T",
+            "description": "The default focused date.",
+            "defaultValue": null,
+            "required": false
+          }
+        ],
+        "outputs": [
+          {
+            "name": "focusedDateChange",
+            "type": "T",
+            "description": "Emits whenever the focused date changes."
+          }
+        ],
+        "models": [
+          {
+            "name": "date",
+            "type": "T[]",
+            "description": "The selected value.",
+            "defaultValue": null,
+            "required": false
+          }
+        ],
+        "selector": "[brnCalendarMulti]",
+        "exportAs": "brnCalendarMulti"
+      },
+      "BrnCalendarRange": {
+        "file": "libs/brain/calendar/src/lib/mode/brn-calendar-range.ts",
+        "inputs": [
+          {
+            "name": "highlightDays",
+            "type": "T[]",
+            "description": "The days to highlight.",
+            "defaultValue": "[]",
+            "required": false
+          },
+          {
+            "name": "min",
+            "type": "T",
+            "description": "The minimum date that can be selected.",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "max",
+            "type": "T",
+            "description": "The maximum date that can be selected.",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "description": "Determine if the date picker is disabled.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "dateDisabled",
+            "type": "(date: T) => boolean",
+            "description": "Whether a specific date is disabled.",
+            "defaultValue": "() => false",
+            "required": false
+          },
+          {
+            "name": "weekStartsOn",
+            "type": "Weekday",
+            "description": "The day the week starts on",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "defaultFocusedDate",
+            "type": "T",
+            "description": "The default focused date.",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "numberOfMonths",
+            "type": "number",
+            "description": "The number of months to display.",
+            "defaultValue": "1",
+            "required": false
+          }
+        ],
+        "outputs": [
+          {
+            "name": "focusedDateChange",
+            "type": "T",
+            "description": "Emits whenever the focused date changes."
+          }
+        ],
+        "models": [
+          {
+            "name": "startDate",
+            "type": "T",
+            "description": "The selected start date",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "endDate",
+            "type": "T",
+            "description": "The selected end date",
+            "defaultValue": null,
+            "required": false
+          }
+        ],
+        "selector": "[brnCalendarRange]",
+        "exportAs": "brnCalendarRange"
+      },
+      "BrnMonthYearCalendarGrid": {
+        "file": "libs/brain/calendar/src/lib/month-year-calendar/brn-month-year-calendar-grid.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnMonthYearCalendarGrid]",
+        "exportAs": "brnMonthYearCalendarGrid"
+      },
+      "BrnMonthYearCalendarHeader": {
+        "file": "libs/brain/calendar/src/lib/month-year-calendar/brn-month-year-calendar-header.ts",
+        "inputs": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "The unique id for the header",
+            "defaultValue": "`brn-month-year-header-${++uniqueId}`",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "button[brnMonthYearCalendarHeader]",
+        "exportAs": "brnMonthYearCalendarHeader"
+      },
+      "BrnMonthYearCalendarMonthButton": {
+        "file": "libs/brain/calendar/src/lib/month-year-calendar/brn-month-year-calendar-month-button.ts",
+        "inputs": [
+          {
+            "name": "date",
+            "type": "T",
+            "description": "The month this cell represents.",
+            "defaultValue": null,
+            "required": true
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "button[brnMonthYearCalendarMonthButton]",
+        "exportAs": "brnMonthYearCalendarMonthButton"
+      },
+      "BrnMonthYearCalendarNextButton": {
+        "file": "libs/brain/calendar/src/lib/month-year-calendar/brn-month-year-calendar-next-button.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "button[brnMonthYearCalendarNextButton]",
+        "exportAs": "brnMonthYearCalendarNextButton"
+      },
+      "BrnMonthYearCalendarPreviousButton": {
+        "file": "libs/brain/calendar/src/lib/month-year-calendar/brn-month-year-calendar-previous-button.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "button[brnMonthYearCalendarPreviousButton]",
+        "exportAs": "brnMonthYearCalendarPreviousButton"
+      },
+      "BrnMonthYearCalendarYearButton": {
+        "file": "libs/brain/calendar/src/lib/month-year-calendar/brn-month-year-calendar-year-button.ts",
+        "inputs": [
+          {
+            "name": "date",
+            "type": "T",
+            "description": "The year this cell represents.",
+            "defaultValue": null,
+            "required": true
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "button[brnMonthYearCalendarYearButton]",
+        "exportAs": "brnMonthYearCalendarYearButton"
+      },
+      "BrnMonthYearCalendar": {
+        "file": "libs/brain/calendar/src/lib/month-year-calendar/brn-month-year-calendar.ts",
+        "inputs": [
+          {
+            "name": "min",
+            "type": "T",
+            "description": "The minimum date that can be selected.",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "max",
+            "type": "T",
+            "description": "The maximum date that can be selected.",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "description": "Whether the month/year selector is disabled.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "defaultFocusedDate",
+            "type": "T",
+            "description": "The default focused date.",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "view",
+            "type": "BrnMonthYearCalendarView",
+            "description": "The current view. The year view is shown first.",
+            "defaultValue": "'year'",
+            "required": false
+          }
+        ],
+        "outputs": [
+          {
+            "name": "focusedDateChange",
+            "type": "T",
+            "description": "Emits whenever the focused date changes."
+          }
+        ],
+        "models": [
+          {
+            "name": "date",
+            "type": "T",
+            "description": "The selected month. Represented by the first day of the month.",
+            "defaultValue": null,
+            "required": false
+          }
+        ],
+        "selector": "[brnMonthYearCalendar]",
+        "exportAs": "brnMonthYearCalendar"
+      }
+    },
+    "helm": {
+      "HlmCalendarMulti": {
+        "file": "libs/helm/calendar/src/lib/hlm-calendar-multi.ts",
+        "inputs": [
+          {
+            "name": "captionLayout",
+            "type": "'dropdown' | 'label' | 'dropdown-months' | 'dropdown-years'",
+            "description": "Show dropdowns to navigate between months or years.",
+            "defaultValue": "'label'",
+            "required": false
+          },
+          {
+            "name": "min",
+            "type": "T",
+            "description": "The minimum date that can be selected.",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "max",
+            "type": "T",
+            "description": "The maximum date that can be selected.",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "minSelection",
+            "type": "number",
+            "description": "The minimum selectable dates.",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "maxSelection",
+            "type": "number",
+            "description": "The maximum selectable dates.",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "description": "Determine if the date picker is disabled.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "date",
+            "type": "T[]",
+            "description": "The selected value.",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "dateDisabled",
+            "type": "(date: T) => boolean",
+            "description": "Whether a specific date is disabled.",
+            "defaultValue": "() => false",
+            "required": false
+          },
+          {
+            "name": "weekStartsOn",
+            "type": "Weekday",
+            "description": "The day the week starts on",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "highlightDays",
+            "type": "T[]",
+            "description": "The days to highlight.",
+            "defaultValue": "[]",
+            "required": false
+          },
+          {
+            "name": "defaultFocusedDate",
+            "type": "T",
+            "description": "The default focused date.",
+            "defaultValue": null,
+            "required": false
+          }
+        ],
+        "outputs": [
+          {
+            "name": "dateChange",
+            "type": "T[]",
+            "description": "The selected value."
+          }
+        ],
+        "models": [],
+        "selector": "hlm-calendar-multi",
+        "exportAs": "hlmCalendarMulti"
+      },
+      "HlmCalendarRange": {
+        "file": "libs/helm/calendar/src/lib/hlm-calendar-range.ts",
+        "inputs": [
+          {
+            "name": "captionLayout",
+            "type": "'dropdown' | 'label' | 'dropdown-months' | 'dropdown-years'",
+            "description": "Show dropdowns to navigate between months or years.",
+            "defaultValue": "'label'",
+            "required": false
+          },
+          {
+            "name": "min",
+            "type": "T",
+            "description": "The minimum date that can be selected.",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "max",
+            "type": "T",
+            "description": "The maximum date that can be selected.",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "description": "Determine if the date picker is disabled.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "startDate",
+            "type": "T",
+            "description": "The selected start date",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "endDate",
+            "type": "T",
+            "description": "The selected end date",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "dateDisabled",
+            "type": "(date: T) => boolean",
+            "description": "Whether a specific date is disabled.",
+            "defaultValue": "() => false",
+            "required": false
+          },
+          {
+            "name": "weekStartsOn",
+            "type": "Weekday",
+            "description": "The day the week starts on",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "highlightDays",
+            "type": "T[]",
+            "description": "The days to highlight.",
+            "defaultValue": "[]",
+            "required": false
+          },
+          {
+            "name": "defaultFocusedDate",
+            "type": "T",
+            "description": "The default focused date.",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "numberOfMonths",
+            "type": "number",
+            "description": "The number of months to display.",
+            "defaultValue": "1",
+            "required": false
+          }
+        ],
+        "outputs": [
+          {
+            "name": "endDateChange",
+            "type": "T",
+            "description": "The selected end date"
+          },
+          {
+            "name": "startDateChange",
+            "type": "T",
+            "description": "The selected start date"
+          }
+        ],
+        "models": [],
+        "selector": "hlm-calendar-range",
+        "exportAs": "hlmCalendarRange"
+      },
+      "HlmCalendar": {
+        "file": "libs/helm/calendar/src/lib/hlm-calendar.ts",
+        "inputs": [
+          {
+            "name": "captionLayout",
+            "type": "'dropdown' | 'label' | 'dropdown-months' | 'dropdown-years'",
+            "description": "Show dropdowns to navigate between months or years.",
+            "defaultValue": "'label'",
+            "required": false
+          },
+          {
+            "name": "min",
+            "type": "T",
+            "description": "The minimum date that can be selected.",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "max",
+            "type": "T",
+            "description": "The maximum date that can be selected.",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "description": "Determine if the date picker is disabled.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "date",
+            "type": "T",
+            "description": "The selected value.",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "dateDisabled",
+            "type": "(date: T) => boolean",
+            "description": "Whether a specific date is disabled.",
+            "defaultValue": "() => false",
+            "required": false
+          },
+          {
+            "name": "weekStartsOn",
+            "type": "Weekday",
+            "description": "The day the week starts on",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "highlightDays",
+            "type": "T[]",
+            "description": "The days to highlight.",
+            "defaultValue": "[]",
+            "required": false
+          },
+          {
+            "name": "defaultFocusedDate",
+            "type": "T",
+            "description": "The default focused date.",
+            "defaultValue": null,
+            "required": false
+          }
+        ],
+        "outputs": [
+          {
+            "name": "dateChange",
+            "type": "T",
+            "description": "The selected value."
+          }
+        ],
+        "models": [],
+        "selector": "hlm-calendar",
+        "exportAs": "hlmCalendar"
+      },
+      "HlmMonthYearCalendar": {
+        "file": "libs/helm/calendar/src/lib/hlm-month-year-calendar.ts",
+        "inputs": [
+          {
+            "name": "min",
+            "type": "T",
+            "description": "The minimum date that can be selected.",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "max",
+            "type": "T",
+            "description": "The maximum date that can be selected.",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "description": "Whether the month/year selector is disabled.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "date",
+            "type": "T",
+            "description": "The selected month. Represented by the first day of the month.",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "defaultFocusedDate",
+            "type": "T",
+            "description": "The default focused date.",
+            "defaultValue": null,
+            "required": false
+          },
+          {
+            "name": "view",
+            "type": "BrnMonthYearCalendarView",
+            "description": "The current view. The year view is shown first.",
+            "defaultValue": "'year'",
+            "required": false
+          }
+        ],
+        "outputs": [
+          {
+            "name": "dateChange",
+            "type": "T",
+            "description": "The selected month. Represented by the first day of the month."
+          }
+        ],
+        "models": [],
+        "selector": "hlm-month-year-calendar",
+        "exportAs": "hlmMonthYearCalendar"
+      }
+    }
+  }
+}

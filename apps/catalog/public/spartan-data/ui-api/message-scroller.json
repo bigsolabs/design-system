@@ -1,0 +1,338 @@
+{
+  "message-scroller": {
+    "brain": {
+      "BrnMessageScrollerButton": {
+        "file": "libs/brain/message-scroller/src/lib/brn-message-scroller-button.ts",
+        "inputs": [
+          {
+            "name": "direction",
+            "type": "BrnMessageScrollerButtonDirection",
+            "description": "Transcript edge to scroll toward.",
+            "defaultValue": "'end'",
+            "required": false
+          },
+          {
+            "name": "behavior",
+            "type": "ScrollBehavior",
+            "description": "Native scroll behavior when clicked.",
+            "defaultValue": "'smooth'",
+            "required": false
+          },
+          {
+            "name": "aria-label",
+            "type": "string | undefined",
+            "description": "Accessible name for the control.\nWhen omitted, defaults from `direction` (`Scroll to end` / `Scroll to start`).",
+            "defaultValue": "undefined",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "button[brnMessageScrollerButton]",
+        "exportAs": "brnMessageScrollerButton"
+      },
+      "BrnMessageScrollerContent": {
+        "file": "libs/brain/message-scroller/src/lib/brn-message-scroller-content.ts",
+        "inputs": [
+          {
+            "name": "aria-relevant",
+            "type": "unknown",
+            "description": "aria-relevant for the live log region.",
+            "defaultValue": "'additions'",
+            "required": false
+          },
+          {
+            "name": "spacerClassName",
+            "type": "string | undefined",
+            "description": "Optional class name applied to the internal tail spacer.",
+            "defaultValue": "undefined",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnMessageScrollerContent],brn-message-scroller-content",
+        "exportAs": "brnMessageScrollerContent"
+      },
+      "BrnMessageScrollerItem": {
+        "file": "libs/brain/message-scroller/src/lib/brn-message-scroller-item.ts",
+        "inputs": [
+          {
+            "name": "messageId",
+            "type": "string | undefined",
+            "description": "Stable row id for scrollToMessage, visibility, and prepend preservation.",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "scrollAnchor",
+            "type": "boolean",
+            "description": "Marks a turn boundary that newly appended anchors and last-anchor restore use.",
+            "defaultValue": "false",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnMessageScrollerItem],brn-message-scroller-item",
+        "exportAs": "brnMessageScrollerItem"
+      },
+      "BrnMessageScrollerProvider": {
+        "file": "libs/brain/message-scroller/src/lib/brn-message-scroller-provider.ts",
+        "inputs": [
+          {
+            "name": "autoScroll",
+            "type": "boolean",
+            "description": "Follow new content at the bottom while the viewport is already at the end.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "defaultScrollPosition",
+            "type": "BrnMessageScrollerDefaultScrollPosition",
+            "description": "Opening position on the first non-empty render, applied once.",
+            "defaultValue": "'end'",
+            "required": false
+          },
+          {
+            "name": "scrollEdgeThreshold",
+            "type": "number",
+            "description": "Distance from an edge that still counts as at-top/at-bottom.",
+            "defaultValue": "DEFAULT_SCROLL_EDGE_THRESHOLD",
+            "required": false
+          },
+          {
+            "name": "scrollPreviousItemPeek",
+            "type": "number",
+            "description": "Extra top margin for a newly anchored row, added to scrollMargin.",
+            "defaultValue": "DEFAULT_SCROLL_PREVIOUS_ITEM_PEEK",
+            "required": false
+          },
+          {
+            "name": "scrollMargin",
+            "type": "number",
+            "description": "Default margin on the aligned edge for commands and visibility.",
+            "defaultValue": "DEFAULT_SCROLL_MARGIN",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnMessageScrollerProvider]",
+        "exportAs": "brnMessageScrollerProvider"
+      },
+      "BrnMessageScrollerRoot": {
+        "file": "libs/brain/message-scroller/src/lib/brn-message-scroller-root.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnMessageScroller],brn-message-scroller",
+        "exportAs": "brnMessageScroller"
+      },
+      "BrnMessageScrollerViewport": {
+        "file": "libs/brain/message-scroller/src/lib/brn-message-scroller-viewport.ts",
+        "inputs": [
+          {
+            "name": "preserveScrollOnPrepend",
+            "type": "boolean",
+            "description": "Keep the first visible messageId row stable on prepend.",
+            "defaultValue": "true",
+            "required": false
+          },
+          {
+            "name": "aria-label",
+            "type": "unknown",
+            "description": "Accessible name for the scroll region.",
+            "defaultValue": "'Messages'",
+            "required": false
+          },
+          {
+            "name": "tabindex",
+            "type": "number",
+            "description": "Tab index for keyboard scrolling.",
+            "defaultValue": "0",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnMessageScrollerViewport],brn-message-scroller-viewport",
+        "exportAs": "brnMessageScrollerViewport"
+      }
+    },
+    "helm": {
+      "HlmMessageScrollerButton": {
+        "file": "libs/helm/message-scroller/src/lib/hlm-message-scroller-button.ts",
+        "inputs": [
+          {
+            "name": "variant",
+            "type": "ButtonVariants['variant']",
+            "description": "",
+            "defaultValue": "this._config.variant",
+            "required": false
+          },
+          {
+            "name": "size",
+            "type": "ButtonVariants['size']",
+            "description": "",
+            "defaultValue": "this._config.size",
+            "required": false
+          },
+          {
+            "name": "direction",
+            "type": "BrnMessageScrollerButtonDirection",
+            "description": "Transcript edge to scroll toward.",
+            "defaultValue": "'end'",
+            "required": false
+          },
+          {
+            "name": "behavior",
+            "type": "ScrollBehavior",
+            "description": "Native scroll behavior when clicked.",
+            "defaultValue": "'smooth'",
+            "required": false
+          },
+          {
+            "name": "aria-label",
+            "type": "string | undefined",
+            "description": "Accessible name for the control.\nWhen omitted, defaults from `direction` (`Scroll to end` / `Scroll to start`).",
+            "defaultValue": "undefined",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "button[hlmMessageScrollerButton]",
+        "exportAs": "hlmMessageScrollerButton"
+      },
+      "HlmMessageScrollerContent": {
+        "file": "libs/helm/message-scroller/src/lib/hlm-message-scroller-content.ts",
+        "inputs": [
+          {
+            "name": "aria-relevant",
+            "type": "unknown",
+            "description": "aria-relevant for the live log region.",
+            "defaultValue": "'additions'",
+            "required": false
+          },
+          {
+            "name": "spacerClassName",
+            "type": "string | undefined",
+            "description": "Optional class name applied to the internal tail spacer.",
+            "defaultValue": "undefined",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmMessageScrollerContent],hlm-message-scroller-content",
+        "exportAs": "hlmMessageScrollerContent"
+      },
+      "HlmMessageScrollerItem": {
+        "file": "libs/helm/message-scroller/src/lib/hlm-message-scroller-item.ts",
+        "inputs": [
+          {
+            "name": "messageId",
+            "type": "string | undefined",
+            "description": "Stable row id for scrollToMessage, visibility, and prepend preservation.",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "scrollAnchor",
+            "type": "boolean",
+            "description": "Marks a turn boundary that newly appended anchors and last-anchor restore use.",
+            "defaultValue": "false",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmMessageScrollerItem],hlm-message-scroller-item",
+        "exportAs": "hlmMessageScrollerItem"
+      },
+      "HlmMessageScrollerProvider": {
+        "file": "libs/helm/message-scroller/src/lib/hlm-message-scroller-provider.ts",
+        "inputs": [
+          {
+            "name": "autoScroll",
+            "type": "boolean",
+            "description": "Follow new content at the bottom while the viewport is already at the end.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "defaultScrollPosition",
+            "type": "BrnMessageScrollerDefaultScrollPosition",
+            "description": "Opening position on the first non-empty render, applied once.",
+            "defaultValue": "'end'",
+            "required": false
+          },
+          {
+            "name": "scrollEdgeThreshold",
+            "type": "number",
+            "description": "Distance from an edge that still counts as at-top/at-bottom.",
+            "defaultValue": "DEFAULT_SCROLL_EDGE_THRESHOLD",
+            "required": false
+          },
+          {
+            "name": "scrollPreviousItemPeek",
+            "type": "number",
+            "description": "Extra top margin for a newly anchored row, added to scrollMargin.",
+            "defaultValue": "DEFAULT_SCROLL_PREVIOUS_ITEM_PEEK",
+            "required": false
+          },
+          {
+            "name": "scrollMargin",
+            "type": "number",
+            "description": "Default margin on the aligned edge for commands and visibility.",
+            "defaultValue": "DEFAULT_SCROLL_MARGIN",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmMessageScrollerProvider]",
+        "exportAs": "hlmMessageScrollerProvider"
+      },
+      "HlmMessageScrollerViewport": {
+        "file": "libs/helm/message-scroller/src/lib/hlm-message-scroller-viewport.ts",
+        "inputs": [
+          {
+            "name": "preserveScrollOnPrepend",
+            "type": "boolean",
+            "description": "Keep the first visible messageId row stable on prepend.",
+            "defaultValue": "true",
+            "required": false
+          },
+          {
+            "name": "aria-label",
+            "type": "unknown",
+            "description": "Accessible name for the scroll region.",
+            "defaultValue": "'Messages'",
+            "required": false
+          },
+          {
+            "name": "tabindex",
+            "type": "number",
+            "description": "Tab index for keyboard scrolling.",
+            "defaultValue": "0",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmMessageScrollerViewport],hlm-message-scroller-viewport",
+        "exportAs": "hlmMessageScrollerViewport"
+      },
+      "HlmMessageScroller": {
+        "file": "libs/helm/message-scroller/src/lib/hlm-message-scroller.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmMessageScroller],hlm-message-scroller",
+        "exportAs": "hlmMessageScroller"
+      }
+    }
+  }
+}

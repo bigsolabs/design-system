@@ -1,0 +1,75 @@
+{
+  "input": {
+    "brain": {
+      "BrnInput": {
+        "file": "libs/brain/input/src/lib/brn-input.ts",
+        "inputs": [
+          {
+            "name": "id",
+            "type": "string | undefined",
+            "description": "The id of the input.",
+            "defaultValue": "`brn-input-${++BrnInput._id}`",
+            "required": false
+          },
+          {
+            "name": "forceInvalid",
+            "type": "boolean",
+            "description": "Whether to force the input into an invalid state.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "aria-invalid",
+            "type": "boolean | undefined",
+            "description": "Manual override for aria-invalid, e.g. for server-side validation errors.\nWhen not set, it follows the error state matcher (and `forceInvalid`).",
+            "defaultValue": "undefined",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[brnInput]",
+        "exportAs": "brnInput"
+      }
+    },
+    "helm": {
+      "HlmInput": {
+        "file": "libs/helm/input/src/lib/hlm-input.ts",
+        "inputs": [
+          {
+            "name": "id",
+            "type": "string | undefined",
+            "description": "The id of the input.",
+            "defaultValue": "`brn-input-${++BrnInput._id}`",
+            "required": false
+          },
+          {
+            "name": "forceInvalid",
+            "type": "boolean",
+            "description": "Whether to force the input into an invalid state.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "aria-invalid",
+            "type": "boolean | undefined",
+            "description": "Manual override for aria-invalid, e.g. for server-side validation errors.\nWhen not set, it follows the error state matcher (and `forceInvalid`).",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "aria-describedby",
+            "type": "string | null",
+            "description": "",
+            "defaultValue": "null",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmInput]",
+        "exportAs": "hlmInput"
+      }
+    }
+  }
+}

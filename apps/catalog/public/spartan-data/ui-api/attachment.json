@@ -1,0 +1,138 @@
+{
+  "attachment": {
+    "helm": {
+      "HlmAttachmentAction": {
+        "file": "libs/helm/attachment/src/lib/hlm-attachment-action.ts",
+        "inputs": [
+          {
+            "name": "type",
+            "type": "'button' | 'submit' | 'reset'",
+            "description": "",
+            "defaultValue": "'button'",
+            "required": false
+          },
+          {
+            "name": "variant",
+            "type": "ButtonVariants['variant']",
+            "description": "",
+            "defaultValue": "this._config.variant",
+            "required": false
+          },
+          {
+            "name": "size",
+            "type": "ButtonVariants['size']",
+            "description": "",
+            "defaultValue": "this._config.size",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "button[hlmAttachmentAction]",
+        "exportAs": "hlmAttachmentAction"
+      },
+      "HlmAttachmentActions": {
+        "file": "libs/helm/attachment/src/lib/hlm-attachment-actions.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmAttachmentActions],hlm-attachment-actions",
+        "exportAs": "hlmAttachmentActions"
+      },
+      "HlmAttachmentContent": {
+        "file": "libs/helm/attachment/src/lib/hlm-attachment-content.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmAttachmentContent],hlm-attachment-content",
+        "exportAs": "hlmAttachmentContent"
+      },
+      "HlmAttachmentDescription": {
+        "file": "libs/helm/attachment/src/lib/hlm-attachment-description.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmAttachmentDescription],hlm-attachment-description",
+        "exportAs": "hlmAttachmentDescription"
+      },
+      "HlmAttachmentGroup": {
+        "file": "libs/helm/attachment/src/lib/hlm-attachment-group.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmAttachmentGroup],hlm-attachment-group",
+        "exportAs": "hlmAttachmentGroup"
+      },
+      "HlmAttachmentMedia": {
+        "file": "libs/helm/attachment/src/lib/hlm-attachment-media.ts",
+        "inputs": [
+          {
+            "name": "variant",
+            "type": "AttachmentMediaVariants['variant']",
+            "description": "",
+            "defaultValue": "'icon'",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmAttachmentMedia],hlm-attachment-media",
+        "exportAs": "hlmAttachmentMedia"
+      },
+      "HlmAttachmentTitle": {
+        "file": "libs/helm/attachment/src/lib/hlm-attachment-title.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmAttachmentTitle],hlm-attachment-title",
+        "exportAs": "hlmAttachmentTitle"
+      },
+      "HlmAttachmentTrigger": {
+        "file": "libs/helm/attachment/src/lib/hlm-attachment-trigger.ts",
+        "inputs": [
+          {
+            "name": "type",
+            "type": "'button' | 'submit' | 'reset' | null",
+            "description": "",
+            "defaultValue": "'button'",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "button[hlmAttachmentTrigger],a[hlmAttachmentTrigger]",
+        "exportAs": "hlmAttachmentTrigger"
+      },
+      "HlmAttachment": {
+        "file": "libs/helm/attachment/src/lib/hlm-attachment.ts",
+        "inputs": [
+          {
+            "name": "state",
+            "type": "AttachmentState",
+            "description": "",
+            "defaultValue": "'done'",
+            "required": false
+          },
+          {
+            "name": "size",
+            "type": "AttachmentVariants['size']",
+            "description": "",
+            "defaultValue": "'default'",
+            "required": false
+          },
+          {
+            "name": "orientation",
+            "type": "AttachmentVariants['orientation']",
+            "description": "",
+            "defaultValue": "'horizontal'",
+            "required": false
+          }
+        ],
+        "outputs": [],
+        "models": [],
+        "selector": "[hlmAttachment],hlm-attachment",
+        "exportAs": "hlmAttachment"
+      }
+    }
+  }
+}

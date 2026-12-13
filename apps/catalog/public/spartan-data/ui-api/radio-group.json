@@ -1,0 +1,277 @@
+{
+  "radio-group": {
+    "brain": {
+      "BrnRadioGroup": {
+        "file": "libs/brain/radio-group/src/lib/brn-radio-group.ts",
+        "inputs": [
+          {
+            "name": "name",
+            "type": "string",
+            "description": "",
+            "defaultValue": "`brn-radio-group-${++BrnRadioGroup._nextUniqueId}`",
+            "required": false
+          },
+          {
+            "name": "value",
+            "type": "T",
+            "description": "The value of the selected radio button.",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "description": "Whether the radio group is disabled.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "required",
+            "type": "boolean",
+            "description": "Whether the radio group should be required.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "aria-invalid",
+            "type": "boolean | undefined",
+            "description": "Manual override for aria-invalid, e.g. for server-side validation errors.\nWhen not set, it follows the error state matcher.",
+            "defaultValue": "undefined",
+            "required": false
+          }
+        ],
+        "outputs": [
+          {
+            "name": "valueChange",
+            "type": "T",
+            "description": "Emits when the value changes."
+          },
+          {
+            "name": "change",
+            "type": "BrnRadioChange<T>",
+            "description": "Event emitted when the group value changes."
+          }
+        ],
+        "models": [],
+        "selector": "[brnRadioGroup]",
+        "exportAs": "brnRadioGroup"
+      },
+      "BrnRadio": {
+        "file": "libs/brain/radio-group/src/lib/brn-radio.ts",
+        "inputs": [
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "description": "Whether the radio button is disabled.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "id",
+            "type": "string | undefined",
+            "description": "The unique ID for the radio button input. If none is supplied, it will be auto-generated.",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "aria-label",
+            "type": "string | undefined",
+            "description": "",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "aria-labelledby",
+            "type": "string | undefined",
+            "description": "",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "aria-describedby",
+            "type": "string | undefined",
+            "description": "",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "value",
+            "type": "T",
+            "description": "The value this radio button represents.",
+            "defaultValue": null,
+            "required": true
+          },
+          {
+            "name": "inputStyles",
+            "type": "string",
+            "description": "Styles applied to the visually hidden native input element. Bound via `[style]` so they apply\nthrough the CSSOM and are not blocked by a strict Content-Security-Policy.",
+            "defaultValue": "'position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border-width: 0;'",
+            "required": false
+          },
+          {
+            "name": "required",
+            "type": "boolean",
+            "description": "Whether the radio button is required.",
+            "defaultValue": "false",
+            "required": false
+          }
+        ],
+        "outputs": [
+          {
+            "name": "change",
+            "type": "BrnRadioChange<T>",
+            "description": "Event emitted when the checked state of this radio button changes."
+          }
+        ],
+        "models": [],
+        "selector": "brn-radio",
+        "exportAs": "brnRadio"
+      }
+    },
+    "helm": {
+      "HlmRadioGroup": {
+        "file": "libs/helm/radio-group/src/lib/hlm-radio-group.ts",
+        "inputs": [
+          {
+            "name": "class",
+            "type": "ClassValue",
+            "description": "",
+            "defaultValue": "''",
+            "required": false
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "",
+            "defaultValue": "`brn-radio-group-${++BrnRadioGroup._nextUniqueId}`",
+            "required": false
+          },
+          {
+            "name": "value",
+            "type": "T",
+            "description": "The value of the selected radio button.",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "description": "Whether the radio group is disabled.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "required",
+            "type": "boolean",
+            "description": "Whether the radio group should be required.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "aria-invalid",
+            "type": "boolean | undefined",
+            "description": "Manual override for aria-invalid, e.g. for server-side validation errors.\nWhen not set, it follows the error state matcher.",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "aria-describedby",
+            "type": "string | null",
+            "description": "",
+            "defaultValue": "null",
+            "required": false
+          }
+        ],
+        "outputs": [
+          {
+            "name": "valueChange",
+            "type": "T",
+            "description": "Emits when the value changes."
+          }
+        ],
+        "models": [],
+        "selector": "[hlmRadioGroup],hlm-radio-group",
+        "exportAs": "hlmRadioGroup"
+      },
+      "HlmRadioIndicator": {
+        "file": "libs/helm/radio-group/src/lib/hlm-radio-indicator.ts",
+        "inputs": [],
+        "outputs": [],
+        "models": [],
+        "selector": "hlm-radio-indicator",
+        "exportAs": "hlmRadioIndicator"
+      },
+      "HlmRadio": {
+        "file": "libs/helm/radio-group/src/lib/hlm-radio.ts",
+        "inputs": [
+          {
+            "name": "class",
+            "type": "ClassValue",
+            "description": "",
+            "defaultValue": "''",
+            "required": false
+          },
+          {
+            "name": "inputId",
+            "type": "string | undefined",
+            "description": "Used to set the id on the underlying brn element.",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "aria-label",
+            "type": "string | undefined",
+            "description": "Used to set the aria-label attribute on the underlying brn element.",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "aria-labelledby",
+            "type": "string | undefined",
+            "description": "Used to set the aria-labelledby attribute on the underlying brn element.",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "aria-describedby",
+            "type": "string | undefined",
+            "description": "Used to set the aria-describedby attribute on the underlying brn element.",
+            "defaultValue": "undefined",
+            "required": false
+          },
+          {
+            "name": "value",
+            "type": "T",
+            "description": "The value this radio button represents.",
+            "defaultValue": null,
+            "required": true
+          },
+          {
+            "name": "required",
+            "type": "boolean",
+            "description": "Whether the checkbox is required.",
+            "defaultValue": "false",
+            "required": false
+          },
+          {
+            "name": "disabled",
+            "type": "boolean",
+            "description": "Whether the checkbox is disabled.",
+            "defaultValue": "false",
+            "required": false
+          }
+        ],
+        "outputs": [
+          {
+            "name": "change",
+            "type": "BrnRadioChange<T>",
+            "description": "Event emitted when the checked state of this radio button changes."
+          }
+        ],
+        "models": [],
+        "selector": "hlm-radio",
+        "exportAs": "hlmRadio"
+      }
+    }
+  }
+}

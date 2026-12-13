@@ -1,0 +1,70 @@
+name: Catálogo en GitHub Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - apps/catalog/**
+      - packages/tokens/**
+      - packages/ui-angular/**
+      - brand/**
+      - inputs/baseline/**
+      - tools/**
+      - .github/workflows/pages.yml
+  pull_request:
+    paths:
+      - apps/catalog/**
+      - packages/tokens/**
+      - packages/ui-angular/**
+      - brand/**
+      - inputs/baseline/**
+      - tools/**
+      - .github/workflows/pages.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22.22.3
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            packages/ui-angular/package-lock.json
+            apps/catalog/package-lock.json
+      - run: npm ci
+      - run: npm run sync:baseline:check
+      - run: npm run tokens
+      - run: npm run build --prefix packages/tokens
+      - run: npm ci --prefix packages/ui-angular --legacy-peer-deps
+      - run: npm run build --prefix packages/ui-angular
+      - run: mkdir -p apps/catalog/vendor && cd packages/ui-angular && npm pack --pack-destination ../../apps/catalog/vendor
+      - run: npm ci --prefix apps/catalog --legacy-peer-deps
+      - run: npm run build:pages --prefix apps/catalog
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: apps/catalog/dist/catalog/browser
+
+  deploy:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
