@@ -1,37 +1,23 @@
 name: Validación
+
 on:
   pull_request:
   push:
     branches: [main]
+
 permissions:
   contents: read
+
 jobs:
   ui-angular:
-    runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: packages/ui-angular
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22.22.3
-          cache: npm
-          cache-dependency-path: packages/ui-angular/package-lock.json
-      - run: npm ci --legacy-peer-deps
-      - name: Validar Conventional Commits
-        working-directory: .
-        run: |
-          cd packages/ui-angular
-          FROM="${{ github.event.pull_request.base.sha || github.event.before }}"
-          TO="${{ github.event.pull_request.head.sha || github.sha }}"
-          ZERO_SHA="0000000000000000000000000000000000000000"
-          if [ -z "$FROM" ] || [ "$FROM" = "$ZERO_SHA" ]; then
-            git log -1 --format=%B "$TO" | npx --no-install commitlint
-          else
-            npx --no-install commitlint --from "$FROM" --to "$TO"
-          fi
-      - run: npm test
-      - run: npm run build
+    name: Validar biblioteca Angular
+    uses: bigsolabs/.github/.github/workflows/node-ci.yml@v0.1.0
+    with:
+      working-directory: packages/ui-angular
+      node-version: '22.22.3'
+      legacy-peer-deps: true
+      run-lint: false
+      run-typecheck: false
+      run-commitlint: true
+      run-tests: true
+      run-build: true
