@@ -11,7 +11,7 @@ permissions:
 jobs:
   ui-angular:
     name: Validar biblioteca Angular
-    uses: bigsolabs/.github/.github/workflows/node-ci.yml@v0.1.0
+    uses: bigsolabs/.github/.github/workflows/node-ci.yml@v0.1.1
     with:
       working-directory: packages/ui-angular
       node-version: '22.22.3'
