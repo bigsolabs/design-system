@@ -47,7 +47,8 @@ fnm exec --using 22.22.3 -- npm install --package-lock-only --offline --legacy-p
 fnm exec --using 22.22.3 -- npm ci --offline --legacy-peer-deps
 fnm exec --using 22.22.3 -- npm test
 fnm exec --using 22.22.3 -- npm run build
-fnm exec --using 22.22.3 -- npm pack --json \
+cd "$CANDIDATE_DIR/design-system"
+fnm exec --using 22.22.3 -- npm pack --json ./packages/ui-angular/dist \
   --pack-destination "$CANDIDATE_DIR/ui"
 ```
 
@@ -71,3 +72,18 @@ Si el gate de compatibilidad lo requiere, crear una copia temporal limpia del co
 ## 5. Revisión y publicación separada
 
 Una persona revisora técnica verifica checklist, contenido, SRI, build y consumidor; concluye aprobado, rechazado o aprobado con bloqueos. La autorización general de npm público como canal no autoriza publicar. Antes de publicar, consultar disponibilidad del nombre y obtener aprobación explícita para cada paquete, versión, SRI y registro. Sin esa aprobación, los artefactos permanecen locales.
+
+## Versión independiente con Semantic Release
+
+Los paquetes usan Semantic Release con `semantic-release-monorepo` para calcular versiones independientes. La integración filtra commits por archivos dentro del directorio de cada paquete. Si un cambio en `inputs/`, `tools/` u otra fuente compartida altera un paquete, el mismo cambio debe dejar una marca trazable dentro del directorio de cada paquete afectado; de lo contrario, no se atribuirá a ese paquete.
+
+Los comandos de revisión no publican:
+
+```sh
+npm run release:tokens:dry-run
+npm run release:ui:dry-run
+```
+
+El bootstrap manual sigue este procedimiento. Después de publicar y aprobar cada paquete, crear su etiqueta inicial con el nombre y la versión exactos. El workflow OIDC posterior no se habilitará hasta definir cómo conserva la revisión de artefacto/SRI que exige ADR-0016.
+
+El bootstrap inicial se publicó el 2026-12-18: `@bigso/tokens@0.1.0` y `@bigso/ui@0.1.0`. Los manifiestos fuente están sincronizados con `0.1.0`. Sus SRI y evidencia están registrados en ADR-0016. El Trusted Publisher y el workflow OIDC aún no están configurados.

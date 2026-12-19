@@ -54,3 +54,26 @@ El usuario aceptó SemVer, el checklist y npm público como canal objetivo el 20
 ## Revisión de implementación — 2026-12-07
 
 La auditoría detectó que `@bigso/ui-angular/.github/workflows/pipeline.yml` invocaba `semantic-release` automáticamente en cada push a `main`, en contradicción con el gate ejecutivo de este ADR. Se retiró ese job y los permisos de escritura del workflow; ahora CI valida commits, pruebas y build, sin credenciales npm ni publicación. `release.config.mjs` permanece como configuración heredada, pero ya no se ejecuta desde CI. El procedimiento manual para preparar y revisar un candidato está en [`docs/procedimientos/preparar-release-candidato.md`](../procedimientos/preparar-release-candidato.md); termina antes de publicar y exige que el SRI revisado coincida con el artefacto autorizado. El peer `@bigso/tokens` sigue fijado a `0.0.0-local`; debe sustituirse en árboles de trabajo candidatos por versiones SemVer compatibles. Ningún paquete se publicó.
+
+## Revisión del mecanismo de versiones — 2026-12-18
+
+El usuario eligió Semantic Release condicionado a que permita versionar `@bigso/tokens` y `@bigso/ui` por separado. Se adopta `semantic-release` con `semantic-release-monorepo`: cada paquete analiza sus commits y usa etiquetas Git con el nombre del paquete, por lo que sus versiones pueden avanzar de forma independiente. La integración es comunitaria; no es una función nativa de Semantic Release.
+
+- Cada paquete mantiene su configuración y se evalúa desde su directorio.
+- La integración atribuye commits por archivos modificados dentro de `packages/tokens/` o `packages/ui-angular/`. Los cambios en fuentes o generadores compartidos de la raíz deben dejar una modificación trazable dentro de cada paquete afectado; de lo contrario, no activarán su release.
+- En esta etapa solo se habilitan comandos `--dry-run`. No se agrega workflow de publicación ni comando de publicación.
+- Se mantienen el bootstrap manual, Trusted Publishing posterior y la aprobación específica de paquete, versión, artefacto/SRI y registro. Elegir Semantic Release no autoriza publicar ni reemplaza ese gate.
+- Después de publicar manualmente cada paquete se deberá crear su etiqueta inicial con el nombre y versión publicados. Sin esas etiquetas no hay baseline independiente para calcular siguientes releases.
+
+La configuración de publicación OIDC y su encaje con el gate ejecutivo se completarán antes de cualquier release posterior al bootstrap.
+
+## Bootstrap publicado — 2026-12-18
+
+Se publicaron manualmente en npm público, con autorización específica del usuario, estos artefactos:
+
+| Paquete | Versión | SRI |
+|---|---:|---|
+| `@bigso/tokens` | `0.1.0` | `sha512-9FwKGlgd7QuwbSsT4P+Oy5cyFm3L/0YCC8ZIY+cBpK5lNLja1Ju9iaelWPEpE4mCqWZ6hiNDnqj4gc+8HZTN0A==` |
+| `@bigso/ui` | `0.1.0` | `sha512-natzm0XkJWJune1tdt1QZnPDsoB4D+M/xCvSP9Phud0Qx4pOSBMqNT9j3Q1vSJm5F31mA4DIBxD55E4JBOUc3w==` |
+
+El registro confirmó versión, SRI, SHA-1, licencia MIT y que UI declara el peer `@bigso/tokens@0.1.0`. El consumidor limpio instaló ambos paquetes desde npm y compiló correctamente. Este bootstrap se publicó con autenticación manual y no genera provenance OIDC. La configuración Trusted Publishing queda para el próximo release y se hará cuando el workflow que conserva la aprobación de versión/SRI esté listo, para respetar la ventana de activación de npm. Los manifiestos fuente quedan sincronizados con la versión pública `0.1.0`.

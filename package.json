@@ -11,11 +11,15 @@
     "tokens:check": "node tools/build-tokens.mjs --check",
     "tokens:package": "npm run build --prefix packages/tokens",
     "tokens:pack": "npm pack ./packages/tokens --pack-destination dist/adr-0019-body-muted",
+    "release:tokens:dry-run": "cd packages/tokens && ../../node_modules/.bin/semantic-release --dry-run",
+    "release:ui:dry-run": "cd packages/ui-angular && ../../node_modules/.bin/semantic-release --dry-run",
     "catalog:start": "npm start --prefix apps/catalog --",
     "catalog:build": "npm run build --prefix apps/catalog",
     "catalog:build:pages": "npm run build:pages --prefix apps/catalog"
   },
   "devDependencies": {
-    "js-yaml": "^4.3.1"
+    "js-yaml": "^4.3.1",
+    "semantic-release": "^25.0.9",
+    "semantic-release-monorepo": "^8.0.2"
   }
 }

@@ -1,7 +1,8 @@
 {
   "name": "@bigso/tokens",
-  "version": "0.0.0-local",
+  "version": "0.1.0",
   "description": "Tokens CSS generados desde el contrato corporativo de Bigso",
+  "license": "MIT",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/bigsolabs/design-system.git",

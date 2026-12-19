@@ -1,0 +1,9 @@
+{
+  "extends": "semantic-release-monorepo",
+  "branches": ["main"],
+  "repositoryUrl": "https://github.com/bigsolabs/design-system.git",
+  "plugins": [
+    "@semantic-release/commit-analyzer",
+    "@semantic-release/release-notes-generator"
+  ]
+}
