@@ -2,6 +2,11 @@
   "name": "@bigso/tokens",
   "version": "0.0.0-local",
   "description": "Tokens CSS generados desde el contrato corporativo de Bigso",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bigsolabs/design-system.git",
+    "directory": "packages/tokens"
+  },
   "type": "module",
   "exports": {
     "./tokens.css": "./dist/tokens.css",
@@ -17,6 +22,10 @@
     "./dist/tokens.css",
     "./dist/spartan-bigso.css"
   ],
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/",
+    "access": "public"
+  },
   "scripts": {
     "build": "node ../../tools/sync-baseline.mjs --check && node ../../tools/build-tokens.mjs --contract ../../inputs/baseline/bigso-corporate-design-system.contract.yaml --output dist/tokens.css --spartan-output dist/spartan-bigso.css",
     "prepack": "npm run build"

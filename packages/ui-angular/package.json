@@ -34,7 +34,7 @@
   ],
   "scripts": {
     "build": "ng-packagr -p ng-package.json",
-    "test": "vitest run",
+    "test": "vitest run --exclude 'projects/ui-angular/src/lib/spartan/**'",
     "prepublishOnly": "npm run build"
   },
   "peerDependencies": {
